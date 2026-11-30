@@ -121,7 +121,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <span>Ítalskar focaccia samlokur</span>
     
   </aside>
-  <div class="board">
+  <div class="board" data-current>
     <section class="col" data-weekday="1">
       <h2 class="col__day">Mánudagur</h2>
       <div class="cell">
@@ -238,33 +238,53 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   </footer>
 </div>
 <script>
-const today =document.querySelector('[data-weekday="' + new Date().getDay() + '"]');
-if (today) {
-  today.classList.add('today');
-  if (matchMedia('(max-width:900px)').matches) today.scrollIntoView();
-}
 const WX = { 0: '☀️ Heiðskírt', 1: '🌤 Léttskýjað', 2: '⛅ Hálfskýjað', 3: '☁️ Skýjað', 45: '🌫 Þoka', 48: '🌫 Þoka',
   51: '🌦 Súld', 53: '🌦 Súld', 55: '🌦 Súld', 56: '🌧 Frostúði', 57: '🌧 Frostúði', 61: '🌧 Rigning', 63: '🌧 Rigning', 65: '🌧 Mikil rigning',
   66: '🌧 Frostrigning', 67: '🌧 Frostrigning', 71: '🌨 Snjókoma', 73: '🌨 Snjókoma', 75: '🌨 Mikil snjókoma', 77: '🌨 Snjókorn',
   80: '🌦 Skúrir', 81: '🌦 Skúrir', 82: '⛈ Miklar skúrir', 85: '🌨 Éljagangur', 86: '🌨 Éljagangur', 95: '⛈ Þrumuveður', 96: '⛈ Þrumuveður', 99: '⛈ Þrumuveður' };
-fetch('https://api.open-meteo.com/v1/forecast?latitude=64.1456&longitude=-21.9046&current=temperature_2m,apparent_temperature,weather_code&timezone=Atlantic%2FReykjavik')
-  .then(r => { if (!r.ok) throw new Error('open-meteo ' + r.status); return r.json(); })
-  .then(({ current: c }) => {
+let weather, hits = '';
+function decorate() {
+  document.getElementById('hits').textContent = hits;
+  if (!document.querySelector('.board[data-current]')) return;
+  const today = document.querySelector('[data-weekday="' + new Date().getDay() + '"]');
+  if (today) today.classList.add('today');
+  weather ??= fetch('https://api.open-meteo.com/v1/forecast?latitude=64.1456&longitude=-21.9046&current=temperature_2m,apparent_temperature,weather_code&timezone=Atlantic%2FReykjavik')
+    .then(r => { if (!r.ok) throw new Error('open-meteo ' + r.status); return r.json(); })
+    .then(j => j.current);
+  weather.then(c => {
     const deg = v => Math.round(v) + '°';
     document.querySelectorAll('.wx').forEach(w => {
       w.querySelector('.wx__now').textContent = deg(c.temperature_2m);
       w.querySelector('.wx__feels').textContent = deg(c.apparent_temperature);
       w.querySelector('.wx__sky').textContent = WX[c.weather_code] ?? '';
     });
-  })
-  .catch(e => { console.error('weather unavailable', e); document.querySelectorAll('.wx').forEach(w => { w.hidden = true; }); });
-</script>
-<script>
+  }).catch(e => { console.error('weather unavailable', e); document.querySelectorAll('.wx').forEach(w => { w.hidden = true; }); });
+}
+decorate();
+const firstToday = document.querySelector('.col.today');
+if (firstToday && matchMedia('(max-width:900px)').matches) firstToday.scrollIntoView();
 if (location.hostname.endsWith('github.io')) {
   fetch('https://abacus.jasoncameron.dev/hit/pieceofgit-vikumatsedill/pageviews')
     .then(r => r.json())
-    .then(j => { document.getElementById('hits').textContent = j.value + ' heims\u00f3knir'; })
+    .then(j => { hits = j.value + ' heims\u00f3knir'; document.getElementById('hits').textContent = hits; })
     .catch(() => {});
 }
+async function showWeek(url, push) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(url + ' ' + res.status);
+  const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+  document.querySelector('.wrap').replaceWith(doc.querySelector('.wrap'));
+  document.title = doc.title;
+  if (push) history.pushState(null, '', url);
+  decorate();
+  dispatchEvent(new Event('weekchange'));
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('.weeknav a');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  e.preventDefault();
+  showWeek(a.href, true).catch(err => { console.error('week swap failed', err); location.href = a.href; });
+});
+addEventListener('popstate', () => showWeek(location.href, false).catch(err => { console.error('week swap failed', err); location.reload(); }));
 </script>
 <script type="module" src="reviews/ui.mjs"></script>

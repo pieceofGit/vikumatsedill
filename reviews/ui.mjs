@@ -123,3 +123,4 @@ if (live.status === 'fulfilled') {
   await applyDeletions(byId, deletions);
 } else console.error('recent reviews unavailable', live.reason);
 renderAll();
+addEventListener('weekchange', renderAll);
