@@ -1,0 +1,316 @@
+{
+  "generatedAt": "24. ágúst 2026",
+  "places": [
+    {
+      "name": "Róót",
+      "url": "https://rootbistro.is/matsedill",
+      "week": "",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Kúbverskt Picadillo",
+              "desc": "Steikt nautahakk með tómötum, papriku og kúbverskum kryddum",
+              "info": {
+                "term": "Picadillo",
+                "title": "Picadillo",
+                "info": "Picadillo is a traditional dish in many Latin American countries including Mexico and Cuba, as well as the Philippines.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Picadillo_and_rice.jpg/330px-Picadillo_and_rice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Picadillo"
+              }
+            },
+            {
+              "name": "Jasmine hrísgrjón",
+              "desc": ""
+            },
+            {
+              "name": "Blaðlauks- og kartöflusúpa (V)",
+              "desc": "Blaðlauks-og kartöflusúpa með graslauksolíu."
+            },
+            {
+              "name": "Bleikja með fennel og vínberjum",
+              "desc": "Ofnbökuð bleikja með fennel, bökuðum vínberjum, kapers og sinnepsvinaigrette."
+            },
+            {
+              "name": "Stökkt grasker Katsu",
+              "desc": "Ofnbakað grasker með japanskri karrýsósu, hrísgrjónum, hvítkáli og gúrku."
+            },
+            {
+              "name": "Víetnamskt hrísgrjónanúðlusalat",
+              "desc": "Kál, gulrætur, gúrka, radísur, mynta, kóríander og límónudressing."
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Rúmensk Ciorbă-grænmetissúpa",
+              "desc": "Kartöflur, kál, grænar baunir, tómatar og kryddjurtir.",
+              "info": {
+                "term": "Ciorbă",
+                "title": "Chorba",
+                "info": "Chorba, shorwa, shurba, shurpa, shurbah or shorba is a broad class of stews or rich soups found in national cuisines across North Africa, The Middle East, Iran, Turkey, Southeast Europe, Central Asia, East Africa and South Asia.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bean_soup_with_tomatoes_and_red_peppers.jpeg/330px-Bean_soup_with_tomatoes_and_red_peppers.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Chorba"
+              }
+            },
+            {
+              "name": "Filippseyskur kjúklingur Adobo",
+              "desc": "Hægeldaður kjúklingur með kókosmjólk, soja, hvítlauk, lárviðarlaufi og svörtum pipar.",
+              "info": {
+                "term": "Adobo",
+                "title": "Adobo",
+                "info": "Adobo or adobar is the immersion of food in a stock composed variously of paprika, oregano, salt, garlic, and vinegar to preserve and enhance its flavor.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Lomo_en_adobo-2009.jpg/330px-Lomo_en_adobo-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Adobo"
+              }
+            },
+            {
+              "name": "Jasmine hrísgrjón",
+              "desc": ""
+            },
+            {
+              "name": "Polenta með smjörbauna-puttanesca",
+              "desc": "Mjúk polenta með smjörbaunum, tómötum, ólífum, kapers, kúrbít og basil.",
+              "info": {
+                "term": "Polenta",
+                "title": "Polenta",
+                "info": "Polenta is an Italian dish of boiled cornmeal that was historically made from other grains.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Cotechino-Servito-Polenta-Lenticchie.jpg/330px-Cotechino-Servito-Polenta-Lenticchie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Polenta"
+              }
+            },
+            {
+              "name": "Salat með bökuðum rófum",
+              "desc": "Bakaðar rauðrófur og candy stripe-rófur með vorlauk, ferskum kryddjurtum, ristuðum hörfræjum og límónu-myntuvinaigrette."
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Gulrótar-, engifer- og svart-hvítlaukssúpa",
+              "desc": ""
+            },
+            {
+              "name": "Naut Stifado",
+              "desc": "Grískt hægeldað naut með perlulauk, tómötum, kanil, lárviðarlaufi og rauðvínsediki."
+            },
+            {
+              "name": "Ristað smælki með fennel og grænum baunum",
+              "desc": ""
+            },
+            {
+              "name": "Kúrbítur með quinoa og spínati",
+              "desc": "Bakaður í tómatsósu með hvítbaunakremi, basil og sólblómafræjum."
+            },
+            {
+              "name": "Orecchiette með brokkólí",
+              "desc": "Brokkólí, grænar baunir, spínat, sólþurrkaðir tómatar og saltsítrónuvinaigrette.",
+              "info": {
+                "term": "Orecchiette",
+                "title": "Orecchiette",
+                "info": "Orecchiette is a pasta typical of the Apulia region of Italy.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Orecchiette_carbonara.jpg/330px-Orecchiette_carbonara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Orecchiette"
+              }
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Frönsk lauksúpa",
+              "desc": "Borin fram með brauðteningum og osti"
+            },
+            {
+              "name": "Kjúklingur Marbella",
+              "desc": "Ofnsteiktur kjúklingur með sveskjum, ólífum, kapers, oregano og rauðvínsediki."
+            },
+            {
+              "name": "Kryddjurtakúskús",
+              "desc": ""
+            },
+            {
+              "name": "Sætkartöflu-enchilada",
+              "desc": "Sætkartöflur, svartar baunir, maís, paprika og mild chile-tómatsósa."
+            },
+            {
+              "name": "Bauna- og maíssalat",
+              "desc": "Nýrnabaunir, maís og ristaðar kjúklingabaunir með sítrónuvinaigrette, estragoni og graskersfræjum."
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Grasker, pera og salvía",
+              "desc": "Ofnristað grasker, pera, blaðlaukur og salvía."
+            },
+            {
+              "name": "Lamb Yakhni",
+              "desc": "Milt kryddað lamb með jógúrt, engifer, fennelfræjum og kardimommum.",
+              "info": {
+                "term": "Yakhni",
+                "title": "Yahni",
+                "info": "Yakhni, yahni (Turkish), or yahniya, jahni (Albanian), iahnie (Romanian) is a class of dishes traditionally prepared in a vast area encompassing South Asia, the Middle East and the Balkans.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/%D0%9F%D1%80%D0%B8%D0%BB%D0%B5%D0%BF%D1%81%D0%BA%D0%B0_%D1%98%D0%B0%D0%BD%D0%B8%D1%98%D0%B0_-_%D0%BB%D1%83%D1%82%D0%B0_%D1%98%D0%B0%D0%B2%D0%BD%D0%B8%D1%98%D0%B0_%28cropped%29.jpg/330px-%D0%9F%D1%80%D0%B8%D0%BB%D0%B5%D0%BF%D1%81%D0%BA%D0%B0_%D1%98%D0%B0%D0%BD%D0%B8%D1%98%D0%B0_-_%D0%BB%D1%83%D1%82%D0%B0_%D1%98%D0%B0%D0%B2%D0%BD%D0%B8%D1%98%D0%B0_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Yahni"
+              }
+            },
+            {
+              "name": "Basmati-hrísgrjón",
+              "desc": "Grænar baunir, ristaðar gulrætur og ferskar kryddjurtir."
+            },
+            {
+              "name": "Japanskt grænmetis-gyoza með kimchi",
+              "desc": ""
+            },
+            {
+              "name": "Blómkáls-couscous",
+              "desc": "Blómkál með ólífuolíu, sítrónu og ristuðum möndlum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Makona",
+      "url": "https://makona.is/lunch",
+      "week": "ágúst 24 - 28",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Maís-, beikon- og kartöflusúpa",
+              "desc": "(D)"
+            },
+            {
+              "name": "Ofnbakaður þorskur",
+              "desc": "með parmesan og panko, lauk- og kapers smjöri (D) (G)"
+            },
+            {
+              "name": "Harissa kjúklingur með feta flatbrauði",
+              "desc": ",steiktur kjúklingur, hummus, fetaostur, pikklaður laukur og kryddjurta salat (D) (G)",
+              "info": {
+                "term": "Harissa",
+                "title": "Harissa",
+                "info": "Harissa is a Tunisian hot chili pepper paste.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG/330px-%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Harissa"
+              }
+            },
+            {
+              "name": "Kókoshnetu linsubauna dahl",
+              "desc": "með steiktu blómkáli, gulrótum, tófú og grænkáli (S)"
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Gulróta-engifer- og appelsínu súpa",
+              "desc": ""
+            },
+            {
+              "name": "kjúklinga enchilada baka",
+              "desc": "með bráðnum osti, salsa og rjómaosta og kjúklinga fyllingu (G) (D) (D) (G)"
+            },
+            {
+              "name": "Miðjarðarhafs naut með kartöflum",
+              "desc": ",kryddað nautakjöt, steikt paprika og feta ídýfa, kartöflu sneiðar og tómat salsa (D)"
+            },
+            {
+              "name": "stökkt blómkáls og kjúklingabauna schwarma",
+              "desc": ",túmerik hrísgrjón, tahini dressing og pikklað rauðkál"
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Reykt rauð papriku- og tómatsúpa með ostabrauði",
+              "desc": ""
+            },
+            {
+              "name": "Klassískt nautastroganoff",
+              "desc": "með rjómalagaðri kartöflumús og súrdeigsbrauði (D) (G)"
+            },
+            {
+              "name": "Penne Pasta carbonara",
+              "desc": ",beikon, vorlaukur og parmesan ostur (D) (G)",
+              "info": {
+                "term": "Penne",
+                "title": "Penne",
+                "info": "Penne are an extruded type of pasta in the shape of tubular pieces with ends cut at an angle.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Pennelisce_closeup.png/330px-Pennelisce_closeup.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Penne"
+              }
+            },
+            {
+              "name": "Sveppa bourguignon",
+              "desc": ",sveppir, perlulaukur,rauðvíns sósa, kryddjurtir og kartöflumús"
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Blaðlauks- og fennel súpa",
+              "desc": "(D)"
+            },
+            {
+              "name": "Miðjarðarhafs bakaður þorskur",
+              "desc": ",tómatar, kapers, ólífur og steikt smælki með kryddjurtum"
+            },
+            {
+              "name": "Cajun mangó og chili kjúklingur",
+              "desc": ",mangó gljái, kókoshnetu hrísgrjón og freskt chili og karsa"
+            },
+            {
+              "name": "Tælenskt hnetu tófú",
+              "desc": ",stökkt tófú, kókos- og hnetu sósa, grænmeti, lime og jasmínu hrísgrjón (S) (Hn)"
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Íslensk kjötsúpa",
+              "desc": ""
+            },
+            {
+              "name": "Steiktur Suðurríkja kjúiklingur",
+              "desc": ",sæt hunangs bourbon-sósa og chipotle-mæjónes (D) (G) (E)"
+            },
+            {
+              "name": "Miso gljáð eggaldin",
+              "desc": ",sesam núðlur, edamame baunir og ferskt grænmeti (S) (G)",
+              "info": {
+                "term": "Miso",
+                "title": "Miso",
+                "info": "Miso is a traditional Japanese seasoning.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Miso_001.jpg/330px-Miso_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Miso"
+              }
+            },
+            {
+              "name": "Eplabaka með þreyttum rjóma",
+              "desc": "(D) (G)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -112,7 +112,7 @@ function renderAll() {
 }
 
 const [stored, live] = await Promise.allSettled([
-  fetch(`reviews.json?t=${Date.now()}`).then(r => { if (!r.ok) throw new Error(`reviews.json ${r.status}`); return r.json(); }),
+  fetch(new URL(`../reviews.json?t=${Date.now()}`, import.meta.url)).then(r => { if (!r.ok) throw new Error(`reviews.json ${r.status}`); return r.json(); }),
   fetch(`${TOPIC_URL}/json?poll=1&since=12h`).then(r => { if (!r.ok) throw new Error(`ntfy ${r.status}`); return r.text(); }),
 ]);
 if (stored.status === 'fulfilled') stored.value.forEach(r => byId.set(r.id, r));

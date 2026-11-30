@@ -99,6 +99,8 @@ h1{font-family:"Familjen Grotesk",ui-sans-serif,sans-serif;font-weight:700;
   border-radius:4px;padding:.6rem .9rem;font-size:.85rem;color:var(--muted)}
 .banner .cell__place{text-decoration:none}
 .banner__closed{font-weight:600;color:var(--warn)}
+.weeknav{display:flex;gap:1rem;font-size:.85rem;font-weight:500}
+.weeknav a{color:var(--accent)}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:900px){.board{grid-template-columns:1fr;grid-template-rows:none}
   .col{grid-row:auto;grid-template-rows:none;display:flex;flex-direction:column}
@@ -109,6 +111,10 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <h1>Vikumatseðill</h1>
     <span class="week">30. Nóvember - 4. Desember</span>
     <span class="stamp">Uppfært 30. nóvember 2026</span>
+    <nav class="weeknav">
+      <a href="vika/2026-11-23.html">‹ Fyrri vika</a>
+      
+    </nav>
   </header>
   <aside class="banner">
     <a class="cell__place" href="https://ciboamore.is" target="_blank" rel="noreferrer">Cibo Amore</a>
@@ -232,7 +238,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   </footer>
 </div>
 <script>
-const today = document.querySelector('[data-weekday="' + new Date().getDay() + '"]');
+const today =document.querySelector('[data-weekday="' + new Date().getDay() + '"]');
 if (today) {
   today.classList.add('today');
   if (matchMedia('(max-width:900px)').matches) today.scrollIntoView();
@@ -252,6 +258,8 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=64.1456&longitude=-21.904
     });
   })
   .catch(e => { console.error('weather unavailable', e); document.querySelectorAll('.wx').forEach(w => { w.hidden = true; }); });
+</script>
+<script>
 if (location.hostname.endsWith('github.io')) {
   fetch('https://abacus.jasoncameron.dev/hit/pieceofgit-vikumatsedill/pageviews')
     .then(r => r.json())

@@ -1,0 +1,432 @@
+{
+  "generatedAt": "2. september 2026",
+  "places": [
+    {
+      "name": "Róót",
+      "url": "https://rootbistro.is/matsedill",
+      "week": "",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Sætkartöflu- og sítrónugrassúpa",
+              "desc": "Kókosmjólk, engifer, lime og chili.",
+              "tag": "Súpa",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Gigantes Plaki",
+              "desc": "Stórar hvítar baunir bakaðar með tómötum, fenníku og oregano.",
+              "tag": "",
+              "allergens": [],
+              "info": {
+                "term": "Plaki",
+                "title": "Pilaki",
+                "info": "Pilaki is a style of meze and may refer to several dishes that are cooked in a sauce made out of onion, garlic, carrot, potato, tomato or tomato paste, sugar, and olive oil.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Barbunya_pilaki.jpg/330px-Barbunya_pilaki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Pilaki"
+              }
+            },
+            {
+              "name": "Steinbítur Moqueca",
+              "desc": "Brasilísk kókos- og tómatsósa, paprika, lime og hrísgrjón.",
+              "tag": "Fiskur",
+              "allergens": [],
+              "info": {
+                "term": "Moqueca",
+                "title": "Moqueca",
+                "info": "Moqueca is a Brazilian seafood stew.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Moqueca.jpg/330px-Moqueca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Moqueca"
+              }
+            },
+            {
+              "name": "Kryddhrísgrjón",
+              "desc": "Basmatihrísgrjón með túrmerik og cumin,",
+              "tag": "",
+              "allergens": []
+            },
+            {
+              "name": "Víetnamskt kjúklingakarrí – Cà Ri Gà",
+              "desc": "Sítrónugras, kókosmjólk, sætar kartöflur og engifer",
+              "tag": "Kjúklingur",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Spergilkálsalat",
+              "desc": "Spergilkál með ferskum kryddjurtum, sólblómafræjum og sítrónudressingu.",
+              "tag": "",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Tómat- og kínóasúpa",
+              "desc": "Tómatar, kínóa, hvítlaukur, paprika og ferskar kryddjurtir.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Gnocchi með ristuðum tómötum",
+              "desc": "Kartöflugnocchi með tómötum, spínati, hvítlauk og basilolíu.",
+              "tag": "",
+              "allergens": [
+                "G"
+              ],
+              "info": {
+                "term": "Gnocchi",
+                "title": "Gnocchi",
+                "info": "Gnocchi are a varied family of pasta-like dumplings in Italian cuisine.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Gnocchi_di_ricotta_burro_e_salvia.jpg/330px-Gnocchi_di_ricotta_burro_e_salvia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Gnocchi"
+              }
+            },
+            {
+              "name": "Lasagne með hvítlauksbrauði",
+              "desc": "Klassískt lasagne með nauta- og grísakjötsragú, béchamel, tómötum og osti.",
+              "tag": "Nautakjöt",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Perlucouscous og ristuð paprika",
+              "desc": "Döðlur, kryddjurtir, appelsína og sólblómafræ.",
+              "tag": "",
+              "allergens": [
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Reykt papriku- og svartbaunasúpa",
+              "desc": "Reykt paprika, tómatar, oregano og lime.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Bakaðir jarðskokkar og sætar kartöflur",
+              "desc": "Með granateplum, balsamik-tófúkremi og ferskum kryddjurtum.",
+              "tag": "",
+              "allergens": []
+            },
+            {
+              "name": "Lúða í saffran- og fenníkusoði",
+              "desc": "Tómatar, ristað smælki, hvítlaukur og ferskar kryddjurtir.",
+              "tag": "Fiskur",
+              "allergens": []
+            },
+            {
+              "name": "Kjúklingur Shawarma",
+              "desc": "Shawarma-kryddaður kjúklingur með arabísku brauði, hvítlauksjógúrt og pikkluðum rauðlauk.",
+              "tag": "Kjúklingur",
+              "allergens": [
+                "D",
+                "G"
+              ],
+              "info": {
+                "term": "Shawarma",
+                "title": "Shawarma",
+                "info": "Shawarma is a popular street food in the Middle East that originated in the Levant during the Ottoman Empire.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Shawarma_2.jpg/330px-Shawarma_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Shawarma"
+              }
+            },
+            {
+              "name": "Rauðkál, epli og fenníka",
+              "desc": "Dill, eplavinaigrette og ristuð sólblómafræ.",
+              "tag": "",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Rauðrófu-, epla- og piparrótarsúpa",
+              "desc": "Piparótarrjómi dill og sólblómafræ.",
+              "tag": "Súpa",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Sæt kartöflu og svartbauna-mole",
+              "desc": "Sætar kartöflur, kakó, chili, hrísgrjón og graskersfræ.",
+              "tag": "",
+              "allergens": []
+            },
+            {
+              "name": "Lamb með rauðrófum og brómberjum",
+              "desc": "Kryddbakað lamb, ristaðar rófur, svartur pipar, kartöflur og estragon.",
+              "tag": "Lambakjöt",
+              "allergens": []
+            },
+            {
+              "name": "Eggaldin með chermoula",
+              "desc": "Bakað eggaldin með kryddjurtakúskús, rúsínum, sítrónu og tahini.",
+              "tag": "",
+              "allergens": [
+                "E"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Sellerírótar- og spínatsúpa",
+              "desc": "Sellerírót, spínat, hvítlaukur, timjan og sítróna.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Pizza al Taglio alla Romana",
+              "desc": "Rómversk súrdeigspítsa bökuð á plötum, með marinara-sósu og fjölbreyttu ítölsku áleggi.",
+              "tag": "",
+              "allergens": [
+                "G"
+              ]
+            },
+            {
+              "name": "Pastasalat",
+              "desc": "Pasta með grænmeti, ferskum kryddjurtum og sítrónuvinaigrette.",
+              "tag": "",
+              "allergens": [
+                "G"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Makona",
+      "url": "https://makona.is/lunch",
+      "week": "ágúst 31 - september 4",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð tortellini súpa",
+              "desc": "með sítrónu",
+              "tag": "SÚPA",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Heimalagaður Plokkfiskur",
+              "desc": "með rúgbrauði og smjöri, bearnaise sósu og piparosti",
+              "tag": "FISKUR",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Hjónabands kjúklingabringur",
+              "desc": "með rjómakenndri sósu frá Toskana, sólþurrkuðum tómötum, parmesanosti og ferskri basiliku",
+              "tag": "KJÚKLINGUR",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Spaghetti alfredo",
+              "desc": "með ristuðum valhnetum og villisveppasósu (Hn)",
+              "tag": "VEGAN",
+              "allergens": [
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð aspassúpa með osta-brauðteningum",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Firecracker lax",
+              "desc": "með engifer, hunangs og chiligljáa, með vorlauk og mangó salsa",
+              "tag": "FISKUR",
+              "allergens": [
+                "S"
+              ]
+            },
+            {
+              "name": "Klassískt kjöt lasagna",
+              "desc": "með cheddar og piparosti, parmesan og pestó",
+              "tag": "PASTA",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Satay tofu stir fry",
+              "desc": "með brokkolí, gulrótum og hnetum, sesam sósu og sesam fræjum (Hn)",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ],
+              "info": {
+                "term": "Satay",
+                "title": "Satay",
+                "info": "Satay or sate is a Southeast Asian dish consisting of small pieces of seasoned meat, seafood or vegetables skewered on sticks and grilled over charcoal.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Sate_Udang.JPG/330px-Sate_Udang.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Satay"
+              }
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð sveppasúpa",
+              "desc": "með trufflum",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Indverskur tandoori kjúklingur",
+              "desc": "með tandoori sósu, hrísgrjónum og naanbrauði",
+              "tag": "KJÚKLINGUR",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Kjötbollur í brúnni sósu",
+              "desc": ",grænum baunum, pikklað hvítkál, kartöflumús og rabbabarasulta",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Bang bang blómkál",
+              "desc": "með sesamfræjum og sætum chili",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Mexíkósk kjúklingasúpa með cheddar osti, nachos og osti",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Lúða í Arizona marineringu ásamt krydduðum brauðteningum",
+              "desc": "með kirsuberjatómötum og sítrónu",
+              "tag": "FISKUR",
+              "allergens": [
+                "G"
+              ]
+            },
+            {
+              "name": "Þriggja osta rigatoni",
+              "desc": "með skinku, mozzarella, parmesan, cheddar ostasósu og kirsuberjatómatar",
+              "tag": "PASTA",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Vegan Buddha-skál",
+              "desc": "með Delhi koftas, tahini dressingu, eggaldin, papriku og bulgursalati",
+              "tag": "VEGAN",
+              "allergens": [
+                "S",
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð tómatsúpa",
+              "desc": "með basilíku",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Steik og bearnaise",
+              "desc": "nautafilé með bearnaisesósu, ristaður hvítlaukur og parmesan kartöflur",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "E"
+              ]
+            },
+            {
+              "name": "Grænmetis kebabspjót",
+              "desc": "með marokkóskum kryddum, tómötum, flatri steinselju og gremolata",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ]
+            },
+            {
+              "name": "Föstudags sætindi",
+              "desc": "Heitur og ljúffengur toffí búðingur með vanillubúðingi og karamellusósu",
+              "tag": "KAKA",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

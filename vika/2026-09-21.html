@@ -1,0 +1,240 @@
+<title>Vikumatseðill</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e8ecea; --surface:#fbfcfb; --ink:#0f1614; --muted:#586662;
+  --line:#ccd6d2; --accent:#0f5c4a; --accent-soft:#dbe8e3; --warn:#b3261e;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1211; --surface:#141c19; --ink:#e5ece9; --muted:#8b9d97;
+  --line:#25322e; --accent:#5fd6ab; --accent-soft:#1a2a25; --warn:#ff8a80;
+}}
+:root[data-theme="dark"]{
+  --bg:#0c1211; --surface:#141c19; --ink:#e5ece9; --muted:#8b9d97;
+  --line:#25322e; --accent:#5fd6ab; --accent-soft:#1a2a25; --warn:#ff8a80;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;line-height:1.5;
+  font-variant-numeric:tabular-nums}
+.wrap{max-width:1400px;margin:0 auto;padding:clamp(1.25rem,3vw,2.75rem) clamp(1rem,2.5vw,2rem) 3.5rem;
+  display:flex;flex-direction:column;gap:1.75rem}
+.masthead{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.75rem 1.5rem;
+  border-bottom:1px solid var(--line);padding-bottom:1rem}
+h1{font-family:"Familjen Grotesk",ui-sans-serif,sans-serif;font-weight:700;
+  font-size:clamp(1.9rem,4.5vw,2.9rem);letter-spacing:-.03em;margin:0;text-wrap:balance}
+.masthead .week{font-family:"Familjen Grotesk",sans-serif;color:var(--accent);
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase}
+.masthead .stamp{margin-left:auto;color:var(--muted);font-size:.8rem}
+.board{display:grid;gap:1rem;grid-template-columns:repeat(5,minmax(0,1fr));
+  grid-template-rows:auto repeat(2,auto)}
+.col{display:grid;grid-row:span 3;grid-template-rows:subgrid;gap:.75rem;min-width:0}
+.col__day{font-family:"Familjen Grotesk",sans-serif;font-weight:500;font-size:.78rem;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  border-bottom:2px solid var(--accent);padding-bottom:.4rem}
+.col.today .col__day{color:var(--accent);border-bottom-width:4px;font-weight:700}
+.col.today .col__day::after{content:"Í dag";float:right;background:var(--accent);
+  color:var(--surface);border-radius:3px;padding:.1rem .4rem;font-size:.68rem;letter-spacing:.1em}
+.col.today .cell{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.cell{background:var(--surface);border:1px solid var(--line);border-radius:4px;
+  padding:.9rem;display:flex;flex-direction:column;gap:.7rem;min-width:0;flex:1}
+.cell__place{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:.72rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+  background:var(--accent-soft);align-self:flex-start;padding:.2rem .45rem;border-radius:3px}
+.cell ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.65rem}
+.cell li{display:flex;flex-direction:column;gap:.1rem;overflow-wrap:anywhere}
+.dish{font-weight:600;font-size:.92rem}
+.desc{color:var(--muted);font-size:.8rem;line-height:1.4}
+.tag{display:inline-block;vertical-align:.12em;margin-left:.35rem;padding:.05rem .4rem;
+  border-radius:3px;background:var(--accent-soft);color:var(--accent);
+  font-family:"Familjen Grotesk",sans-serif;font-weight:500;font-size:.66rem;
+  letter-spacing:.08em;text-transform:uppercase}
+.alg{color:var(--muted);font-size:.7rem;font-weight:500;
+  vertical-align:.1em;margin-left:.25rem}.info{margin-top:.45rem;background:var(--accent-soft);border-radius:4px;padding:.5rem;
+  display:flex;gap:.55rem;align-items:flex-start}
+.info img{width:3.4rem;height:3.4rem;object-fit:cover;border-radius:4px;flex:none}
+.info p{margin:0;font-size:.74rem;line-height:1.45;color:var(--muted)}
+.info b{color:var(--ink)}
+.info a{color:var(--accent)}
+.sources{display:flex;flex-wrap:wrap;gap:1rem;border-top:1px solid var(--line);
+  padding-top:1rem;color:var(--muted);font-size:.8rem}
+.sources a{color:var(--accent)}
+.cell__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .6rem}
+.wx{font-family:"Familjen Grotesk",sans-serif;font-size:.78rem;color:var(--muted)}
+.col:not(.today) .wx{display:none}
+.wx__now{font-size:1.05rem;color:var(--ink)}
+.rv{margin-top:.2rem;font-size:.75rem}
+.cell li[data-dish]:not(:last-child){border-bottom:1px dashed var(--line);padding-bottom:.65rem}
+.rv summary{cursor:pointer;color:var(--accent);font-weight:500;width:max-content;max-width:100%}
+.rv__body{display:flex;flex-direction:column;gap:.6rem;padding-top:.5rem}
+.cell .rv__list{gap:.5rem}
+.rv__list li{background:var(--accent-soft);border-radius:4px;padding:.4rem .5rem;gap:.15rem}
+.rv__stars{color:var(--accent);letter-spacing:.1em}
+.rv q{color:var(--ink);quotes:none}
+.rv__meta,.rv__similar{color:var(--muted);font-size:.7rem}
+.rv__similar{font-style:italic}
+.rv__form{display:flex;flex-direction:column;gap:.4rem}
+.rv__rate{border:0;margin:0;padding:0;display:flex;flex-direction:row-reverse;justify-content:flex-end}
+.rv__rate legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.rv__rate input{position:absolute;opacity:0;pointer-events:none}
+.rv__rate label{cursor:pointer;font-size:1.25rem;line-height:1;color:var(--line);padding:0 .08rem}
+.rv__rate input:checked~label,.rv__rate label:hover,.rv__rate label:hover~label{color:var(--accent)}
+.rv__rate input:focus-visible+label{outline:2px solid var(--accent);outline-offset:1px}
+.rv textarea,.rv input:not([type]){font:inherit;color:var(--ink);background:var(--surface);
+  border:1px solid var(--line);border-radius:3px;padding:.35rem .45rem;width:100%;min-width:0}
+.rv textarea{resize:vertical}
+.rv__row{display:flex;gap:.4rem}
+.rv button{font:inherit;font-weight:600;background:var(--accent);color:var(--surface);
+  border:0;border-radius:3px;padding:.35rem .8rem;cursor:pointer;flex:none}
+.rv .rv__del{align-self:flex-start;background:none;color:var(--muted);padding:0;
+  font-size:.7rem;font-weight:500;text-decoration:underline}
+.rv button:disabled{opacity:.5;cursor:wait}
+.rv__status{color:#b3261e;font-size:.7rem}
+.rv__status:empty{display:none}
+.banner{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:4px;padding:.6rem .9rem;font-size:.85rem;color:var(--muted)}
+.banner .cell__place{text-decoration:none}
+.banner__closed{font-weight:600;color:var(--warn)}
+.weeknav{display:flex;gap:1rem;font-size:.85rem;font-weight:500}
+.weeknav a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:900px){.board{grid-template-columns:1fr;grid-template-rows:none}
+  .col{grid-row:auto;grid-template-rows:none;display:flex;flex-direction:column}
+  .col__day{position:sticky;top:0;background:var(--bg);z-index:1}}
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <h1>Vikumatseðill</h1>
+    <span class="week">21. - 25.September</span>
+    <span class="stamp">Uppfært 21. september 2026</span>
+    <nav class="weeknav">
+      <a href="2026-09-14.html">‹ Fyrri vika</a>
+      <a href="2026-09-28.html">Næsta vika ›</a>
+    </nav>
+  </header>
+  
+  <div class="board">
+    <section class="col" data-weekday="1">
+      <h2 class="col__day">Mánudagur</h2>
+      <div class="cell">
+      <div class="cell__head"><span class="cell__place">Róót</span></div>
+      <ul><li data-place="Róót" data-dish="Ristuð gulrótarsúpa með ástaraldini og kóríanderolíu"><span class="dish">Ristuð gulrótarsúpa með ástaraldini og kóríanderolíu <span class="tag">Súpa</span></span><span class="desc">Ristuð gulrótarsúpa með chili, ástaraldini og kóríanderolíu.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Kjúklingur með apríkósu–gochujang-gljáa og sesam-fetakremi"><span class="dish">Kjúklingur með apríkósu–gochujang-gljáa og sesam-fetakremi <span class="tag">Kjúklingur</span></span><span class="desc">Ofnbakaður kjúklingur með apríkósu–gochujang-gljáa, borinn fram með sesam-fetakremi.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Ýsa piccata með ponzu-smjörsósu og kapers"><span class="dish">Ýsa piccata með ponzu-smjörsósu og kapers <span class="tag">Fiskur</span> <span class="alg">Mjólkurvörur</span></span><span class="desc">Ofnbökuð ýsa með ponzu-smjörsósu og kapers, borin fram með ristuðu smælki.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Ristaðar gulrófur með döðlu–harissagljáa, sítrónubyggi og tófú"><span class="dish">Ristaðar gulrófur með döðlu–harissagljáa, sítrónubyggi og tófú <span class="tag">Vegan</span></span><span class="desc">Ristaðar gulrófur með döðlu–harissagljáa, bornar fram með sítrónubyggi og tófú.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Grænar baunir með ferskjum, pikluðum skalottlauk og sherry-vinaigrette"><span class="dish">Grænar baunir með ferskjum, pikluðum skalottlauk og sherry-vinaigrette <span class="tag">Vegan</span></span><span class="desc">Salat úr grænum baunum og ferskjum með pikluðum skalottlauk og sherry-vinaigrette.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div><div class="cell">
+      <div class="cell__head"><span class="cell__place">Makona</span>
+        <span class="wx" title="Núna við Borgartún 26"><b class="wx__now">–°</b> feels like <span class="wx__feels">–°</span> <span class="wx__sky"></span></span></div>
+      <ul><li data-place="Makona" data-dish="Íslensk kjötsúpa"><span class="dish">Íslensk kjötsúpa <span class="tag">SÚPA</span></span><span class="desc">með rótar grænmeti</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Ofnsteiktur þorskur"><span class="dish">Ofnsteiktur þorskur <span class="tag">FISKUR</span> <span class="alg">Glúten · Mjólkurvörur · Mjólkurvörur · Glúten</span></span><span class="desc">í panko með kapers, lauki og steinselju smjöri og sítrónu</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Miðausturlensk shawarma vefja"><span class="dish">Miðausturlensk shawarma vefja <span class="tag">LAMBAKJÖT</span> <span class="alg">Mjólkurvörur · Glúten</span></span><span class="desc">með rifnu lambakjöti, ristaðri papriku og fetaosta sósu, og hrásalati</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Vegan pizza"><span class="dish">Vegan pizza <span class="tag">VEGAN</span> <span class="alg">Soja · Glúten</span></span><span class="desc">með sticky tofu, sætum kartöflum, papriku, klettasalati og kjúklingabaunum</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div>
+    </section><section class="col" data-weekday="2">
+      <h2 class="col__day">Þriðjudagur</h2>
+      <div class="cell">
+      <div class="cell__head"><span class="cell__place">Róót</span></div>
+      <ul><li data-place="Róót" data-dish="Tómat- og tamarindsúpa með ristuðum broddkúmenfræjum"><span class="dish">Tómat- og tamarindsúpa með ristuðum broddkúmenfræjum <span class="tag">Súpa</span> <span class="alg">Soja</span></span><span class="desc">Tómatsúpa með tamarind og ristuðum broddkúmenfræjum.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Kjúklingur tikka masala butter chicken með kókos–lime-hrísgrjónum"><span class="dish">Kjúklingur tikka masala butter chicken með kókos–lime-hrísgrjónum <span class="tag">Kjúklingur</span> <span class="alg">Mjólkurvörur</span></span><span class="desc">Kjúklingur í kryddaðri tómat-, smjör- og rjómasósu, borinn fram með kókos–lime-hrísgrjónum.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Ofnbakaðar sætar kartöflur og fava með appelsínu–miso-gljáa"><span class="dish">Ofnbakaðar sætar kartöflur og fava með appelsínu–miso-gljáa <span class="tag">Vegan</span> <span class="alg">Soja</span></span><span class="desc">Ofnbakaðar sætar kartöflur og fava með appelsínu–miso-gljáa, bornar fram með svörtum hrísgrjónum og pikluðum radísum.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Couscous-salat með ristuðum gulrótum, súrum kirsuberjum og sumac"><span class="dish">Couscous-salat með ristuðum gulrótum, súrum kirsuberjum og sumac <span class="tag">Vegan</span> <span class="alg">Glúten</span></span><span class="desc">Couscous með ristuðum gulrótum, súrum kirsuberjum og sumac.</span>
+        <aside class="info"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Couscous" loading="lazy">
+          <p><b>Couscous</b> — Couscous, is a traditional North African dish of small steamed granules of rolled semolina that is often served with a stew spooned on top. <a href="https://en.wikipedia.org/wiki/Couscous" target="_blank" rel="noreferrer">Wikipedia</a></p>
+        </aside>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div><div class="cell">
+      <div class="cell__head"><span class="cell__place">Makona</span>
+        <span class="wx" title="Núna við Borgartún 26"><b class="wx__now">–°</b> feels like <span class="wx__feels">–°</span> <span class="wx__sky"></span></span></div>
+      <ul><li data-place="Makona" data-dish="Trufflu- og nípu súpa"><span class="dish">Trufflu- og nípu súpa <span class="tag">SÚPA</span></span><span class="desc">með hnetum og sykruðu beikoni (Hn)</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Keto Perú kjúklingabringa"><span class="dish">Keto Perú kjúklingabringa <span class="tag">KJÚKLINGUR</span></span><span class="desc">með hvítlauk-lime kjúkling, stökkar kartöflur, avókadó, maís bauna salsa og jalapeno- og lime sósa</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Svínasnitzel"><span class="dish">Svínasnitzel <span class="tag">SVÍNAKJÖT</span> <span class="alg">Mjólkurvörur · Glúten · Egg</span></span><span class="desc">með kartöflumús, sveppasósu, rauðkáli, grænum baunum og rababarasultu</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Vegan kókos og hrísgrjóna skál"><span class="dish">Vegan kókos og hrísgrjóna skál <span class="tag">VEGAN</span> <span class="alg">Soja</span></span><span class="desc">með kókos hrísgrjónum, gljáðu tofu, grænu grænmeti og ristuðum kókosflögum</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div>
+    </section><section class="col" data-weekday="3">
+      <h2 class="col__day">Miðvikudagur</h2>
+      <div class="cell">
+      <div class="cell__head"><span class="cell__place">Róót</span></div>
+      <ul><li data-place="Róót" data-dish="Sætkartöflusúpa með appelsínu, ancho-chili og graskersfræjakremi"><span class="dish">Sætkartöflusúpa með appelsínu, ancho-chili og graskersfræjakremi <span class="tag">Súpa</span></span><span class="desc">Sætkartöflusúpa með appelsínu og ancho-chili, borin fram með graskersfræjakremi.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Nautaragù með soja, engifer og rigatoni"><span class="dish">Nautaragù með soja, engifer og rigatoni <span class="tag">Nautakjöt</span> <span class="alg">Soja</span></span><span class="desc">Hægeldað nautaragù með tómötum, soja, engifer og hvítlauk, borið fram með rigatoni og vorlauk.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Bleikja með tandoori-kryddsmjöri og gúrku–myntu-raita"><span class="dish">Bleikja með tandoori-kryddsmjöri og gúrku–myntu-raita <span class="tag">Fiskur</span> <span class="alg">Mjólkurvörur</span></span><span class="desc">Ofnbökuð bleikja með tandoori-kryddsmjöri, borin fram með gúrku–myntu-raita.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Gnocchi í grænni karrísósu með kjúklingabaunum, spínati og taíbasilíku"><span class="dish">Gnocchi í grænni karrísósu með kjúklingabaunum, spínati og taíbasilíku <span class="tag">Vegan</span> <span class="alg">Glúten</span></span><span class="desc">Gnocchi og kjúklingabaunir í grænni karrísósu með spínati og taíbasilíku.</span>
+        <aside class="info"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Gnocchi_di_ricotta_burro_e_salvia.jpg/330px-Gnocchi_di_ricotta_burro_e_salvia.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Gnocchi" loading="lazy">
+          <p><b>Gnocchi</b> — Gnocchi are a varied family of pasta-like dumplings in Italian cuisine. <a href="https://en.wikipedia.org/wiki/Gnocchi" target="_blank" rel="noreferrer">Wikipedia</a></p>
+        </aside>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Kramdar gúrkur með ananas, taíbasilíku og chili–lime-dressingu"><span class="dish">Kramdar gúrkur með ananas, taíbasilíku og chili–lime-dressingu <span class="tag">Vegan</span></span><span class="desc">Kramdar gúrkur og ananas með taíbasilíku og chili–lime-dressingu.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div><div class="cell">
+      <div class="cell__head"><span class="cell__place">Makona</span>
+        <span class="wx" title="Núna við Borgartún 26"><b class="wx__now">–°</b> feels like <span class="wx__feels">–°</span> <span class="wx__sky"></span></span></div>
+      <ul><li data-place="Makona" data-dish="Rjómalöguð súpa með hvítum aspas"><span class="dish">Rjómalöguð súpa með hvítum aspas <span class="tag">SÚPA</span> <span class="alg">Mjólkurvörur</span></span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Mexíkósk chipotle nautaskál"><span class="dish">Mexíkósk chipotle nautaskál <span class="tag">NAUTAKJÖT</span></span><span class="desc">með kóríander hrísgrjónum, svörtum baunum, cajun maís, avókadó og lime dressingu</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Toskana kjúklinga linguine"><span class="dish">Toskana kjúklinga linguine <span class="tag">PASTA</span> <span class="alg">Mjólkurvörur · Glúten</span></span><span class="desc">með sólþurrkuðum tómötum, parmesan osti, fersku basil og spínati</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Miso gljáð eggaldin"><span class="dish">Miso gljáð eggaldin <span class="tag">VEGAN</span> <span class="alg">Soja · Glúten</span></span><span class="desc">,sesam núðlur, edamame baunir og ferskt grænmeti</span>
+        <aside class="info"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Miso_001.jpg/330px-Miso_001.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Miso" loading="lazy">
+          <p><b>Miso</b> — Miso is a traditional Japanese seasoning. <a href="https://en.wikipedia.org/wiki/Miso" target="_blank" rel="noreferrer">Wikipedia</a></p>
+        </aside>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div>
+    </section><section class="col" data-weekday="4">
+      <h2 class="col__day">Fimmtudagur</h2>
+      <div class="cell">
+      <div class="cell__head"><span class="cell__place">Róót</span></div>
+      <ul><li data-place="Róót" data-dish="Hvítbauna- og sítrónusúpa með za’atar og pikluðu chili"><span class="dish">Hvítbauna- og sítrónusúpa með za’atar og pikluðu chili <span class="tag">Súpa</span></span><span class="desc">Hvítbauna- og sítrónusúpa með za’atar, borin fram með pikluðu chili.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Granatepla-lamb barbacoa með ancho-chili, hrísgrjónum og maístortillum"><span class="dish">Granatepla-lamb barbacoa með ancho-chili, hrísgrjónum og maístortillum <span class="tag">Lambakjöt</span> <span class="alg">Glúten</span></span><span class="desc">Hægeldað lamb barbacoa með granateplum og ancho-chili, borið fram með hrísgrjónum og maístortillum.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Steinbítur með maískremi, chipotle og lime-salsa verde"><span class="dish">Steinbítur með maískremi, chipotle og lime-salsa verde <span class="tag">Fiskur</span></span><span class="desc">Ofnbakaður steinbítur með maískremi, chipotle og lime-salsa verde.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Smjörbaunir í saffran–kókossósu með ristuðum fennel og chili crisp"><span class="dish">Smjörbaunir í saffran–kókossósu með ristuðum fennel og chili crisp <span class="tag">Vegan</span> <span class="alg">Mjólkurvörur</span></span><span class="desc">Smjörbaunir í saffran–kókossósu, bornar fram með ristuðum fennel og chili crisp.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Ristað rósakál með appelsínum, döðlum og tahini-vinaigrette"><span class="dish">Ristað rósakál með appelsínum, döðlum og tahini-vinaigrette <span class="tag">Vegan</span></span><span class="desc">Ristað rósakál með appelsínum og döðlum, borið fram með tahini-vinaigrette.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div><div class="cell">
+      <div class="cell__head"><span class="cell__place">Makona</span>
+        <span class="wx" title="Núna við Borgartún 26"><b class="wx__now">–°</b> feels like <span class="wx__feels">–°</span> <span class="wx__sky"></span></span></div>
+      <ul><li data-place="Makona" data-dish="Mexíkósk kjúklingasúpa"><span class="dish">Mexíkósk kjúklingasúpa <span class="tag">SÚPA</span> <span class="alg">Mjólkurvörur</span></span><span class="desc">með nachos og cheddar osti</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Heimalagaður Plokkfiskur"><span class="dish">Heimalagaður Plokkfiskur <span class="tag">FISKUR</span> <span class="alg">Mjólkurvörur · Glúten · Egg</span></span><span class="desc">með rúgbrauði og smjöri, bearnaise sósu og piparosti</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Indverskur smjörkjúklingur"><span class="dish">Indverskur smjörkjúklingur <span class="tag">KJÚKLINGUR</span> <span class="alg">Mjólkurvörur · Glúten</span></span><span class="desc">með ilmandi hrísgrjónum, hvítlauks naanbrauði og sítrónu jógúrtsósu</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Blómkáls tikka marsala með rótargrænmeti"><span class="dish">Blómkáls tikka marsala með rótargrænmeti <span class="tag">VEGAN</span> <span class="alg">Soja</span></span><span class="desc">með hrísgrjónum og sítrónu vegan mæjónesi</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div>
+    </section><section class="col" data-weekday="5">
+      <h2 class="col__day">Föstudagur</h2>
+      <div class="cell">
+      <div class="cell__head"><span class="cell__place">Róót</span></div>
+      <ul><li data-place="Róót" data-dish="Fennel- og sítrónusúpa með hvítu miso og ristuðu sesami"><span class="dish">Fennel- og sítrónusúpa með hvítu miso og ristuðu sesami <span class="tag">Súpa</span> <span class="alg">Soja</span></span><span class="desc">Fennel- og sítrónusúpa með hvítu miso, borin fram með ristuðu sesami.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Stökkbakaður kjúklingur með nam jim ranch, pikluðum tómötum og steiktum hrísgrjónum"><span class="dish">Stökkbakaður kjúklingur með nam jim ranch, pikluðum tómötum og steiktum hrísgrjónum <span class="tag">Kjúklingur</span></span><span class="desc">Stökkbakaður kjúklingur, borinn fram með nam jim ranch, pikluðum tómötum og steiktum hrísgrjónum.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Ristað blómkál með shawarma-kryddum, Oumph og granatepla–zhoug"><span class="dish">Ristað blómkál með shawarma-kryddum, Oumph og granatepla–zhoug <span class="tag">Vegan</span></span><span class="desc">Ristað blómkál með shawarma-kryddum, borið fram með Oumph og granatepla–zhoug.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Róót" data-dish="Rauðkál með greipaldini, avókadó og ristuðu sesami"><span class="dish">Rauðkál með greipaldini, avókadó og ristuðu sesami <span class="tag">Vegan</span></span><span class="desc">Rauðkálssalat með greipaldini, avókadó og ristuðu sesami.</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div><div class="cell">
+      <div class="cell__head"><span class="cell__place">Makona</span>
+        <span class="wx" title="Núna við Borgartún 26"><b class="wx__now">–°</b> feels like <span class="wx__feels">–°</span> <span class="wx__sky"></span></span></div>
+      <ul><li data-place="Makona" data-dish="Klassískur kjúklinga parmesan"><span class="dish">Klassískur kjúklinga parmesan <span class="tag">KJÚKLINGUR</span> <span class="alg">Mjólkurvörur · Glúten · Egg</span></span><span class="desc">ristaður með tómötum, bráðnum cheddar og parmesan osti</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Spaghetti með trufflum"><span class="dish">Spaghetti með trufflum <span class="tag">PASTA</span> <span class="alg">Mjólkurvörur · Glúten</span></span><span class="desc">með sveppum, beikoni og parmesan</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Vegan enchiladas"><span class="dish">Vegan enchiladas <span class="tag">VEGAN</span> <span class="alg">Soja · Glúten</span></span><span class="desc">fylltar með svartbaunum , spínati og með guacamole</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li><li data-place="Makona" data-dish="Hrísgrjónagrautur"><span class="dish">Hrísgrjónagrautur <span class="tag">KAKA</span> <span class="alg">Mjólkurvörur</span></span><span class="desc">með kanelsykri og rababarasultu</span>
+        <details class="rv"><summary>Gefa umsögn</summary><div class="rv__body"></div></details></li></ul>
+    </div>
+    </section>
+  </div>
+  <footer class="sources">
+    <span>Ofnæmi merkt við rétti (Róót áætlað)</span>
+    <span>Róót — <a href="https://rootbistro.is/matsedill" target="_blank" rel="noreferrer">rootbistro.is</a></span><span>Makona — <a href="https://makona.is/lunch" target="_blank" rel="noreferrer">makona.is</a></span>
+    <span id="hits" style="margin-left:auto"></span>
+  </footer>
+</div>
+
+<script>
+if (location.hostname.endsWith('github.io')) {
+  fetch('https://abacus.jasoncameron.dev/hit/pieceofgit-vikumatsedill/pageviews')
+    .then(r => r.json())
+    .then(j => { document.getElementById('hits').textContent = j.value + ' heims\u00f3knir'; })
+    .catch(() => {});
+}
+</script>
+<script type="module" src="../reviews/ui.mjs"></script>

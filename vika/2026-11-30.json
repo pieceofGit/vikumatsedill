@@ -1,0 +1,423 @@
+{
+  "generatedAt": "30. nóvember 2026",
+  "places": [
+    {
+      "name": "Róót",
+      "url": "https://rootbistro.is/matsedill",
+      "week": "30. Nóvember - 4. Desember",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Graskers- og eplasúpa (V)",
+              "desc": "Silkimjúk súpa úr ofnbökuðu graskeri og eplum með engiferi, múskati og ristuðum graskersfræjum.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Paprikukjúklingur að ungverskum hætti með steinseljukartöflum og sýrðum rjóma",
+              "desc": "Kjúklingur í mildri paprikusósu að ungverskum hætti, borinn fram með steinseljukartöflum og sýrðum rjóma.",
+              "tag": "Kjúklingur",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Ýsa í salsa verde-brauðhjúp með steinseljukartöflum og sítrónu",
+              "desc": "Ofnbökuð ýsa í stökkum brauðhjúp með salsa verde, borin fram með steinseljukartöflum og sítrónu.",
+              "tag": "Fiskur",
+              "allergens": [
+                "G"
+              ]
+            },
+            {
+              "name": "Ratatouille með hvítum baunum",
+              "desc": "Hægeldað eggaldin, kúrbítur, paprika og tómatar með hvítum baunum.",
+              "tag": "Vegan",
+              "allergens": [
+                "E"
+              ],
+              "info": {
+                "term": "Ratatouille",
+                "title": "Ratatouille",
+                "info": "Ratatouille is a traditional French vegetable dish originating in the Provence region of southern France, particularly associated with Nice and its surrounding region.",
+                "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ratatouille_home_cooked.jpg/330px-Ratatouille_home_cooked.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Ratatouille"
+              }
+            },
+            {
+              "name": "Rauðkál með greipaldini, avókadó og ristuðu sesami",
+              "desc": "Rauðkálssalat með greipaldini, avókadó og ristuðu sesami.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Blómkáls- og kartöflusúpa",
+              "desc": "Ristað blómkál og kartöflur með hvítlauk, timían og stökkum fræjum.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Beef Bourguignon með kartöflumús og ostabrauði",
+              "desc": "Hægeldaður nautapottréttur að frönskum hætti, borinn fram með kartöflumús og ostabrauði.",
+              "tag": "Nautakjöt",
+              "allergens": [
+                "G"
+              ],
+              "info": {
+                "term": "Beef Bourguignon",
+                "title": "Beef bourguignon",
+                "info": "Beef bourguignon or bœuf bourguignon, is a French stew of beef braised in red wine, often red Burgundy, and beef stock, typically flavored with carrots, onions, garlic, and a bouquet garni, and garnished with pearl onions and mushrooms.",
+                "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Beef_bourguignon_NYT.jpg/330px-Beef_bourguignon_NYT.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Beef_bourguignon"
+              }
+            },
+            {
+              "name": "Sveppa- og linsubauna-bourguignon með kartöflumús",
+              "desc": "Hægeldaðir sveppir og linsubaunir í djúpri sósu að frönskum hætti, bornir fram með kartöflumús.",
+              "tag": "Vegan",
+              "allergens": []
+            },
+            {
+              "name": "Rósakáls- og grænkálssalat",
+              "desc": "Ristað rósakál, grænkál og graskersfræ með eplaediksvinaigrette og steinselju.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Mexíkósk kjúklingasúpa",
+              "desc": "Krydduð kjúklingasúpa að mexíkóskum hætti með tómötum, chili og lime.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Lasagne með hvítlauksbrauði",
+              "desc": "Klassískt lasagne með nauta- og grísakjötsragú, béchamel, tómötum og osti.",
+              "tag": "Nautakjöt",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Steiktur saltfiskur í alioli-hjúp með kremuðu spínati og catalana-sósu",
+              "desc": "Pönnusteiktur saltfiskur í hvítlauks-alioli-hjúp, borinn fram með kremuðu spínati og katalónskri tómat- og paprikusósu.",
+              "tag": "Fiskur",
+              "allergens": []
+            },
+            {
+              "name": "Polenta með smjörbauna-puttanesca",
+              "desc": "Mjúk polenta með smjörbaunum, tómötum, ólífum, kapers, kúrbít og basil.",
+              "tag": "Vegan",
+              "allergens": [
+                "D"
+              ],
+              "info": {
+                "term": "Polenta",
+                "title": "Polenta",
+                "info": "Polenta is an Italian dish of boiled cornmeal that was historically made from other grains.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Cotechino-Servito-Polenta-Lenticchie.jpg/330px-Cotechino-Servito-Polenta-Lenticchie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Polenta"
+              }
+            },
+            {
+              "name": "Brokkolíhrásalat með trönuberjum og ristuðum graskersfræjum",
+              "desc": "Stökkt brokkolíhrásalat með trönuberjum, rauðlauk og ristuðum graskersfræjum.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Blaðlauks- og kartöflusúpa (V)",
+              "desc": "Blaðlauks-og kartöflusúpa með graslauksolíu.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Jólagljáður hamborgarhryggur með gratín-kartöflum og rauðvínssósu",
+              "desc": "Hamborgarhryggur með hátíðargljáa, borinn fram með gratín-kartöflum og rauðvínssósu.",
+              "tag": "Kjöt",
+              "allergens": []
+            },
+            {
+              "name": "Blómkálssteik marineruð í sumac og tahini",
+              "desc": "Ofnbökuð blómkálssteik marineruð í sumac og tahini, með ferskum kryddjurtum og granateplum.",
+              "tag": "Vegan",
+              "allergens": []
+            },
+            {
+              "name": "Hátíðar-Waldorfsalat með eplum, sellerí og vínberjum",
+              "desc": "Hátíðlegt salat með stökkum eplum, sellerí og vínberjum í léttri dressingu.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Kínversk súrsæt og sterk sveppasúpa",
+              "desc": "Sveppasúpa með hvítkáli, gulrótum, engifer, hvítlauk, soja, hrísgrjónaediki og sesamolíu.",
+              "tag": "Súpa",
+              "allergens": [
+                "S"
+              ]
+            },
+            {
+              "name": "Víetnamskt kjúklingakarrí með jasmine-hrísgrjónum",
+              "desc": "Víetnamskt kjúklingakarrí með kókosmjólk, sítrónugrasi og sætum kartöflum, borið fram með jasmine-hrísgrjónum.",
+              "tag": "Kjúklingur",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Falafel með hummus, rauðlauk, raita og arabísku brauði",
+              "desc": "Falafel úr kjúklingabaunum og kryddjurtum, með hummus, rauðlauk, vegan raita úr sojajógúrt og arabísku brauði.",
+              "tag": "Vegan",
+              "allergens": [
+                "D",
+                "G",
+                "S"
+              ],
+              "info": {
+                "term": "Falafel",
+                "title": "Falafel",
+                "info": "Falafel is a deep-fried ball or patty-shaped fritter of Egyptian origin that features in Middle Eastern cuisine, particularly Levantine cuisines.",
+                "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/330px-Falafels_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Falafel"
+              }
+            },
+            {
+              "name": "Kramdar gúrkur með ananas, taíbasilíku og chili–lime-dressingu",
+              "desc": "Kramdar gúrkur og ananas með taíbasilíku og chili–lime-dressingu.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Makona",
+      "url": "https://makona.is/lunch",
+      "week": "nóvember 30 - desember 4",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Íslensk kjötsúpa",
+              "desc": "með rótargrænmeti",
+              "tag": "SÚPA",
+              "allergens": []
+            },
+            {
+              "name": "Heimalagaður plokkfiskur, ýsa og kartöflur, bræddur ostur",
+              "desc": "með rúgbrauði og bernaisesósu",
+              "tag": "FISKUR",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Tacos með hæg elduðu lime og chili nautakjöti",
+              "desc": "með bræddum osti og heimagerðu salsa",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Vegan penne-pasta primavera",
+              "desc": "með kjúklingabaunum, svörtum baunum og gljáð tófú",
+              "tag": "VEGAN",
+              "allergens": [
+                "S",
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð sveppasúpa",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Svínasnitsel",
+              "desc": "með rjóma sveppasósu og fersku timjan, rabarbarasultu og grænum baunum",
+              "tag": "SVÍNAKJÖT",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Teriyaki kjúklingur með sushi hrísgrjónum",
+              "desc": "með chili mæjónes, sojasósu, pikkluðu káli og steiktum sætum kartöflum",
+              "tag": "KJÚKLINGUR",
+              "allergens": [
+                "S"
+              ],
+              "info": {
+                "term": "Teriyaki",
+                "title": "Teriyaki",
+                "info": "Teriyaki is a cooking technique in which foods are broiled or grilled with a glaze of soy sauce, mirin, and sugar.",
+                "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/22nd_June_2012_Teriyaki_Duck.jpg/330px-22nd_June_2012_Teriyaki_Duck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Teriyaki"
+              }
+            },
+            {
+              "name": "Vegan indverskar vefjur",
+              "desc": "með indverskri fyllingu, apríkósum, kjúklingabaunum og tómötum, apríkósu sósu",
+              "tag": "VEGAN",
+              "allergens": [
+                "S",
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Brokkolí og cheddar súpa",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Kjötbollur í brúnni sósu",
+              "desc": "með grænum baunum, pikklað hvítkál, kartöflumús og rababarasultu",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Grísk souvlaki kjúklinga skál",
+              "desc": "með hvítlaukssósu, hrísgrjónum, agúrku, konfekt tómötum, rauðlauk og svörtum ólífum",
+              "tag": "KJÚKLINGUR",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Fyllt cannelloni",
+              "desc": "með spínati, baunum, vegan fetaosti, sítrónu og sveppa fyllingu",
+              "tag": "VEGAN",
+              "allergens": [
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Tómat og basilíku súpa",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": []
+            },
+            {
+              "name": "Gljáður hamborgarahryggur",
+              "desc": "með hunangi og sinnepi, ananas, smælki og portvínssósu",
+              "tag": "SVÍNAKJÖT",
+              "allergens": []
+            },
+            {
+              "name": "Bökuð ýsa með sítrónu",
+              "desc": ", smjör, smælki með dilli og heimagerðu remúlaði",
+              "tag": "FISKUR",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Vegan thai satay núðlur",
+              "desc": "með tofu, kókos, lime og hnetusósu (Hn)",
+              "tag": "VEGAN",
+              "allergens": [
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Mexíkósk kjúklingasúpa með cheddar osti, nachos og osti",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Nautasteik og bearnaise sósa",
+              "desc": "með ristuðum hvítlauk og parmesan kartöflur",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "E"
+              ]
+            },
+            {
+              "name": "vegan fylltar paprikur",
+              "desc": ",mexíkósk fylling með baunum og maís, nachos og guacamole",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ]
+            },
+            {
+              "name": "Heit karamellu- og eplakaka með vanilluís",
+              "desc": "",
+              "tag": "KAKA",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

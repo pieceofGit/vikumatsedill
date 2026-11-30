@@ -1,0 +1,420 @@
+{
+  "generatedAt": "16. nóvember 2026",
+  "places": [
+    {
+      "name": "Róót",
+      "url": "https://rootbistro.is/matsedill",
+      "week": "16.-20. Nóvember",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Grjónagrautur með kanilsykri",
+              "desc": "Hægeldaður grjónagrautur úr mjólk og hrísgrjónum, borinn fram með kanilsykri.",
+              "tag": "Súpa",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Persneskur saffran-kjúklingur með jógúrt–myntusósu, granateplum og smælki",
+              "desc": "Kjúklingalæri í saffran- og sítrónumarineringu með jógúrt–myntusósu, granateplum, steinselju og soðnu smælki.",
+              "tag": "Kjúklingur",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Steikt ýsa í raspi með lauksmjöri, kapers og smælki",
+              "desc": "Pönnusteikt ýsa í stökkum raspi með lauksmjöri, kapers, sítrónu og soðnu smælki.",
+              "tag": "Fiskur",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Fylltar paprikur með villisveppum, kínóa og tahinisósu",
+              "desc": "Ofnbakaðar paprikur fylltar með villisveppum, kínóa og lauk, bornar fram með tahinisósu og ferskum kryddjurtum.",
+              "tag": "Vegan",
+              "allergens": []
+            },
+            {
+              "name": "Hvítlauks- og basilmarineraðir kirsuberjatómatar",
+              "desc": "Kirsuberjatómatar marineraðir í ólífuolíu með hvítlauk og ferskri basilíku.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Jarðskokkasúpa með ristuðum heslihnetum og graslauksolíu",
+              "desc": "Maukuð jarðskokkasúpa með kartöflum og lauk, toppuð með ristuðum heslihnetum og graslauksolíu.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Rigatoni bolognese með parmesan og basilíku",
+              "desc": "Rigatoni í hægelduðu kjötragù með tómötum, lauk og gulrótum, borið fram með parmesan og ferskri basilíku.",
+              "tag": "Kjöt",
+              "allergens": [],
+              "info": {
+                "term": "Rigatoni",
+                "title": "Rigatoni",
+                "info": "Rigatoni is a type of pasta.",
+                "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Rigatoni.jpg/330px-Rigatoni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Rigatoni"
+              }
+            },
+            {
+              "name": "Gnocchi með ristuðu graskeri, salvíu og stökkum fræjum",
+              "desc": "Kartöflugnocchi með ofnristuðu graskeri, salvíu, ólífuolíu og stökkum fræjum.",
+              "tag": "Vegan",
+              "allergens": [
+                "G"
+              ],
+              "info": {
+                "term": "Gnocchi",
+                "title": "Gnocchi",
+                "info": "Gnocchi are a varied family of pasta-like dumplings in Italian cuisine.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Gnocchi_di_ricotta_burro_e_salvia.jpg/330px-Gnocchi_di_ricotta_burro_e_salvia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Gnocchi"
+              }
+            },
+            {
+              "name": "Asískt salat með pak choi, appelsínum og yuzu-vinaigrette",
+              "desc": "Pak choi og kál með appelsínum, vorlauk og kóríander í yuzu-vinaigrette.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Léttreykt tómatsúpa með chorizo og basilolíu",
+              "desc": "Léttreykt tómatsúpa með lauk og hvítlauk, toppuð með grilluðum chorizo-teningum og basilolíu.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Harissa-kjúklingur með jógúrt–tahinisósu og jasmine-hrísgrjónum",
+              "desc": "Kjúklingalæri í harissa-marineringu með jógúrt–tahinisósu, sítrónu og jasmine-hrísgrjónum.",
+              "tag": "Kjúklingur",
+              "allergens": [
+                "D"
+              ],
+              "info": {
+                "term": "Harissa",
+                "title": "Harissa",
+                "info": "Harissa is a Tunisian hot chili pepper paste.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG/330px-%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Harissa"
+              }
+            },
+            {
+              "name": "Þorskur að hætti Miðjarðarhafsins með ólífum, salsa verde og jasmine-hrísgrjónum",
+              "desc": "Þorskur í Miðjarðarhafsmarineringu með tómötum, ólífum og basilíku, borinn fram með salsa verde og jasmine-hrísgrjónum.",
+              "tag": "Fiskur",
+              "allergens": []
+            },
+            {
+              "name": "Harissa-tófú með rótargrænmeti, pistasíum og mangósalsa",
+              "desc": "Harissa-marinerað tófú með ofnristuðu rótargrænmeti, spínati, pistasíum og fersku mangósalsa.",
+              "tag": "Vegan",
+              "allergens": [],
+              "info": {
+                "term": "Harissa",
+                "title": "Harissa",
+                "info": "Harissa is a Tunisian hot chili pepper paste.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG/330px-%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Harissa"
+              }
+            },
+            {
+              "name": "Gúrku-, radísu- og grænbaunasalat með myntu",
+              "desc": "Stökk gúrka, radísur, grænar baunir, mynta, hampfræ og sítrónuvinaigrette.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Græn karrísúpa með rótargrænmeti, kóríander og lime",
+              "desc": "Græn karrísúpa með kókosmjólk og rótargrænmeti, borin fram með kóríander og lime.",
+              "tag": "Súpa",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Lambaprime með rósmarínkartöflum, ristuðu rótargrænmeti og rauðvínssósu",
+              "desc": "Steikt lambaprime með ofnbökuðum rósmarínkartöflum, ristuðu rótargrænmeti og rauðvínssósu.",
+              "tag": "Lambakjöt",
+              "allergens": []
+            },
+            {
+              "name": "Hnetusteik með rósmarínkartöflum, ristuðu rótargrænmeti og villisveppasósu",
+              "desc": "Ofnbökuð hnetusteik með rósmarínkartöflum, ristuðu rótargrænmeti og villisveppasósu.",
+              "tag": "Vegan",
+              "allergens": []
+            },
+            {
+              "name": "Eggaldinsalat með chermoula",
+              "desc": "Ofnbakað eggaldin með chermoula úr kóríander, steinselju, hvítlauk og sítrónu.",
+              "tag": "Vegan",
+              "allergens": [
+                "E"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Aspassúpa með estragoni og stökkum brauðteningum",
+              "desc": "Maukuð aspassúpa með kartöflum, lauk og estragoni, toppuð með stökkum brauðteningum.",
+              "tag": "Súpa",
+              "allergens": [
+                "G"
+              ]
+            },
+            {
+              "name": "Líbanskt nauta-arayes í pítubrauði með toum, súrsuðum rauðlauk og sumac",
+              "desc": "Pítubrauð fyllt með krydduðu nautahakki, lauk og steinselju, grillað stökkt og borið fram með toum-hvítlaukssósu, súrsuðum rauðlauk og sumac.",
+              "tag": "Nautakjöt",
+              "allergens": [
+                "G"
+              ]
+            },
+            {
+              "name": "Steiktir sveppir og spínat á rjómalagaðri polentu með furuhnetum og gremolata",
+              "desc": "Steiktir sveppir og spínat á rjómalagaðri polentu með ristuðum furuhnetum og sítrónu–kryddjurtagremolata.",
+              "tag": "",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Spergilkálssalat með granateplum og sinnepsvinaigrette",
+              "desc": "Marinerað spergilkál með granateplum, steinselju og graslauk í sinnepsvinaigrette.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Makona",
+      "url": "https://makona.is/lunch",
+      "week": "nóvember 16 - 20",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð sítrónu og kjúklingasúpa",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Steikt lúða",
+              "desc": "í smjöri og sætum lauk, kapers, steinselju og lime pestó",
+              "tag": "FISKUR",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Tælenskur kjúklingur í rauðu karrý",
+              "desc": "með bambus, gulrótum, engifer, kókos og lime laufum",
+              "tag": "KJÚKLINGUR",
+              "allergens": []
+            },
+            {
+              "name": "Brokkál og grænar bauna makkarónur",
+              "desc": "með spínati, kjúklingabaunum og tofu",
+              "tag": "VEGAN",
+              "allergens": [
+                "S",
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð sveppasúpa",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Lamba gyros í pítubrauði",
+              "desc": "með chili sósu, hvítlauks pítusósu og tabouleh salat",
+              "tag": "LAMBAKJÖT",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Nautakjöts píta",
+              "desc": "með lauk, pítu sósu, fersku salati, tómötum, chili og jógúrt dressingu",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Tandoori ristuð grænmetis spjót",
+              "desc": "með zucchini, rauðri papriku, kirsuberjatómötum og tandoori sósu",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ],
+              "info": {
+                "term": "Tandoori",
+                "title": "Tandoor",
+                "info": "A tandoor is a large vase-shaped oven, usually made of clay.",
+                "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Luxury_tandoor.png/330px-Luxury_tandoor.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Tandoor"
+              }
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Sjávarréttasúpa með rækjum og fennel",
+              "desc": "(Skel)",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Rjómalagaður þorskhnakki",
+              "desc": "með sítrónu og sinnepi, bakaður aspas og bakaðri kartöflu með sýrðum rjóma og graslauk",
+              "tag": "FISKUR",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Indverskur tandoori kjúklingur",
+              "desc": ",rjómalöguð tandoori sósa með kókos hrísgrjónum og naan brauði",
+              "tag": "KJÚKLINGUR",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Vegan kókos og linsubauna grýta",
+              "desc": "með túmerik, gulrótum, kóríander og brúnum hrísgrjónum",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "Mexíkósk kjúklingasúpa",
+              "desc": "með nachos, sýrðum rjóma og osti",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Steikt ýsa í brauðraspi",
+              "desc": "með bökuðum kartöflum, kokteilsósu, sítrónusneið og ferskt salat",
+              "tag": "FISKUR",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Spagetti bolognaise",
+              "desc": "með nautahakki, parmesanosti, kotasælu og hvítlauksbrauði",
+              "tag": "PASTA",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Vegan alfredo",
+              "desc": "með villisveppasósu, spaghetti og ferskum kryddjurtum",
+              "tag": "VEGAN",
+              "allergens": [
+                "S",
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð gulróta- og graskerssúpa með engifer",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Hreindýra hamborgari,",
+              "desc": "með parmesan og trufflu kartöflum, hvítlauks sveppum, brio osti, trönuberjasultu og mæjónes",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Vegan-fyllt butternut grasker",
+              "desc": "með trönuberjum, quinoa, granateplum og grilluðu grænmeti",
+              "tag": "VEGAN",
+              "allergens": []
+            },
+            {
+              "name": "Möndlugrautur",
+              "desc": "með kirsuberja sósu, möndlum og rjóma (Hn)",
+              "tag": "KAKA",
+              "allergens": [
+                "D"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
