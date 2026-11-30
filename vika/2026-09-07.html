@@ -105,7 +105,38 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:900px){.board{grid-template-columns:1fr;grid-template-rows:none}
   .col{grid-row:auto;grid-template-rows:none;display:flex;flex-direction:column}
   .col__day{position:sticky;top:0;background:var(--bg);z-index:1}}
+:root[data-season="jol"]{
+  --bg:#f1ece3; --surface:#fffdf9; --ink:#1d1512; --muted:#6b5b52;
+  --line:#e2d6c8; --accent:#a3171c; --accent-soft:#f6e1dc; --pine:#1f5135; --warn:#a3171c; --stripe:#a3171c; --stripe-2:#fffdf9;
+}
+@media (prefers-color-scheme: dark){:root[data-season="jol"]:not([data-theme="light"]){
+  --bg:#0b1510; --surface:#13201a; --ink:#f1ebe0; --muted:#a39a88;
+  --line:#26382d; --accent:#e9bd62; --accent-soft:#2a2a1c; --pine:#ef7b72; --warn:#ef7b72; --stripe:#d0443b; --stripe-2:#efe6d6;
+}}
+:root[data-season="jol"][data-theme="dark"]{
+  --bg:#0b1510; --surface:#13201a; --ink:#f1ebe0; --muted:#a39a88;
+  --line:#26382d; --accent:#e9bd62; --accent-soft:#2a2a1c; --pine:#ef7b72; --warn:#ef7b72; --stripe:#d0443b; --stripe-2:#efe6d6;
+}
+[data-season="jol"] h1::after{content:" \2744\FE0E";color:var(--pine);font-size:.6em;vertical-align:.35em}
+[data-season="jol"] .masthead .week{color:var(--pine)}
+[data-season="jol"] .col__day{border-bottom:0;padding-bottom:calc(.4rem + 4px);
+  background:repeating-linear-gradient(-45deg,var(--stripe) 0 6px,var(--stripe-2) 6px 12px) bottom/100% 4px no-repeat,var(--bg)}
+[data-season="jol"] .col.today .col__day{background-size:100% 6px;padding-bottom:calc(.4rem + 6px)}
+[data-season="jol"] .cell__place{color:var(--pine);background:color-mix(in srgb,var(--pine) 12%,transparent)}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow i{position:absolute;top:-1rem;color:var(--muted);opacity:.55;font-style:normal;
+  animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(240deg)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
+[data-season="jol"] .wrap{position:relative;z-index:1}
 </style>
+<script>
+{
+  const now = new Date(), y = now.getFullYear();
+  const advent = new Date(y, 11, 3); advent.setDate(3 - advent.getDay());
+  if (now >= advent || (now.getMonth() === 0 && now.getDate() <= 6)) document.documentElement.dataset.season = 'jol';
+}
+</script>
 <div class="wrap">
   <header class="masthead">
     <h1>Vikumatseðill</h1>
@@ -232,6 +263,19 @@ const WX = { 0: '☀️ Heiðskírt', 1: '🌤 Léttskýjað', 2: '⛅ Hálfský
   51: '🌦 Súld', 53: '🌦 Súld', 55: '🌦 Súld', 56: '🌧 Frostúði', 57: '🌧 Frostúði', 61: '🌧 Rigning', 63: '🌧 Rigning', 65: '🌧 Mikil rigning',
   66: '🌧 Frostrigning', 67: '🌧 Frostrigning', 71: '🌨 Snjókoma', 73: '🌨 Snjókoma', 75: '🌨 Mikil snjókoma', 77: '🌨 Snjókorn',
   80: '🌦 Skúrir', 81: '🌦 Skúrir', 82: '⛈ Miklar skúrir', 85: '🌨 Éljagangur', 86: '🌨 Éljagangur', 95: '⛈ Þrumuveður', 96: '⛈ Þrumuveður', 99: '⛈ Þrumuveður' };
+if (document.documentElement.dataset.season === 'jol') {
+  const snow = document.createElement('div');
+  snow.className = 'snow';
+  snow.setAttribute('aria-hidden', 'true');
+  for (let i = 0; i < 40; i++) {
+    const f = document.createElement('i');
+    f.textContent = '\u2744\uFE0E';
+    const dur = 9 + Math.random() * 12;
+    f.style.cssText = 'left:' + Math.random() * 100 + '%;font-size:' + (.5 + Math.random() * .8) + 'rem;animation-duration:' + dur + 's;animation-delay:-' + Math.random() * dur + 's;--drift:' + (Math.random() * 8 - 4) + 'rem';
+    snow.append(f);
+  }
+  document.body.prepend(snow);
+}
 let weather, hits = '';
 function decorate() {
   document.getElementById('hits').textContent = hits;
