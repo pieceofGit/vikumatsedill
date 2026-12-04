@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T05:04:18.243Z",
+ "generatedAt": "2026-12-04T05:58:27.179Z",
  "gameweek": 14,
  "gameweekName": "Gameweek 14",
  "deadline": "2026-12-05T11:00:00Z",
@@ -21,10 +21,10 @@
    "xgc": 14.6,
    "minutes": 1048,
    "starts": 12,
-   "owned": 36.9,
+   "owned": 37.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 51951,
+   "priceMomentum": 91903,
    "fixtures": [
     {
      "gw": 14,
@@ -76,10 +76,10 @@
    "xgc": 15.84,
    "minutes": 1159,
    "starts": 13,
-   "owned": 76.2,
+   "owned": 76.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 28779,
+   "priceMomentum": 49315,
    "fixtures": [
     {
      "gw": 14,
@@ -131,10 +131,10 @@
    "xgc": 16.46,
    "minutes": 1071,
    "starts": 13,
-   "owned": 51.4,
+   "owned": 51.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 18637,
+   "priceMomentum": 34843,
    "fixtures": [
     {
      "gw": 14,
@@ -178,7 +178,7 @@
    "name": "Ødegaard",
    "club": "ARS",
    "position": "MID",
-   "price": 6.7,
+   "price": 6.6,
    "form": 4.8,
    "ppg": 4.5,
    "total": 58,
@@ -186,10 +186,10 @@
    "xgc": 10.43,
    "minutes": 1060,
    "starts": 13,
-   "owned": 15.8,
+   "owned": 15.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -17082,
+   "priceMomentum": -39948,
    "fixtures": [
     {
      "gw": 14,
@@ -237,14 +237,14 @@
    "form": 4.2,
    "ppg": 5,
    "total": 60,
-   "xgi90": 0.5,
-   "xgc": 13.49,
+   "xgi90": 0.49,
+   "xgc": 13.38,
    "minutes": 949,
    "starts": 12,
-   "owned": 35.7,
+   "owned": 35.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -31918,
+   "priceMomentum": -55980,
    "fixtures": [
     {
      "gw": 14,
@@ -296,10 +296,10 @@
    "xgc": 21.39,
    "minutes": 1169,
    "starts": 13,
-   "owned": 16.1,
+   "owned": 16.4,
    "status": "a",
    "news": null,
-   "priceMomentum": 22966,
+   "priceMomentum": 46958,
    "fixtures": [
     {
      "gw": 14,
@@ -347,14 +347,14 @@
    "form": 3.5,
    "ppg": 5.2,
    "total": 52,
-   "xgi90": 0.47,
-   "xgc": 11.43,
+   "xgi90": 0.48,
+   "xgc": 11.31,
    "minutes": 694,
    "starts": 9,
-   "owned": 9.2,
+   "owned": 9.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 9625,
+   "priceMomentum": 16323,
    "fixtures": [
     {
      "gw": 14,
@@ -406,10 +406,10 @@
    "xgc": 11.49,
    "minutes": 1149,
    "starts": 13,
-   "owned": 42.8,
+   "owned": 42.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 6177,
+   "priceMomentum": 6371,
    "fixtures": [
     {
      "gw": 14,
@@ -461,10 +461,10 @@
    "xgc": 17.27,
    "minutes": 1121,
    "starts": 13,
-   "owned": 11.8,
+   "owned": 11.7,
    "status": "a",
    "news": null,
-   "priceMomentum": -3248,
+   "priceMomentum": -6254,
    "fixtures": [
     {
      "gw": 14,
@@ -516,10 +516,10 @@
    "xgc": 12.96,
    "minutes": 892,
    "starts": 10,
-   "owned": 17.9,
+   "owned": 18,
    "status": "a",
    "news": null,
-   "priceMomentum": 3381,
+   "priceMomentum": 7589,
    "fixtures": [
     {
      "gw": 14,
@@ -571,10 +571,10 @@
    "xgc": 20.15,
    "minutes": 1150,
    "starts": 13,
-   "owned": 51,
+   "owned": 49.3,
    "status": "a",
    "news": null,
-   "priceMomentum": -185091,
+   "priceMomentum": -350369,
    "fixtures": [
     {
      "gw": 14,
@@ -618,7 +618,7 @@
    "name": "Calafiori",
    "club": "ARS",
    "position": "DEF",
-   "price": 5.8,
+   "price": 5.7,
    "form": 1.8,
    "ppg": 4.8,
    "total": 58,
@@ -626,10 +626,10 @@
    "xgc": 9.09,
    "minutes": 902,
    "starts": 11,
-   "owned": 45,
+   "owned": 44,
    "status": "a",
    "news": null,
-   "priceMomentum": -69153,
+   "priceMomentum": -160683,
    "fixtures": [
     {
      "gw": 14,
@@ -681,10 +681,10 @@
    "xgc": 20,
    "minutes": 1148,
    "starts": 13,
-   "owned": 22,
+   "owned": 21,
    "status": "a",
    "news": null,
-   "priceMomentum": -138846,
+   "priceMomentum": -239099,
    "fixtures": [
     {
      "gw": 14,
@@ -736,10 +736,10 @@
    "xgc": 13.67,
    "minutes": 832,
    "starts": 10,
-   "owned": 6.5,
+   "owned": 6.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -18498,
+   "priceMomentum": -34523,
    "fixtures": [
     {
      "gw": 14,
@@ -791,10 +791,10 @@
    "xgc": 0,
    "minutes": 0,
    "starts": 0,
-   "owned": 13.5,
+   "owned": 13.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -5848,
+   "priceMomentum": -12690,
    "fixtures": [
     {
      "gw": 14,
@@ -860,7 +860,7 @@
      "difficulty": 2
     }
    ],
-   "xgi90": 0.5,
+   "xgi90": 0.49,
    "form": 4.2
   },
   {
@@ -874,7 +874,7 @@
      "difficulty": 2
     }
    ],
-   "xgi90": 0.47,
+   "xgi90": 0.48,
    "form": 3.5
   },
   {
@@ -929,7 +929,7 @@
      "form": 5,
      "xgi90": 0.02,
      "ease": 3.4,
-     "owned": 25.6,
+     "owned": 25.8,
      "fixtures": [
       {
        "gw": 14,
@@ -960,7 +960,7 @@
      "form": 5,
      "xgi90": 0,
      "ease": 3.4,
-     "owned": 9.7,
+     "owned": 10,
      "fixtures": [
       {
        "gw": 14,
@@ -1037,7 +1037,7 @@
      "form": 6,
      "xgi90": 0.57,
      "ease": 3.2,
-     "owned": 30.8,
+     "owned": 31.3,
      "fixtures": [
       {
        "gw": 14,
@@ -1068,7 +1068,7 @@
      "form": 6.2,
      "xgi90": 0.74,
      "ease": 3.2,
-     "owned": 10.6,
+     "owned": 10.7,
      "fixtures": [
       {
        "gw": 14,
@@ -1145,7 +1145,7 @@
      "form": 11,
      "xgi90": 0.46,
      "ease": 3,
-     "owned": 27.2,
+     "owned": 28.5,
      "fixtures": [
       {
        "gw": 14,
@@ -1176,7 +1176,7 @@
      "form": 8.2,
      "xgi90": 0.45,
      "ease": 3,
-     "owned": 11.1,
+     "owned": 13.6,
      "fixtures": [
       {
        "gw": 14,
@@ -1207,7 +1207,7 @@
      "form": 7,
      "xgi90": 0.6,
      "ease": 2.8,
-     "owned": 11.9,
+     "owned": 12.3,
      "fixtures": [
       {
        "gw": 14,
