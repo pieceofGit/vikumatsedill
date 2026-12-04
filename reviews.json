@@ -638,5 +638,35 @@
   "text": "",
   "name": "Fjölnir",
   "key": "481b97b907baaff30e0719010ec22bbe8c8d2762736ce0aadcaeb50929318b0b"
+ },
+ {
+  "id": "UlbSFqhO7NAU",
+  "time": 1796381228,
+  "place": "Róót",
+  "dish": "Jólagljáður hamborgarhryggur með gratín-kartöflum og rauðvínssósu",
+  "rating": 2,
+  "text": "",
+  "name": "Fjölnir",
+  "key": "cbd3f01ea187804a5df29c723750ddf770953ad24d79910cd9088b53c9d670f9"
+ },
+ {
+  "id": "CtWVdkOOBQcG",
+  "time": 1796381267,
+  "place": "Makona",
+  "dish": "Bökuð ýsa með sítrónu",
+  "rating": 4,
+  "text": "",
+  "name": "",
+  "key": "e2c4a554ea308e4d52200d7485c217c572a39bf7e19ca90e3a29abb6258189ad"
+ },
+ {
+  "id": "b6UXX4dExgii",
+  "time": 1796381287,
+  "place": "Róót",
+  "dish": "Steiktur saltfiskur í alioli-hjúp með kremuðu spínati og catalana-sósu",
+  "rating": 2,
+  "text": "alltof saltur",
+  "name": "",
+  "key": "82a944bad22e5be3bbb428334add573c0624f3dc715ab9e736b92321b0438922"
  }
 ]
