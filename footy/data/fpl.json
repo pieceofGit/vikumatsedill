@@ -1,16 +1,16 @@
 {
- "fetchedAt": "2026-12-04T05:58:25.869Z",
+ "fetchedAt": "2026-12-05T14:24:11.831Z",
  "teamId": 6870928,
  "name": "How's it Goink?",
  "manager": "Fjölnir Þrastarson",
- "gameweek": 13,
- "gameweekName": "Gameweek 13",
- "picksFrom": 13,
+ "gameweek": 14,
+ "gameweekName": "Gameweek 14",
+ "picksFrom": 14,
  "bank": 1.3,
- "squadValue": 103.9,
- "overallPoints": 710,
- "overallRank": 3643507,
- "gameweekPoints": 43,
+ "squadValue": 103.4,
+ "overallPoints": 721,
+ "overallRank": 3508743,
+ "gameweekPoints": 8,
  "players": [
   {
    "id": 1,
@@ -20,7 +20,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 2
+   "points": 0
   },
   {
    "id": 115,
@@ -30,7 +30,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 5
+   "points": 0
   },
   {
    "id": 8,
@@ -50,7 +50,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 8
+   "points": 0
   },
   {
    "id": 40,
@@ -60,7 +60,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 2
+   "points": 3
   },
   {
    "id": 53,
@@ -70,7 +70,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 2
+   "points": 0
   },
   {
    "id": 154,
@@ -80,7 +80,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 2
+   "points": 5
   },
   {
    "id": 15,
@@ -90,7 +90,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 2
+   "points": 0
   },
   {
    "id": 411,
@@ -100,7 +100,7 @@
    "captain": true,
    "vice": false,
    "benched": false,
-   "points": 8
+   "points": 0
   },
   {
    "id": 166,
@@ -110,7 +110,7 @@
    "captain": false,
    "vice": true,
    "benched": false,
-   "points": 2
+   "points": 0
   },
   {
    "id": 138,
@@ -120,7 +120,7 @@
    "captain": false,
    "vice": false,
    "benched": false,
-   "points": 2
+   "points": 0
   },
   {
    "id": 497,
@@ -140,7 +140,7 @@
    "captain": false,
    "vice": false,
    "benched": true,
-   "points": 1
+   "points": 0
   },
   {
    "id": 449,
@@ -150,7 +150,7 @@
    "captain": false,
    "vice": false,
    "benched": true,
-   "points": 3
+   "points": 0
   },
   {
    "id": 279,
@@ -160,7 +160,7 @@
    "captain": false,
    "vice": false,
    "benched": true,
-   "points": 4
+   "points": 0
   }
  ]
 }
