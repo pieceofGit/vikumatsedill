@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:59:12.616Z",
+ "generatedAt": "2026-12-10T20:54:50.650Z",
  "gameweek": 15,
  "gameweekName": "Gameweek 15",
  "deadline": "2026-12-12T13:30:00Z",
@@ -21,10 +21,10 @@
    "xgc": 18.06,
    "minutes": 1249,
    "starts": 14,
-   "owned": 77,
+   "owned": 77.1,
    "status": "a",
    "news": null,
-   "priceMomentum": 44853,
+   "priceMomentum": 50971,
    "fixtures": [
     {
      "gw": 15,
@@ -76,10 +76,10 @@
    "xgc": 15.42,
    "minutes": 1123,
    "starts": 13,
-   "owned": 37.7,
+   "owned": 37.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -62863,
+   "priceMomentum": -76717,
    "fixtures": [
     {
      "gw": 15,
@@ -131,10 +131,10 @@
    "xgc": 17.95,
    "minutes": 1138,
    "starts": 14,
-   "owned": 52.4,
+   "owned": 52.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 41610,
+   "priceMomentum": 49260,
    "fixtures": [
     {
      "gw": 15,
@@ -189,7 +189,7 @@
    "owned": 11.8,
    "status": "a",
    "news": null,
-   "priceMomentum": 12494,
+   "priceMomentum": 13663,
    "fixtures": [
     {
      "gw": 15,
@@ -241,10 +241,10 @@
    "xgc": 22.41,
    "minutes": 1259,
    "starts": 14,
-   "owned": 17.2,
+   "owned": 17.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 22141,
+   "priceMomentum": 26053,
    "fixtures": [
     {
      "gw": 15,
@@ -299,7 +299,7 @@
    "owned": 17.7,
    "status": "a",
    "news": null,
-   "priceMomentum": -21411,
+   "priceMomentum": -24403,
    "fixtures": [
     {
      "gw": 15,
@@ -351,10 +351,10 @@
    "xgc": 20.8,
    "minutes": 1240,
    "starts": 14,
-   "owned": 43,
+   "owned": 42.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -205520,
+   "priceMomentum": -240982,
    "fixtures": [
     {
      "gw": 15,
@@ -409,7 +409,7 @@
    "owned": 42.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 653,
+   "priceMomentum": -290,
    "fixtures": [
     {
      "gw": 15,
@@ -464,7 +464,7 @@
    "owned": 14.7,
    "status": "a",
    "news": null,
-   "priceMomentum": -35837,
+   "priceMomentum": -40134,
    "fixtures": [
     {
      "gw": 15,
@@ -516,10 +516,10 @@
    "xgc": 11.73,
    "minutes": 739,
    "starts": 10,
-   "owned": 9.2,
+   "owned": 9.1,
    "status": "a",
    "news": null,
-   "priceMomentum": -33091,
+   "priceMomentum": -36583,
    "fixtures": [
     {
      "gw": 15,
@@ -571,10 +571,10 @@
    "xgc": 20.55,
    "minutes": 1230,
    "starts": 14,
-   "owned": 17.7,
+   "owned": 17.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -72200,
+   "priceMomentum": -85652,
    "fixtures": [
     {
      "gw": 15,
@@ -626,10 +626,10 @@
    "xgc": 13.86,
    "minutes": 1008,
    "starts": 13,
-   "owned": 33,
+   "owned": 32.8,
    "status": "a",
    "news": null,
-   "priceMomentum": -190500,
+   "priceMomentum": -210920,
    "fixtures": [
     {
      "gw": 15,
@@ -673,7 +673,7 @@
    "name": "Calafiori",
    "club": "ARS",
    "position": "DEF",
-   "price": 5.7,
+   "price": 5.6,
    "form": 0.8,
    "ppg": 4.6,
    "total": 60,
@@ -681,10 +681,10 @@
    "xgc": 9.72,
    "minutes": 962,
    "starts": 12,
-   "owned": 41.6,
+   "owned": 41.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -82255,
+   "priceMomentum": -99658,
    "fixtures": [
     {
      "gw": 15,
@@ -739,7 +739,7 @@
    "owned": 5.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -39001,
+   "priceMomentum": -43843,
    "fixtures": [
     {
      "gw": 15,
@@ -794,7 +794,7 @@
    "owned": 13.3,
    "status": "a",
    "news": null,
-   "priceMomentum": -3851,
+   "priceMomentum": -4483,
    "fixtures": [
     {
      "gw": 15,
@@ -929,7 +929,7 @@
      "form": 5.8,
      "xgi90": 0.02,
      "ease": 3.2,
-     "owned": 26.8,
+     "owned": 26.9,
      "fixtures": [
       {
        "gw": 15,
@@ -991,7 +991,7 @@
      "form": 6.2,
      "xgi90": 0,
      "ease": 2.4,
-     "owned": 14.2,
+     "owned": 14.3,
      "fixtures": [
       {
        "gw": 15,
@@ -1037,7 +1037,7 @@
      "form": 7.8,
      "xgi90": 0.57,
      "ease": 3.2,
-     "owned": 24.3,
+     "owned": 24.5,
      "fixtures": [
       {
        "gw": 15,
@@ -1099,7 +1099,7 @@
      "form": 7.8,
      "xgi90": 0.36,
      "ease": 2.4,
-     "owned": 3.2,
+     "owned": 3.3,
      "fixtures": [
       {
        "gw": 15,
@@ -1128,7 +1128,7 @@
     "name": "Calafiori",
     "club": "ARS",
     "position": "DEF",
-    "price": 5.7,
+    "price": 5.6,
     "rating": 2.15,
     "form": 0.8,
     "ease": 3.4,
@@ -1145,7 +1145,7 @@
      "form": 6,
      "xgi90": 0.12,
      "ease": 3.6,
-     "owned": 5.3,
+     "owned": 5.5,
      "fixtures": [
       {
        "gw": 15,
@@ -1207,7 +1207,7 @@
      "form": 3.8,
      "xgi90": 0.15,
      "ease": 3.2,
-     "owned": 12.3,
+     "owned": 12.4,
      "fixtures": [
       {
        "gw": 15,
