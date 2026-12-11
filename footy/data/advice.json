@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:54:50.650Z",
+ "generatedAt": "2026-12-11T21:59:20.740Z",
  "gameweek": 15,
  "gameweekName": "Gameweek 15",
  "deadline": "2026-12-12T13:30:00Z",
@@ -21,10 +21,10 @@
    "xgc": 18.06,
    "minutes": 1249,
    "starts": 14,
-   "owned": 77.1,
+   "owned": 77.2,
    "status": "a",
    "news": null,
-   "priceMomentum": 50971,
+   "priceMomentum": 68131,
    "fixtures": [
     {
      "gw": 15,
@@ -76,10 +76,10 @@
    "xgc": 15.42,
    "minutes": 1123,
    "starts": 13,
-   "owned": 37.5,
+   "owned": 36.8,
    "status": "a",
    "news": null,
-   "priceMomentum": -76717,
+   "priceMomentum": -129246,
    "fixtures": [
     {
      "gw": 15,
@@ -131,10 +131,10 @@
    "xgc": 17.95,
    "minutes": 1138,
    "starts": 14,
-   "owned": 52.5,
+   "owned": 52.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 49260,
+   "priceMomentum": 74123,
    "fixtures": [
     {
      "gw": 15,
@@ -186,10 +186,10 @@
    "xgc": 18.73,
    "minutes": 1211,
    "starts": 14,
-   "owned": 11.8,
+   "owned": 11.9,
    "status": "a",
    "news": null,
-   "priceMomentum": 13663,
+   "priceMomentum": 17921,
    "fixtures": [
     {
      "gw": 15,
@@ -241,10 +241,10 @@
    "xgc": 22.41,
    "minutes": 1259,
    "starts": 14,
-   "owned": 17.3,
+   "owned": 17.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 26053,
+   "priceMomentum": 38856,
    "fixtures": [
     {
      "gw": 15,
@@ -296,10 +296,10 @@
    "xgc": 14.45,
    "minutes": 916,
    "starts": 10,
-   "owned": 17.7,
+   "owned": 17.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -24403,
+   "priceMomentum": -34260,
    "fixtures": [
     {
      "gw": 15,
@@ -351,10 +351,10 @@
    "xgc": 20.8,
    "minutes": 1240,
    "starts": 14,
-   "owned": 42.6,
+   "owned": 41.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -240982,
+   "priceMomentum": -351175,
    "fixtures": [
     {
      "gw": 15,
@@ -406,10 +406,10 @@
    "xgc": 13,
    "minutes": 1239,
    "starts": 14,
-   "owned": 42.7,
+   "owned": 42.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -290,
+   "priceMomentum": -1082,
    "fixtures": [
     {
      "gw": 15,
@@ -461,10 +461,10 @@
    "xgc": 11.06,
    "minutes": 1121,
    "starts": 14,
-   "owned": 14.7,
+   "owned": 14.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -40134,
+   "priceMomentum": -52670,
    "fixtures": [
     {
      "gw": 15,
@@ -516,10 +516,10 @@
    "xgc": 11.73,
    "minutes": 739,
    "starts": 10,
-   "owned": 9.1,
+   "owned": 9,
    "status": "a",
    "news": null,
-   "priceMomentum": -36583,
+   "priceMomentum": -47604,
    "fixtures": [
     {
      "gw": 15,
@@ -571,10 +571,10 @@
    "xgc": 20.55,
    "minutes": 1230,
    "starts": 14,
-   "owned": 17.6,
+   "owned": 17.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -85652,
+   "priceMomentum": -125675,
    "fixtures": [
     {
      "gw": 15,
@@ -626,10 +626,10 @@
    "xgc": 13.86,
    "minutes": 1008,
    "starts": 13,
-   "owned": 32.8,
+   "owned": 32.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -210920,
+   "priceMomentum": -268990,
    "fixtures": [
     {
      "gw": 15,
@@ -681,10 +681,10 @@
    "xgc": 9.72,
    "minutes": 962,
    "starts": 12,
-   "owned": 41.4,
+   "owned": 40.9,
    "status": "a",
    "news": null,
-   "priceMomentum": -99658,
+   "priceMomentum": -137522,
    "fixtures": [
     {
      "gw": 15,
@@ -736,10 +736,10 @@
    "xgc": 13.84,
    "minutes": 843,
    "starts": 10,
-   "owned": 5.5,
+   "owned": 5.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -43843,
+   "priceMomentum": -58230,
    "fixtures": [
     {
      "gw": 15,
@@ -791,10 +791,10 @@
    "xgc": 0,
    "minutes": 0,
    "starts": 0,
-   "owned": 13.3,
+   "owned": 13.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -4483,
+   "priceMomentum": -7675,
    "fixtures": [
     {
      "gw": 15,
@@ -929,7 +929,7 @@
      "form": 5.8,
      "xgi90": 0.02,
      "ease": 3.2,
-     "owned": 26.9,
+     "owned": 27.1,
      "fixtures": [
       {
        "gw": 15,
@@ -1037,7 +1037,7 @@
      "form": 7.8,
      "xgi90": 0.57,
      "ease": 3.2,
-     "owned": 24.5,
+     "owned": 24.7,
      "fixtures": [
       {
        "gw": 15,
@@ -1068,7 +1068,7 @@
      "form": 6.5,
      "xgi90": 1.23,
      "ease": 3,
-     "owned": 1.2,
+     "owned": 1.3,
      "fixtures": [
       {
        "gw": 15,
@@ -1099,7 +1099,7 @@
      "form": 7.8,
      "xgi90": 0.36,
      "ease": 2.4,
-     "owned": 3.3,
+     "owned": 3.4,
      "fixtures": [
       {
        "gw": 15,
@@ -1145,7 +1145,7 @@
      "form": 6,
      "xgi90": 0.12,
      "ease": 3.6,
-     "owned": 5.5,
+     "owned": 5.9,
      "fixtures": [
       {
        "gw": 15,
@@ -1176,7 +1176,7 @@
      "form": 6.8,
      "xgi90": 0.11,
      "ease": 3,
-     "owned": 9.4,
+     "owned": 9.3,
      "fixtures": [
       {
        "gw": 15,
@@ -1207,7 +1207,7 @@
      "form": 3.8,
      "xgi90": 0.15,
      "ease": 3.2,
-     "owned": 12.4,
+     "owned": 12.8,
      "fixtures": [
       {
        "gw": 15,
