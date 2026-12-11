@@ -698,5 +698,35 @@
   "text": "",
   "name": "Fjölnir",
   "key": "4527d18f14565e490ca96637885de45aac49a3fdb6a905b8036c86a86ec9f764"
+ },
+ {
+  "id": "ldqCfSsEdsWN",
+  "time": 1796991251,
+  "place": "Makona",
+  "dish": "Klassísk jóla humarsúpa",
+  "rating": 3,
+  "text": "",
+  "name": "Fjölnir",
+  "key": "6a263bab605ee3b9b5a036d974a5827b80b6ad8619fc3cf099420e468557272c"
+ },
+ {
+  "id": "sQCuCjo0JSoI",
+  "time": 1796991254,
+  "place": "Makona",
+  "dish": "Indverskur smjörkjúklingur",
+  "rating": 3,
+  "text": "",
+  "name": "Fjölnir",
+  "key": "0e359c03adb9783223d3bdddfad245e3835efc5eac27bfcda8a400d971384928"
+ },
+ {
+  "id": "zkpEOjwhBwcg",
+  "time": 1796991257,
+  "place": "Makona",
+  "dish": "Súrdeigs pizza",
+  "rating": 3,
+  "text": "",
+  "name": "Fjölnir",
+  "key": "e00d82b00306a346e7027d06a03039279c8aceaa4dbbbb33b506832b21d52f18"
  }
 ]
