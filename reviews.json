@@ -678,5 +678,25 @@
   "text": "",
   "name": "Fjölnir",
   "key": "77abc546a15e379f3a6db318680329c483fc70eaf3215e2875a1dd40b0c87a66"
+ },
+ {
+  "id": "25wwda7Isooh",
+  "time": 1796905927,
+  "place": "Makona",
+  "dish": "Purusteik",
+  "rating": 1,
+  "text": "poki af salti",
+  "name": "Fjölnir",
+  "key": "7145bf940e2cd8039651afbb2a99f7447f53b585da28e7c5c76b584996d03bdc"
+ },
+ {
+  "id": "wuO8jMh6YIS4",
+  "time": 1796905953,
+  "place": "Makona",
+  "dish": "Villisveppa pappardelle",
+  "rating": 4,
+  "text": "",
+  "name": "Fjölnir",
+  "key": "4527d18f14565e490ca96637885de45aac49a3fdb6a905b8036c86a86ec9f764"
  }
 ]
