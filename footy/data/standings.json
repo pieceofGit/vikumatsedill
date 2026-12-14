@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T19:57:30.403Z",
+ "fetchedAt": "2026-12-14T22:43:44.398Z",
  "tables": {
   "pl": {
    "name": "Premier League",
@@ -196,6 +196,40 @@
     },
     {
      "rank": 6,
+     "team": "Hull City",
+     "played": 15,
+     "won": 6,
+     "drawn": 6,
+     "lost": 3,
+     "gf": 21,
+     "ga": 14,
+     "gd": 7,
+     "points": 24,
+     "form": [
+      {
+       "r": "L",
+       "opponent": "Newcastle",
+       "score": "1-2"
+      },
+      {
+       "r": "D",
+       "opponent": "Chelsea",
+       "score": "2-2"
+      },
+      {
+       "r": "W",
+       "opponent": "Coventry",
+       "score": "1-0"
+      },
+      {
+       "r": "W",
+       "opponent": "Man Utd",
+       "score": "2-0"
+      }
+     ]
+    },
+    {
+     "rank": 7,
      "team": "Leeds",
      "played": 15,
      "won": 6,
@@ -229,7 +263,7 @@
      ]
     },
     {
-     "rank": 7,
+     "rank": 8,
      "team": "Chelsea",
      "played": 15,
      "won": 7,
@@ -268,7 +302,7 @@
      ]
     },
     {
-     "rank": 8,
+     "rank": 9,
      "team": "Aston Villa",
      "played": 15,
      "won": 5,
@@ -302,7 +336,7 @@
      ]
     },
     {
-     "rank": 9,
+     "rank": 10,
      "team": "Newcastle",
      "played": 15,
      "won": 6,
@@ -341,7 +375,7 @@
      ]
     },
     {
-     "rank": 10,
+     "rank": 11,
      "team": "Bournemouth",
      "played": 15,
      "won": 6,
@@ -380,49 +414,15 @@
      ]
     },
     {
-     "rank": 11,
-     "team": "Hull City",
-     "played": 14,
-     "won": 5,
-     "drawn": 6,
-     "lost": 3,
-     "gf": 19,
-     "ga": 14,
-     "gd": 5,
-     "points": 21,
-     "form": [
-      {
-       "r": "L",
-       "opponent": "Newcastle",
-       "score": "1-2"
-      },
-      {
-       "r": "D",
-       "opponent": "Chelsea",
-       "score": "2-2"
-      },
-      {
-       "r": "W",
-       "opponent": "Coventry",
-       "score": "1-0"
-      },
-      {
-       "r": "W",
-       "opponent": "Man Utd",
-       "score": "2-0"
-      }
-     ]
-    },
-    {
      "rank": 12,
      "team": "Tottenham",
-     "played": 14,
+     "played": 15,
      "won": 5,
      "drawn": 5,
-     "lost": 4,
+     "lost": 5,
      "gf": 16,
-     "ga": 13,
-     "gd": 3,
+     "ga": 15,
+     "gd": 1,
      "points": 20,
      "form": [
       {
@@ -664,13 +664,13 @@
     {
      "rank": 19,
      "team": "Man Utd",
-     "played": 14,
+     "played": 15,
      "won": 2,
      "drawn": 5,
-     "lost": 7,
-     "gf": 18,
-     "ga": 30,
-     "gd": -12,
+     "lost": 8,
+     "gf": 19,
+     "ga": 32,
+     "gd": -13,
      "points": 11,
      "form": [
       {
@@ -703,14 +703,14 @@
     {
      "rank": 20,
      "team": "Crystal Palace",
-     "played": 14,
-     "won": 2,
+     "played": 15,
+     "won": 3,
      "drawn": 2,
      "lost": 10,
-     "gf": 18,
-     "ga": 35,
-     "gd": -17,
-     "points": 8,
+     "gf": 20,
+     "ga": 36,
+     "gd": -16,
+     "points": 11,
      "form": [
       {
        "r": "L",

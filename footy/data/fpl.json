@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T19:57:29.474Z",
+ "fetchedAt": "2026-12-14T22:43:42.975Z",
  "teamId": 6870928,
  "name": "How's it Goink?",
  "manager": "Fjölnir Þrastarson",
@@ -9,7 +9,7 @@
  "bank": 1.3,
  "squadValue": 103.2,
  "overallPoints": 845,
- "overallRank": 2423013,
+ "overallRank": 2528711,
  "gameweekPoints": 95,
  "players": [
   {
@@ -160,7 +160,7 @@
    "captain": false,
    "vice": false,
    "benched": true,
-   "points": 0
+   "points": 9
   }
  ]
 }
