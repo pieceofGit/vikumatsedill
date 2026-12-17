@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:59:25.669Z",
+ "generatedAt": "2026-12-17T11:42:08.298Z",
  "gameweek": 16,
  "gameweekName": "Gameweek 16",
  "deadline": "2026-12-19T11:00:00Z",
@@ -21,10 +21,10 @@
    "xgc": 19.57,
    "minutes": 1339,
    "starts": 15,
-   "owned": 78,
+   "owned": 78.1,
    "status": "a",
    "news": null,
-   "priceMomentum": 58241,
+   "priceMomentum": 62857,
    "fixtures": [
     {
      "gw": 16,
@@ -68,7 +68,7 @@
    "name": "Ødegaard",
    "club": "ARS",
    "position": "MID",
-   "price": 6.6,
+   "price": 6.7,
    "form": 5,
    "ppg": 5,
    "total": 75,
@@ -76,10 +76,10 @@
    "xgc": 12.78,
    "minutes": 1211,
    "starts": 15,
-   "owned": 16.4,
+   "owned": 16.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 200342,
+   "priceMomentum": 235954,
    "fixtures": [
     {
      "gw": 16,
@@ -131,10 +131,10 @@
    "xgc": 18.22,
    "minutes": 1194,
    "starts": 14,
-   "owned": 37,
+   "owned": 37.1,
    "status": "a",
    "news": null,
-   "priceMomentum": 47535,
+   "priceMomentum": 55337,
    "fixtures": [
     {
      "gw": 16,
@@ -189,7 +189,7 @@
    "owned": 31.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -633,
+   "priceMomentum": -2589,
    "fixtures": [
     {
      "gw": 16,
@@ -244,7 +244,7 @@
    "owned": 53.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 50500,
+   "priceMomentum": 57346,
    "fixtures": [
     {
      "gw": 16,
@@ -299,7 +299,7 @@
    "owned": 41.2,
    "status": "a",
    "news": null,
-   "priceMomentum": 94647,
+   "priceMomentum": 101755,
    "fixtures": [
     {
      "gw": 16,
@@ -354,7 +354,7 @@
    "owned": 11.9,
    "status": "a",
    "news": null,
-   "priceMomentum": 6540,
+   "priceMomentum": 9644,
    "fixtures": [
     {
      "gw": 16,
@@ -409,7 +409,7 @@
    "owned": 17.6,
    "status": "a",
    "news": null,
-   "priceMomentum": 23154,
+   "priceMomentum": 23682,
    "fixtures": [
     {
      "gw": 16,
@@ -464,7 +464,7 @@
    "owned": 16.8,
    "status": "a",
    "news": null,
-   "priceMomentum": 17463,
+   "priceMomentum": 18465,
    "fixtures": [
     {
      "gw": 16,
@@ -516,10 +516,10 @@
    "xgc": 12.36,
    "minutes": 794,
    "starts": 11,
-   "owned": 8.7,
+   "owned": 8.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -20176,
+   "priceMomentum": -24397,
    "fixtures": [
     {
      "gw": 16,
@@ -574,7 +574,7 @@
    "owned": 42.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -13665,
+   "priceMomentum": -13452,
    "fixtures": [
     {
      "gw": 16,
@@ -629,7 +629,7 @@
    "owned": 17.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 3336,
+   "priceMomentum": 3728,
    "fixtures": [
     {
      "gw": 16,
@@ -681,10 +681,10 @@
    "xgc": 11.09,
    "minutes": 1032,
    "starts": 13,
-   "owned": 40.4,
+   "owned": 40.3,
    "status": "a",
    "news": null,
-   "priceMomentum": -28063,
+   "priceMomentum": -29906,
    "fixtures": [
     {
      "gw": 16,
@@ -739,7 +739,7 @@
    "owned": 5.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 3107,
+   "priceMomentum": 4126,
    "fixtures": [
     {
      "gw": 16,
@@ -794,7 +794,7 @@
    "owned": 13,
    "status": "a",
    "news": null,
-   "priceMomentum": -10502,
+   "priceMomentum": -11774,
    "fixtures": [
     {
      "gw": 16,
@@ -1037,7 +1037,7 @@
      "form": 6.6,
      "xgi90": 0.57,
      "ease": 3,
-     "owned": 26.9,
+     "owned": 27,
      "fixtures": [
       {
        "gw": 16,
@@ -1068,7 +1068,7 @@
      "form": 3.8,
      "xgi90": 0.54,
      "ease": 3.2,
-     "owned": 31.4,
+     "owned": 31.5,
      "fixtures": [
       {
        "gw": 16,
@@ -1099,7 +1099,7 @@
      "form": 6.6,
      "xgi90": 1.12,
      "ease": 2.6,
-     "owned": 3.1,
+     "owned": 3.2,
      "fixtures": [
       {
        "gw": 16,
@@ -1145,7 +1145,7 @@
      "form": 7,
      "xgi90": 0.14,
      "ease": 3.2,
-     "owned": 11.2,
+     "owned": 11.5,
      "fixtures": [
       {
        "gw": 16,
@@ -1176,7 +1176,7 @@
      "form": 3.8,
      "xgi90": 0.14,
      "ease": 3.6,
-     "owned": 13.8,
+     "owned": 13.9,
      "fixtures": [
       {
        "gw": 16,
