@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:42:08.298Z",
+ "generatedAt": "2026-12-18T11:21:31.655Z",
  "gameweek": 16,
  "gameweekName": "Gameweek 16",
  "deadline": "2026-12-19T11:00:00Z",
@@ -21,10 +21,10 @@
    "xgc": 19.57,
    "minutes": 1339,
    "starts": 15,
-   "owned": 78.1,
+   "owned": 78.2,
    "status": "a",
    "news": null,
-   "priceMomentum": 62857,
+   "priceMomentum": 73301,
    "fixtures": [
     {
      "gw": 16,
@@ -76,10 +76,10 @@
    "xgc": 12.78,
    "minutes": 1211,
    "starts": 15,
-   "owned": 16.7,
+   "owned": 17.4,
    "status": "a",
    "news": null,
-   "priceMomentum": 235954,
+   "priceMomentum": 300848,
    "fixtures": [
     {
      "gw": 16,
@@ -131,10 +131,10 @@
    "xgc": 18.22,
    "minutes": 1194,
    "starts": 14,
-   "owned": 37.1,
+   "owned": 37.2,
    "status": "a",
    "news": null,
-   "priceMomentum": 55337,
+   "priceMomentum": 73296,
    "fixtures": [
     {
      "gw": 16,
@@ -186,10 +186,10 @@
    "xgc": 14.73,
    "minutes": 1098,
    "starts": 14,
-   "owned": 31.6,
+   "owned": 31.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -2589,
+   "priceMomentum": -5494,
    "fixtures": [
     {
      "gw": 16,
@@ -241,10 +241,10 @@
    "xgc": 18.68,
    "minutes": 1228,
    "starts": 15,
-   "owned": 53.5,
+   "owned": 53.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 57346,
+   "priceMomentum": 72653,
    "fixtures": [
     {
      "gw": 16,
@@ -296,10 +296,10 @@
    "xgc": 23.92,
    "minutes": 1330,
    "starts": 15,
-   "owned": 41.2,
+   "owned": 41.4,
    "status": "a",
    "news": null,
-   "priceMomentum": 101755,
+   "priceMomentum": 117151,
    "fixtures": [
     {
      "gw": 16,
@@ -351,10 +351,10 @@
    "xgc": 20.36,
    "minutes": 1301,
    "starts": 15,
-   "owned": 11.9,
+   "owned": 12,
    "status": "a",
    "news": null,
-   "priceMomentum": 9644,
+   "priceMomentum": 15880,
    "fixtures": [
     {
      "gw": 16,
@@ -409,7 +409,7 @@
    "owned": 17.6,
    "status": "a",
    "news": null,
-   "priceMomentum": 23682,
+   "priceMomentum": 23680,
    "fixtures": [
     {
      "gw": 16,
@@ -464,7 +464,7 @@
    "owned": 16.8,
    "status": "a",
    "news": null,
-   "priceMomentum": 18465,
+   "priceMomentum": 19363,
    "fixtures": [
     {
      "gw": 16,
@@ -516,10 +516,10 @@
    "xgc": 12.36,
    "minutes": 794,
    "starts": 11,
-   "owned": 8.6,
+   "owned": 8.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -24397,
+   "priceMomentum": -32686,
    "fixtures": [
     {
      "gw": 16,
@@ -574,7 +574,7 @@
    "owned": 42.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -13452,
+   "priceMomentum": -13337,
    "fixtures": [
     {
      "gw": 16,
@@ -626,10 +626,10 @@
    "xgc": 15.96,
    "minutes": 1006,
    "starts": 11,
-   "owned": 17.5,
+   "owned": 17.6,
    "status": "a",
    "news": null,
-   "priceMomentum": 3728,
+   "priceMomentum": 5449,
    "fixtures": [
     {
      "gw": 16,
@@ -681,10 +681,10 @@
    "xgc": 11.09,
    "minutes": 1032,
    "starts": 13,
-   "owned": 40.3,
+   "owned": 40.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -29906,
+   "priceMomentum": -33450,
    "fixtures": [
     {
      "gw": 16,
@@ -739,7 +739,7 @@
    "owned": 5.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 4126,
+   "priceMomentum": 9509,
    "fixtures": [
     {
      "gw": 16,
@@ -794,7 +794,7 @@
    "owned": 13,
    "status": "a",
    "news": null,
-   "priceMomentum": -11774,
+   "priceMomentum": -14432,
    "fixtures": [
     {
      "gw": 16,
@@ -929,7 +929,7 @@
      "form": 5,
      "xgi90": 0.02,
      "ease": 3.6,
-     "owned": 27.7,
+     "owned": 27.8,
      "fixtures": [
       {
        "gw": 16,
@@ -991,7 +991,7 @@
      "form": 6.4,
      "xgi90": 0,
      "ease": 3.2,
-     "owned": 6.4,
+     "owned": 6.5,
      "fixtures": [
       {
        "gw": 16,
@@ -1029,37 +1029,6 @@
    },
    "options": [
     {
-     "id": 346,
-     "name": "Calvert-Lewin",
-     "club": "LEE",
-     "price": 6.4,
-     "rating": 4.27,
-     "form": 6.6,
-     "xgi90": 0.57,
-     "ease": 3,
-     "owned": 27,
-     "fixtures": [
-      {
-       "gw": 16,
-       "opponent": "FUL",
-       "home": true,
-       "difficulty": 2
-      },
-      {
-       "gw": 17,
-       "opponent": "AVL",
-       "home": false,
-       "difficulty": 3
-      },
-      {
-       "gw": 18,
-       "opponent": "HUL",
-       "home": false,
-       "difficulty": 3
-      }
-     ]
-    },
-    {
      "id": 79,
      "name": "Evanilson",
      "club": "BOU",
@@ -1068,7 +1037,7 @@
      "form": 3.8,
      "xgi90": 0.54,
      "ease": 3.2,
-     "owned": 31.5,
+     "owned": 32,
      "fixtures": [
       {
        "gw": 16,
@@ -1099,7 +1068,7 @@
      "form": 6.6,
      "xgi90": 1.12,
      "ease": 2.6,
-     "owned": 3.2,
+     "owned": 3.4,
      "fixtures": [
       {
        "gw": 16,
@@ -1118,6 +1087,37 @@
        "opponent": "BOU",
        "home": true,
        "difficulty": 3
+      }
+     ]
+    },
+    {
+     "id": 249,
+     "name": "Barry",
+     "club": "EVE",
+     "price": 5.7,
+     "rating": 3.16,
+     "form": 3.8,
+     "xgi90": 0.71,
+     "ease": 2.8,
+     "owned": 11.2,
+     "fixtures": [
+      {
+       "gw": 16,
+       "opponent": "NFO",
+       "home": false,
+       "difficulty": 3
+      },
+      {
+       "gw": 17,
+       "opponent": "SUN",
+       "home": true,
+       "difficulty": 2
+      },
+      {
+       "gw": 18,
+       "opponent": "MCI",
+       "home": true,
+       "difficulty": 4
       }
      ]
     }
@@ -1145,7 +1145,7 @@
      "form": 7,
      "xgi90": 0.14,
      "ease": 3.2,
-     "owned": 11.5,
+     "owned": 11.9,
      "fixtures": [
       {
        "gw": 16,
@@ -1176,7 +1176,7 @@
      "form": 3.8,
      "xgi90": 0.14,
      "ease": 3.6,
-     "owned": 13.9,
+     "owned": 14.1,
      "fixtures": [
       {
        "gw": 16,
@@ -1207,7 +1207,7 @@
      "form": 5.6,
      "xgi90": 0.18,
      "ease": 3,
-     "owned": 2.8,
+     "owned": 2.9,
      "fixtures": [
       {
        "gw": 16,
