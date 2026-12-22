@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T13:01:27.375Z",
+ "generatedAt": "2026-12-22T12:43:37.477Z",
  "fantasy": {
   "name": "How's it Goink?",
   "gameweek": 16,
   "teamId": 6870928,
-  "overallPoints": 896,
-  "overallRank": 3472771
+  "overallPoints": 919,
+  "overallRank": 2811234
  },
  "season": "2026-27",
  "timezone": "Atlantic/Reykjavik",
@@ -140,18 +140,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -540,7 +540,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -843,7 +843,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 2
@@ -1091,18 +1091,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 5
@@ -1185,7 +1185,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -1575,18 +1575,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -2091,18 +2091,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -2777,18 +2777,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -2950,7 +2950,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -3174,18 +3174,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 5
@@ -3232,7 +3232,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -3500,18 +3500,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -3937,7 +3937,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -4068,18 +4068,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -4941,7 +4941,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -5143,18 +5143,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -5771,18 +5771,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -6124,18 +6124,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -6330,7 +6330,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -6885,18 +6885,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -6940,7 +6940,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -7673,18 +7673,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -7770,18 +7770,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -7932,7 +7932,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -8656,7 +8656,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -8668,18 +8668,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 4
@@ -8833,18 +8833,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -9597,18 +9597,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -9855,7 +9855,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -10220,18 +10220,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -10364,7 +10364,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -10485,18 +10485,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 4
@@ -10614,7 +10614,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -11449,18 +11449,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -11923,7 +11923,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -12022,18 +12022,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -12346,7 +12346,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -12535,18 +12535,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -12975,7 +12975,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -13128,18 +13128,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -13344,18 +13344,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -13432,7 +13432,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -13788,18 +13788,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -14031,7 +14031,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -14142,18 +14142,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -14575,7 +14575,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -14999,18 +14999,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 4
@@ -15054,7 +15054,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -15744,18 +15744,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -16036,18 +16036,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -16056,7 +16056,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 4
@@ -16362,18 +16362,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -17209,7 +17209,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -17504,18 +17504,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 5
@@ -17618,18 +17618,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -17865,7 +17865,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -18299,7 +18299,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -18516,18 +18516,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -18587,7 +18587,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -18809,18 +18809,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -19088,18 +19088,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -19422,7 +19422,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -19528,7 +19528,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -19680,18 +19680,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -20231,7 +20231,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 2
@@ -20298,18 +20298,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 5
@@ -20672,18 +20672,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -20918,7 +20918,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -21135,7 +21135,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -21183,18 +21183,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -21657,18 +21657,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -21817,7 +21817,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -21998,18 +21998,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 4
@@ -22228,7 +22228,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -22400,7 +22400,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 1
@@ -22734,18 +22734,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -22943,18 +22943,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -23116,7 +23116,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -23525,7 +23525,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -23799,18 +23799,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [],
@@ -23900,7 +23900,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -24209,18 +24209,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "count": 3
@@ -24367,18 +24367,18 @@
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": false
-     },
-     {
       "name": "Ødegaard",
       "position": "MID",
       "captain": false,
       "vice": false,
       "benched": false
+     },
+     {
+      "name": "Calafiori",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": true
      }
     ],
     "away": [
@@ -24585,7 +24585,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 2
