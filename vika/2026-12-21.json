@@ -1,0 +1,267 @@
+{
+  "generatedAt": "22. desember 2026",
+  "places": [
+    {
+      "name": "Róót",
+      "url": "https://rootbistro.is/matsedill",
+      "week": "21. - 23. Desember",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Blómkáls- og kartöflusúpa",
+              "desc": "Ristað blómkál og kartöflur með hvítlauk, timían og stökkum fræjum.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Kjötbollur í brúnni sósu með smælki og týtuberjasultu",
+              "desc": "Steiktar kjötbollur í brúnni sósu, bornar fram með ristuðu smælki og týtuberjasultu.",
+              "tag": "Kjöt",
+              "allergens": []
+            },
+            {
+              "name": "Langa í Orly með kryddjurtaremúlaði",
+              "desc": "Stökk langa í léttum Orly-hjúp með sítrónu- og kryddjurtaremúlaði og volgu salati úr gulrótum, sykurbaunum og vorlauk.",
+              "tag": "Fiskur",
+              "allergens": []
+            },
+            {
+              "name": "Pasta með basilpestó, ristuðum kirsuberjatómötum og klettasalati",
+              "desc": "Pasta í vegan basilpestói með ristuðum kirsuberjatómötum og fersku klettasalati.",
+              "tag": "Vegan",
+              "allergens": [
+                "G"
+              ]
+            },
+            {
+              "name": "Nýrnabaunasalat með rauðlauk, steinselju og sítrónu",
+              "desc": "Nýrnabaunir með rauðlauk, ferskri steinselju og sítrónuvinaigrette.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Maíssúpa með límónu og kóríander",
+              "desc": "Brenndur maís, mildur chilipipar og vorlaukur.",
+              "tag": "Súpa",
+              "allergens": []
+            },
+            {
+              "name": "Chili con carne",
+              "desc": "Nautahakk með rauðum nýrnabaunum, paprikum, tómötum og chilíkryddum, borið fram með hrísgrjónum.",
+              "tag": "Nautakjöt",
+              "allergens": []
+            },
+            {
+              "name": "Chili sin carne með hrísgrjónum, vegan sýrðum rjóma og nachos",
+              "desc": "Baunir og grænmeti hægeldað með paprikum, tómötum og chilíkryddum, borið fram með hrísgrjónum, vegan sýrðum rjóma og nachos.",
+              "tag": "Vegan",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Hvítkáls- og gulrótarhrásalat með sellerífræjum",
+              "desc": "Hvítkáls- og gulrótahrásalat með vegan majónesi, Dijon-sinnepi, eplaediki og sellerífræjum.",
+              "tag": "Vegan",
+              "allergens": [
+                "E"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Frönsk lauksúpa",
+              "desc": "Borin fram með brauðteningum og osti",
+              "tag": "Súpa",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Steikt lambalæri með svörtum hvítlauk, béarnaise og portersósu",
+              "desc": "Steikt lambalæri marinerað í svörtum hvítlauk, borið fram með béarnaise-sósu, portersósu, steiktum kartöflum og grillaðri papriku.",
+              "tag": "Lambakjöt",
+              "allergens": []
+            },
+            {
+              "name": "Graskersrisotto",
+              "desc": "Kremað risotto með ofnbökuðu graskeri, blaðlauk og ristuðum graskersfræjum.",
+              "tag": "Vegan",
+              "allergens": []
+            },
+            {
+              "name": "Hátíðar-Waldorfsalat með eplum, sellerí og vínberjum",
+              "desc": "Hátíðlegt salat með stökkum eplum, sellerí og vínberjum í léttri dressingu.",
+              "tag": "Vegan",
+              "allergens": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Makona",
+      "url": "https://makona.is/lunch",
+      "week": "21.–25. desember 2026",
+      "days": [
+        {
+          "day": "Mánudagur",
+          "dishes": [
+            {
+              "name": "Rjómalöguð sveppasúpa",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Heimalagaður Plokkfiskur",
+              "desc": "með rúgbrauði, smjöri og bearnaise sósu og piparosti",
+              "tag": "FISKUR",
+              "allergens": [
+                "D",
+                "G",
+                "E"
+              ]
+            },
+            {
+              "name": "Miðausturlensk shawarma vefja",
+              "desc": "með rifnu lambakjöti, ristaðri papriku og fetaosta sósu, og hrásalati",
+              "tag": "LAMBAKJÖT",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Taílenskt grænmetis karrý",
+              "desc": "með tofu, grænmeti og ristuðum kartöflum",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Þriðjudagur",
+          "dishes": [
+            {
+              "name": "Íslensk kjötsúpa",
+              "desc": "",
+              "tag": "SÚPA",
+              "allergens": []
+            },
+            {
+              "name": "Indverskur tikka marsala kjúklingur",
+              "desc": ",sætar kartöflur, kókos hrísgrjón, og hvítlauks naan brauð",
+              "tag": "KJÚKLINGUR",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Rjómalagað þriggja osta rigatoni",
+              "desc": "með chorizo, klettasalati og hvítlauks sveppir með grilluðu hvítlauksbrauði og parmesan osti",
+              "tag": "PASTA",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Vegan fylltar sætar kartöflur",
+              "desc": "með vegan rjómalagaðri sveppa og spínat fyllingu",
+              "tag": "VEGAN",
+              "allergens": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Miðvikudagur",
+          "dishes": [
+            {
+              "name": "Sjávarréttasúpa með rækjum og fennel",
+              "desc": "(Skel)",
+              "tag": "SÚPA",
+              "allergens": [
+                "D"
+              ]
+            },
+            {
+              "name": "Hægeldað nauta stroganoff",
+              "desc": "með kartöflumús, hvítlauks sveppum og súrdeigsbrauði með smjöri",
+              "tag": "NAUTAKJÖT",
+              "allergens": [
+                "D",
+                "G"
+              ]
+            },
+            {
+              "name": "Harissa kjúklingur með feta flatbrauði",
+              "desc": ",steiktur kjúklingur, hummus, fetaostur, pikklaður laukur og kryddjurta salat",
+              "tag": "KJÚKLINGUR",
+              "allergens": [
+                "D",
+                "G"
+              ],
+              "info": {
+                "term": "Harissa",
+                "title": "Harissa",
+                "info": "Harissa is a Tunisian hot chili pepper paste.",
+                "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG/330px-%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "wiki": "https://en.wikipedia.org/wiki/Harissa"
+              }
+            },
+            {
+              "name": "makkarónur og vegan ostur",
+              "desc": "með brokkolí og muldum vegan fetaosti",
+              "tag": "VEGAN",
+              "allergens": [
+                "S",
+                "G"
+              ]
+            }
+          ]
+        },
+        {
+          "day": "Fimmtudagur",
+          "dishes": [
+            {
+              "name": "LOKAÐ",
+              "desc": "",
+              "tag": "SAMLOKA",
+              "allergens": []
+            }
+          ]
+        },
+        {
+          "day": "Föstudagur",
+          "dishes": [
+            {
+              "name": "LOKAÐ",
+              "desc": "",
+              "tag": "SAMLOKA",
+              "allergens": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
