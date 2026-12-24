@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:21:02.247Z",
+ "generatedAt": "2026-12-24T12:29:58.290Z",
  "gameweek": 17,
  "gameweekName": "Gameweek 17",
  "deadline": "2026-12-26T11:00:00Z",
@@ -24,7 +24,7 @@
    "owned": 78.8,
    "status": "a",
    "news": null,
-   "priceMomentum": 42340,
+   "priceMomentum": 43373,
    "fixtures": [
     {
      "gw": 17,
@@ -76,10 +76,10 @@
    "xgc": 19.7,
    "minutes": 1314,
    "starts": 16,
-   "owned": 55,
+   "owned": 55.2,
    "status": "a",
    "news": null,
-   "priceMomentum": 92958,
+   "priceMomentum": 108269,
    "fixtures": [
     {
      "gw": 17,
@@ -131,10 +131,10 @@
    "xgc": 12.75,
    "minutes": 871,
    "starts": 12,
-   "owned": 8.5,
+   "owned": 8.6,
    "status": "a",
    "news": null,
-   "priceMomentum": 35740,
+   "priceMomentum": 47007,
    "fixtures": [
     {
      "gw": 17,
@@ -189,7 +189,7 @@
    "owned": 17.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 31055,
+   "priceMomentum": 33262,
    "fixtures": [
     {
      "gw": 17,
@@ -241,10 +241,10 @@
    "xgc": 15.45,
    "minutes": 1185,
    "starts": 15,
-   "owned": 30.5,
+   "owned": 30.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -60596,
+   "priceMomentum": -84372,
    "fixtures": [
     {
      "gw": 17,
@@ -296,10 +296,10 @@
    "xgc": 15.62,
    "minutes": 1293,
    "starts": 16,
-   "owned": 19.9,
+   "owned": 20,
    "status": "a",
    "news": null,
-   "priceMomentum": 66774,
+   "priceMomentum": 76339,
    "fixtures": [
     {
      "gw": 17,
@@ -351,10 +351,10 @@
    "xgc": 25.34,
    "minutes": 1420,
    "starts": 16,
-   "owned": 42.2,
+   "owned": 42.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 30525,
+   "priceMomentum": 36314,
    "fixtures": [
     {
      "gw": 17,
@@ -406,10 +406,10 @@
    "xgc": 19.09,
    "minutes": 1274,
    "starts": 15,
-   "owned": 34.8,
+   "owned": 34.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -295429,
+   "priceMomentum": -351852,
    "fixtures": [
     {
      "gw": 17,
@@ -464,7 +464,7 @@
    "owned": 12.1,
    "status": "a",
    "news": null,
-   "priceMomentum": 2823,
+   "priceMomentum": 2984,
    "fixtures": [
     {
      "gw": 17,
@@ -519,7 +519,7 @@
    "owned": 16.8,
    "status": "a",
    "news": null,
-   "priceMomentum": -9312,
+   "priceMomentum": -11997,
    "fixtures": [
     {
      "gw": 17,
@@ -574,7 +574,7 @@
    "owned": 17.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 2877,
+   "priceMomentum": 847,
    "fixtures": [
     {
      "gw": 17,
@@ -629,7 +629,7 @@
    "owned": 42.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 7782,
+   "priceMomentum": 8943,
    "fixtures": [
     {
      "gw": 17,
@@ -684,7 +684,7 @@
    "owned": 5.3,
    "status": "a",
    "news": null,
-   "priceMomentum": -20715,
+   "priceMomentum": -23975,
    "fixtures": [
     {
      "gw": 17,
@@ -736,10 +736,10 @@
    "xgc": 11.09,
    "minutes": 1032,
    "starts": 13,
-   "owned": 38.4,
+   "owned": 38.1,
    "status": "a",
    "news": null,
-   "priceMomentum": -171589,
+   "priceMomentum": -199184,
    "fixtures": [
     {
      "gw": 17,
@@ -791,10 +791,10 @@
    "xgc": 0,
    "minutes": 0,
    "starts": 0,
-   "owned": 12.9,
+   "owned": 13,
    "status": "a",
    "news": null,
-   "priceMomentum": -2941,
+   "priceMomentum": -3166,
    "fixtures": [
     {
      "gw": 17,
@@ -929,7 +929,7 @@
      "form": 6.2,
      "xgi90": 0.01,
      "ease": 3.2,
-     "owned": 28.6,
+     "owned": 28.7,
      "fixtures": [
       {
        "gw": 17,
@@ -1037,7 +1037,7 @@
      "form": 5,
      "xgi90": 0.13,
      "ease": 3.2,
-     "owned": 14.8,
+     "owned": 14.9,
      "fixtures": [
       {
        "gw": 17,
@@ -1099,7 +1099,7 @@
      "form": 5.4,
      "xgi90": 0.1,
      "ease": 2.8,
-     "owned": 15.4,
+     "owned": 15.5,
      "fixtures": [
       {
        "gw": 17,
@@ -1145,7 +1145,7 @@
      "form": 7,
      "xgi90": 0.71,
      "ease": 2.8,
-     "owned": 28.9,
+     "owned": 29.2,
      "fixtures": [
       {
        "gw": 17,
@@ -1168,6 +1168,37 @@
      ]
     },
     {
+     "id": 249,
+     "name": "Barry",
+     "club": "EVE",
+     "price": 5.7,
+     "rating": 3.22,
+     "form": 3.8,
+     "xgi90": 0.66,
+     "ease": 3,
+     "owned": 11.4,
+     "fixtures": [
+      {
+       "gw": 17,
+       "opponent": "SUN",
+       "home": true,
+       "difficulty": 2
+      },
+      {
+       "gw": 18,
+       "opponent": "MCI",
+       "home": true,
+       "difficulty": 4
+      },
+      {
+       "gw": 19,
+       "opponent": "LEE",
+       "home": false,
+       "difficulty": 4
+      }
+     ]
+    },
+    {
      "id": 167,
      "name": "Delap",
      "club": "NFO",
@@ -1176,7 +1207,7 @@
      "form": 4.8,
      "xgi90": 0.49,
      "ease": 2.8,
-     "owned": 1.9,
+     "owned": 2,
      "fixtures": [
       {
        "gw": 17,
@@ -1195,37 +1226,6 @@
        "opponent": "FUL",
        "home": true,
        "difficulty": 2
-      }
-     ]
-    },
-    {
-     "id": 79,
-     "name": "Evanilson",
-     "club": "BOU",
-     "price": 6.7,
-     "rating": 3.13,
-     "form": 3,
-     "xgi90": 0.52,
-     "ease": 3.2,
-     "owned": 29.8,
-     "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "TOT",
-       "home": false,
-       "difficulty": 3
-      },
-      {
-       "gw": 18,
-       "opponent": "CRY",
-       "home": false,
-       "difficulty": 2
-      },
-      {
-       "gw": 19,
-       "opponent": "AVL",
-       "home": true,
-       "difficulty": 3
       }
      ]
     }
