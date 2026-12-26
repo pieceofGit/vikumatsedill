@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25T12:15:33.404Z",
- "gameweek": 17,
- "gameweekName": "Gameweek 17",
- "deadline": "2026-12-26T11:00:00Z",
+ "generatedAt": "2026-12-26T11:42:30.114Z",
+ "gameweek": 18,
+ "gameweekName": "Gameweek 18",
+ "deadline": "2026-12-29T18:00:00Z",
  "horizon": 5,
  "bank": 1.3,
  "sampleWarning": null,
@@ -14,24 +14,18 @@
    "club": "MCI",
    "position": "FWD",
    "price": 15.9,
-   "form": 8.4,
+   "form": 7,
    "ppg": 7.1,
    "total": 114,
    "xgi90": 0.87,
    "xgc": 19.99,
    "minutes": 1429,
    "starts": 16,
-   "owned": 78.8,
+   "owned": 78.6,
    "status": "a",
    "news": null,
-   "priceMomentum": 43141,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "NEW",
-     "home": false,
-     "difficulty": 3
-    },
     {
      "gw": 18,
      "opponent": "EVE",
@@ -55,10 +49,16 @@
      "opponent": "NFO",
      "home": true,
      "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "BHA",
+     "home": false,
+     "difficulty": 4
     }
    ],
-   "ease": 3,
-   "rating": 5.81,
+   "ease": 2.8,
+   "rating": 5.12,
    "captain": true,
    "vice": false,
    "benched": false
@@ -69,24 +69,18 @@
    "club": "BHA",
    "position": "DEF",
    "price": 5.8,
-   "form": 5.8,
+   "form": 4.8,
    "ppg": 6.6,
    "total": 105,
    "xgi90": 0.5,
    "xgc": 19.7,
    "minutes": 1314,
    "starts": 16,
-   "owned": 55.4,
+   "owned": 56,
    "status": "a",
    "news": null,
-   "priceMomentum": 126605,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "FUL",
-     "home": false,
-     "difficulty": 2
-    },
     {
      "gw": 18,
      "opponent": "TOT",
@@ -110,10 +104,16 @@
      "opponent": "BRE",
      "home": false,
      "difficulty": 4
+    },
+    {
+     "gw": 22,
+     "opponent": "MCI",
+     "home": true,
+     "difficulty": 4
     }
    ],
-   "ease": 3.2,
-   "rating": 4.8,
+   "ease": 2.8,
+   "rating": 4.14,
    "captain": false,
    "vice": false,
    "benched": false
@@ -124,24 +124,18 @@
    "club": "AVL",
    "position": "MID",
    "price": 6.2,
-   "form": 6.8,
+   "form": 5.7,
    "ppg": 5.8,
    "total": 75,
    "xgi90": 0.5,
    "xgc": 12.75,
    "minutes": 871,
    "starts": 12,
-   "owned": 8.8,
+   "owned": 9.1,
    "status": "a",
    "news": null,
-   "priceMomentum": 60596,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "LEE",
-     "home": true,
-     "difficulty": 3
-    },
     {
      "gw": 18,
      "opponent": "LIV",
@@ -165,12 +159,73 @@
      "opponent": "MUN",
      "home": true,
      "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "FUL",
+     "home": false,
+     "difficulty": 2
     }
    ],
-   "ease": 3,
-   "rating": 4.29,
+   "ease": 3.2,
+   "rating": 4.04,
    "captain": false,
    "vice": false,
+   "benched": false
+  },
+  {
+   "id": 166,
+   "name": "N.Jackson",
+   "club": "AVL",
+   "position": "FWD",
+   "price": 7,
+   "form": 4.5,
+   "ppg": 5.5,
+   "total": 83,
+   "xgi90": 0.61,
+   "xgc": 15.45,
+   "minutes": 1185,
+   "starts": 15,
+   "owned": 28.6,
+   "status": "a",
+   "news": null,
+   "priceMomentum": 0,
+   "fixtures": [
+    {
+     "gw": 18,
+     "opponent": "LIV",
+     "home": true,
+     "difficulty": 4
+    },
+    {
+     "gw": 19,
+     "opponent": "BOU",
+     "home": false,
+     "difficulty": 3
+    },
+    {
+     "gw": 20,
+     "opponent": "EVE",
+     "home": false,
+     "difficulty": 3
+    },
+    {
+     "gw": 21,
+     "opponent": "MUN",
+     "home": true,
+     "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "FUL",
+     "home": false,
+     "difficulty": 2
+    }
+   ],
+   "ease": 3.2,
+   "rating": 3.82,
+   "captain": false,
+   "vice": true,
    "benched": false
   },
   {
@@ -179,24 +234,18 @@
    "club": "NEW",
    "position": "DEF",
    "price": 5.2,
-   "form": 6.2,
+   "form": 5.2,
    "ppg": 4.9,
    "total": 78,
    "xgi90": 0.14,
    "xgc": 24.72,
    "minutes": 1439,
    "starts": 16,
-   "owned": 17.7,
+   "owned": 17.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 34281,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "MCI",
-     "home": true,
-     "difficulty": 4
-    },
     {
      "gw": 18,
      "opponent": "NFO",
@@ -220,68 +269,19 @@
      "opponent": "FUL",
      "home": true,
      "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "ARS",
+     "home": false,
+     "difficulty": 5
     }
    ],
-   "ease": 3,
-   "rating": 4.16,
+   "ease": 2.8,
+   "rating": 3.67,
    "captain": false,
    "vice": false,
-   "benched": false
-  },
-  {
-   "id": 166,
-   "name": "N.Jackson",
-   "club": "AVL",
-   "position": "FWD",
-   "price": 7,
-   "form": 5.4,
-   "ppg": 5.5,
-   "total": 83,
-   "xgi90": 0.61,
-   "xgc": 15.45,
-   "minutes": 1185,
-   "starts": 15,
-   "owned": 29.9,
-   "status": "a",
-   "news": null,
-   "priceMomentum": -111225,
-   "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "LEE",
-     "home": true,
-     "difficulty": 3
-    },
-    {
-     "gw": 18,
-     "opponent": "LIV",
-     "home": true,
-     "difficulty": 4
-    },
-    {
-     "gw": 19,
-     "opponent": "BOU",
-     "home": false,
-     "difficulty": 3
-    },
-    {
-     "gw": 20,
-     "opponent": "EVE",
-     "home": false,
-     "difficulty": 3
-    },
-    {
-     "gw": 21,
-     "opponent": "MUN",
-     "home": true,
-     "difficulty": 2
-    }
-   ],
-   "ease": 3,
-   "rating": 4.04,
-   "captain": false,
-   "vice": true,
-   "benched": false
+   "benched": true
   },
   {
    "id": 15,
@@ -289,24 +289,18 @@
    "club": "ARS",
    "position": "MID",
    "price": 6.8,
-   "form": 4.4,
+   "form": 3.7,
    "ppg": 4.8,
    "total": 77,
    "xgi90": 0.52,
    "xgc": 15.62,
    "minutes": 1293,
    "starts": 16,
-   "owned": 20.1,
+   "owned": 20.5,
    "status": "a",
    "news": null,
-   "priceMomentum": 88465,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2
-    },
     {
      "gw": 18,
      "opponent": "FUL",
@@ -330,123 +324,19 @@
      "opponent": "HUL",
      "home": false,
      "difficulty": 3
-    }
-   ],
-   "ease": 3.6,
-   "rating": 3.78,
-   "captain": false,
-   "vice": false,
-   "benched": false
-  },
-  {
-   "id": 40,
-   "name": "Rogers",
-   "club": "CHE",
-   "position": "MID",
-   "price": 8,
-   "form": 3.8,
-   "ppg": 4.8,
-   "total": 76,
-   "xgi90": 0.39,
-   "xgc": 25.34,
-   "minutes": 1420,
-   "starts": 16,
-   "owned": 42.4,
-   "status": "a",
-   "news": null,
-   "priceMomentum": 47374,
-   "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "COV",
-     "home": false,
-     "difficulty": 2
     },
     {
-     "gw": 18,
-     "opponent": "IPS",
-     "home": false,
-     "difficulty": 2
-    },
-    {
-     "gw": 19,
+     "gw": 22,
      "opponent": "NEW",
      "home": true,
      "difficulty": 3
-    },
-    {
-     "gw": 20,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2
-    },
-    {
-     "gw": 21,
-     "opponent": "SUN",
-     "home": true,
-     "difficulty": 2
     }
    ],
-   "ease": 3.8,
-   "rating": 3.64,
+   "ease": 3.4,
+   "rating": 3.39,
    "captain": false,
    "vice": false,
    "benched": false
-  },
-  {
-   "id": 68,
-   "name": "Tavernier",
-   "club": "BOU",
-   "position": "MID",
-   "price": 6.8,
-   "form": 3.6,
-   "ppg": 5.2,
-   "total": 84,
-   "xgi90": 0.56,
-   "xgc": 19.09,
-   "minutes": 1274,
-   "starts": 15,
-   "owned": 33.4,
-   "status": "a",
-   "news": null,
-   "priceMomentum": -423797,
-   "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "TOT",
-     "home": false,
-     "difficulty": 3
-    },
-    {
-     "gw": 18,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2
-    },
-    {
-     "gw": 19,
-     "opponent": "AVL",
-     "home": true,
-     "difficulty": 3
-    },
-    {
-     "gw": 20,
-     "opponent": "BHA",
-     "home": false,
-     "difficulty": 4
-    },
-    {
-     "gw": 21,
-     "opponent": "IPS",
-     "home": true,
-     "difficulty": 2
-    }
-   ],
-   "ease": 3.2,
-   "rating": 3.41,
-   "captain": false,
-   "vice": false,
-   "benched": true
   },
   {
    "id": 279,
@@ -454,7 +344,7 @@
    "club": "HUL",
    "position": "DEF",
    "price": 4.2,
-   "form": 5,
+   "form": 4.2,
    "ppg": 4.6,
    "total": 73,
    "xgi90": 0.08,
@@ -464,14 +354,8 @@
    "owned": 12.1,
    "status": "a",
    "news": null,
-   "priceMomentum": 2811,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "LIV",
-     "home": true,
-     "difficulty": 4
-    },
     {
      "gw": 18,
      "opponent": "LEE",
@@ -495,38 +379,38 @@
      "opponent": "ARS",
      "home": true,
      "difficulty": 4
+    },
+    {
+     "gw": 22,
+     "opponent": "IPS",
+     "home": false,
+     "difficulty": 2
     }
    ],
-   "ease": 2.6,
-   "rating": 3.37,
+   "ease": 3,
+   "rating": 3.3,
    "captain": false,
    "vice": false,
    "benched": true
   },
   {
-   "id": 154,
-   "name": "Palmer",
+   "id": 40,
+   "name": "Rogers",
    "club": "CHE",
    "position": "MID",
-   "price": 9.5,
-   "form": 3.4,
-   "ppg": 4.1,
-   "total": 66,
-   "xgi90": 0.37,
-   "xgc": 24.05,
-   "minutes": 1348,
-   "starts": 15,
-   "owned": 16.8,
+   "price": 8,
+   "form": 3.2,
+   "ppg": 4.8,
+   "total": 76,
+   "xgi90": 0.39,
+   "xgc": 25.34,
+   "minutes": 1420,
+   "starts": 16,
+   "owned": 43,
    "status": "a",
    "news": null,
-   "priceMomentum": -14927,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "COV",
-     "home": false,
-     "difficulty": 2
-    },
     {
      "gw": 18,
      "opponent": "IPS",
@@ -550,13 +434,74 @@
      "opponent": "SUN",
      "home": true,
      "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "LEE",
+     "home": false,
+     "difficulty": 4
     }
    ],
-   "ease": 3.8,
-   "rating": 3.17,
+   "ease": 3.4,
+   "rating": 3.19,
    "captain": false,
    "vice": false,
    "benched": false
+  },
+  {
+   "id": 68,
+   "name": "Tavernier",
+   "club": "BOU",
+   "position": "MID",
+   "price": 6.8,
+   "form": 3,
+   "ppg": 5.2,
+   "total": 84,
+   "xgi90": 0.56,
+   "xgc": 19.09,
+   "minutes": 1274,
+   "starts": 15,
+   "owned": 30.3,
+   "status": "a",
+   "news": null,
+   "priceMomentum": 0,
+   "fixtures": [
+    {
+     "gw": 18,
+     "opponent": "CRY",
+     "home": false,
+     "difficulty": 2
+    },
+    {
+     "gw": 19,
+     "opponent": "AVL",
+     "home": true,
+     "difficulty": 3
+    },
+    {
+     "gw": 20,
+     "opponent": "BHA",
+     "home": false,
+     "difficulty": 4
+    },
+    {
+     "gw": 21,
+     "opponent": "IPS",
+     "home": true,
+     "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "NFO",
+     "home": false,
+     "difficulty": 3
+    }
+   ],
+   "ease": 3.2,
+   "rating": 3.17,
+   "captain": false,
+   "vice": false,
+   "benched": true
   },
   {
    "id": 391,
@@ -564,24 +509,18 @@
    "club": "MCI",
    "position": "DEF",
    "price": 5.5,
-   "form": 4.2,
+   "form": 3.5,
    "ppg": 4.1,
    "total": 66,
    "xgi90": 0.26,
    "xgc": 16.38,
    "minutes": 1096,
    "starts": 12,
-   "owned": 17.4,
+   "owned": 17.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -2264,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "NEW",
-     "home": false,
-     "difficulty": 3
-    },
     {
      "gw": 18,
      "opponent": "EVE",
@@ -605,10 +544,71 @@
      "opponent": "NFO",
      "home": true,
      "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "BHA",
+     "home": false,
+     "difficulty": 4
     }
    ],
-   "ease": 3,
-   "rating": 3.11,
+   "ease": 2.8,
+   "rating": 2.76,
+   "captain": false,
+   "vice": false,
+   "benched": false
+  },
+  {
+   "id": 154,
+   "name": "Palmer",
+   "club": "CHE",
+   "position": "MID",
+   "price": 9.5,
+   "form": 2.8,
+   "ppg": 4.1,
+   "total": 66,
+   "xgi90": 0.37,
+   "xgc": 24.05,
+   "minutes": 1348,
+   "starts": 15,
+   "owned": 16.9,
+   "status": "a",
+   "news": null,
+   "priceMomentum": 0,
+   "fixtures": [
+    {
+     "gw": 18,
+     "opponent": "IPS",
+     "home": false,
+     "difficulty": 2
+    },
+    {
+     "gw": 19,
+     "opponent": "NEW",
+     "home": true,
+     "difficulty": 3
+    },
+    {
+     "gw": 20,
+     "opponent": "CRY",
+     "home": false,
+     "difficulty": 2
+    },
+    {
+     "gw": 21,
+     "opponent": "SUN",
+     "home": true,
+     "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "LEE",
+     "home": false,
+     "difficulty": 4
+    }
+   ],
+   "ease": 3.4,
+   "rating": 2.75,
    "captain": false,
    "vice": false,
    "benched": false
@@ -619,24 +619,18 @@
    "club": "ARS",
    "position": "GKP",
    "price": 6.2,
-   "form": 2.2,
+   "form": 1.8,
    "ppg": 4.5,
    "total": 72,
    "xgi90": 0,
    "xgc": 17.56,
    "minutes": 1419,
    "starts": 16,
-   "owned": 42.7,
+   "owned": 42.8,
    "status": "a",
    "news": null,
-   "priceMomentum": 10980,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2
-    },
     {
      "gw": 18,
      "opponent": "FUL",
@@ -660,10 +654,71 @@
      "opponent": "HUL",
      "home": false,
      "difficulty": 3
+    },
+    {
+     "gw": 22,
+     "opponent": "NEW",
+     "home": true,
+     "difficulty": 3
     }
    ],
-   "ease": 3.6,
-   "rating": 2.75,
+   "ease": 3.4,
+   "rating": 2.51,
+   "captain": false,
+   "vice": false,
+   "benched": false
+  },
+  {
+   "id": 8,
+   "name": "Calafiori",
+   "club": "ARS",
+   "position": "DEF",
+   "price": 5.5,
+   "form": 1.2,
+   "ppg": 4.6,
+   "total": 65,
+   "xgi90": 0.21,
+   "xgc": 11.09,
+   "minutes": 1032,
+   "starts": 13,
+   "owned": 36.4,
+   "status": "a",
+   "news": null,
+   "priceMomentum": 0,
+   "fixtures": [
+    {
+     "gw": 18,
+     "opponent": "FUL",
+     "home": false,
+     "difficulty": 2
+    },
+    {
+     "gw": 19,
+     "opponent": "IPS",
+     "home": true,
+     "difficulty": 2
+    },
+    {
+     "gw": 20,
+     "opponent": "BRE",
+     "home": true,
+     "difficulty": 3
+    },
+    {
+     "gw": 21,
+     "opponent": "HUL",
+     "home": false,
+     "difficulty": 3
+    },
+    {
+     "gw": 22,
+     "opponent": "NEW",
+     "home": true,
+     "difficulty": 3
+    }
+   ],
+   "ease": 3.4,
+   "rating": 2.3,
    "captain": false,
    "vice": false,
    "benched": false
@@ -674,24 +729,18 @@
    "club": "BHA",
    "position": "FWD",
    "price": 5.4,
-   "form": 2.6,
+   "form": 2.2,
    "ppg": 3.8,
    "total": 61,
    "xgi90": 0.38,
    "xgc": 15.17,
    "minutes": 994,
    "starts": 12,
-   "owned": 5.2,
+   "owned": 5.1,
    "status": "a",
    "news": null,
-   "priceMomentum": -28038,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "FUL",
-     "home": false,
-     "difficulty": 2
-    },
     {
      "gw": 18,
      "opponent": "TOT",
@@ -715,68 +764,19 @@
      "opponent": "BRE",
      "home": false,
      "difficulty": 4
+    },
+    {
+     "gw": 22,
+     "opponent": "MCI",
+     "home": true,
+     "difficulty": 4
     }
    ],
-   "ease": 3.2,
-   "rating": 2.48,
+   "ease": 2.8,
+   "rating": 2.18,
    "captain": false,
    "vice": false,
    "benched": false
-  },
-  {
-   "id": 8,
-   "name": "Calafiori",
-   "club": "ARS",
-   "position": "DEF",
-   "price": 5.5,
-   "form": 1.4,
-   "ppg": 4.6,
-   "total": 65,
-   "xgi90": 0.21,
-   "xgc": 11.09,
-   "minutes": 1032,
-   "starts": 13,
-   "owned": 37.7,
-   "status": "a",
-   "news": null,
-   "priceMomentum": -231704,
-   "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "CRY",
-     "home": false,
-     "difficulty": 2
-    },
-    {
-     "gw": 18,
-     "opponent": "FUL",
-     "home": false,
-     "difficulty": 2
-    },
-    {
-     "gw": 19,
-     "opponent": "IPS",
-     "home": true,
-     "difficulty": 2
-    },
-    {
-     "gw": 20,
-     "opponent": "BRE",
-     "home": true,
-     "difficulty": 3
-    },
-    {
-     "gw": 21,
-     "opponent": "HUL",
-     "home": false,
-     "difficulty": 3
-    }
-   ],
-   "ease": 3.6,
-   "rating": 2.45,
-   "captain": false,
-   "vice": false,
-   "benched": true
   },
   {
    "id": 497,
@@ -791,17 +791,11 @@
    "xgc": 0,
    "minutes": 0,
    "starts": 0,
-   "owned": 13,
+   "owned": 13.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -3834,
+   "priceMomentum": 0,
    "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "BOU",
-     "home": true,
-     "difficulty": 3
-    },
     {
      "gw": 18,
      "opponent": "BHA",
@@ -825,9 +819,15 @@
      "opponent": "LEE",
      "home": true,
      "difficulty": 3
+    },
+    {
+     "gw": 22,
+     "opponent": "CRY",
+     "home": false,
+     "difficulty": 2
     }
    ],
-   "ease": 2.6,
+   "ease": 2.8,
    "rating": 0,
    "captain": false,
    "vice": false,
@@ -836,74 +836,74 @@
  ],
  "captainRanking": [
   {
-   "name": "De Cuyper",
-   "rating": 8.27,
-   "fixtures": [
-    {
-     "gw": 17,
-     "opponent": "FUL",
-     "home": false,
-     "difficulty": 2
-    }
-   ],
-   "xgi90": 0.5,
-   "form": 5.8
-  },
-  {
    "name": "Haaland",
-   "rating": 7.75,
+   "rating": 7.05,
    "fixtures": [
     {
-     "gw": 17,
-     "opponent": "NEW",
+     "gw": 18,
+     "opponent": "EVE",
      "home": false,
      "difficulty": 3
     }
    ],
    "xgi90": 0.87,
-   "form": 8.4
+   "form": 7
   },
   {
-   "name": "Manzambi",
-   "rating": 6.3,
+   "name": "De Cuyper",
+   "rating": 5.7,
    "fixtures": [
     {
-     "gw": 17,
-     "opponent": "LEE",
-     "home": true,
+     "gw": 18,
+     "opponent": "TOT",
+     "home": false,
      "difficulty": 3
     }
    ],
    "xgi90": 0.5,
-   "form": 6.8
+   "form": 4.8
   },
   {
    "name": "Ødegaard",
-   "rating": 6.13,
+   "rating": 5.67,
    "fixtures": [
     {
-     "gw": 17,
-     "opponent": "CRY",
+     "gw": 18,
+     "opponent": "FUL",
      "home": false,
      "difficulty": 2
     }
    ],
    "xgi90": 0.52,
-   "form": 4.4
+   "form": 3.7
   },
   {
    "name": "Rogers",
-   "rating": 5.73,
+   "rating": 5.33,
    "fixtures": [
     {
-     "gw": 17,
-     "opponent": "COV",
+     "gw": 18,
+     "opponent": "IPS",
      "home": false,
      "difficulty": 2
     }
    ],
    "xgi90": 0.39,
-   "form": 3.8
+   "form": 3.2
+  },
+  {
+   "name": "Palmer",
+   "rating": 4.6,
+   "fixtures": [
+    {
+     "gw": 18,
+     "opponent": "IPS",
+     "home": false,
+     "difficulty": 2
+    }
+   ],
+   "xgi90": 0.37,
+   "form": 2.8
   }
  ],
  "suggestions": [
@@ -915,7 +915,7 @@
     "price": 3.8,
     "rating": 0,
     "form": 0,
-    "ease": 2.6,
+    "ease": 2.8,
     "status": "a",
     "news": null
    },
@@ -925,18 +925,12 @@
      "name": "Verbruggen",
      "club": "BHA",
      "price": 5,
-     "rating": 4.57,
-     "form": 6.2,
+     "rating": 3.92,
+     "form": 5.2,
      "xgi90": 0.01,
-     "ease": 3.2,
-     "owned": 28.8,
+     "ease": 2.8,
+     "owned": 29,
      "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "FUL",
-       "home": false,
-       "difficulty": 2
-      },
       {
        "gw": 18,
        "opponent": "TOT",
@@ -948,6 +942,12 @@
        "opponent": "MUN",
        "home": true,
        "difficulty": 2
+      },
+      {
+       "gw": 20,
+       "opponent": "BOU",
+       "home": true,
+       "difficulty": 3
       }
      ]
     },
@@ -956,18 +956,12 @@
      "name": "Tzolakis",
      "club": "HUL",
      "price": 4.7,
-     "rating": 3.58,
-     "form": 5,
+     "rating": 3.53,
+     "form": 4.2,
      "xgi90": 0,
-     "ease": 2.6,
+     "ease": 3,
      "owned": 14.8,
      "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "LIV",
-       "home": true,
-       "difficulty": 4
-      },
       {
        "gw": 18,
        "opponent": "LEE",
@@ -979,6 +973,12 @@
        "opponent": "SUN",
        "home": false,
        "difficulty": 3
+      },
+      {
+       "gw": 20,
+       "opponent": "NFO",
+       "home": false,
+       "difficulty": 3
       }
      ]
     },
@@ -987,18 +987,12 @@
      "name": "Horníček",
      "club": "NEW",
      "price": 5,
-     "rating": 3,
-     "form": 4.6,
+     "rating": 2.61,
+     "form": 3.8,
      "xgi90": 0,
-     "ease": 3,
+     "ease": 2.8,
      "owned": 1.2,
      "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "MCI",
-       "home": true,
-       "difficulty": 4
-      },
       {
        "gw": 18,
        "opponent": "NFO",
@@ -1010,113 +1004,11 @@
        "opponent": "CHE",
        "home": false,
        "difficulty": 4
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "out": {
-    "name": "Calafiori",
-    "club": "ARS",
-    "position": "DEF",
-    "price": 5.5,
-    "rating": 2.45,
-    "form": 1.4,
-    "ease": 3.6,
-    "status": "a",
-    "news": null
-   },
-   "options": [
-    {
-     "id": 504,
-     "name": "Vuskovic",
-     "club": "BHA",
-     "price": 5.6,
-     "rating": 4.22,
-     "form": 5,
-     "xgi90": 0.13,
-     "ease": 3.2,
-     "owned": 14.9,
-     "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "FUL",
-       "home": false,
-       "difficulty": 2
       },
       {
-       "gw": 18,
-       "opponent": "TOT",
-       "home": false,
-       "difficulty": 3
-      },
-      {
-       "gw": 19,
+       "gw": 20,
        "opponent": "MUN",
-       "home": true,
-       "difficulty": 2
-      }
-     ]
-    },
-    {
-     "id": 60,
-     "name": "Hill",
-     "club": "BOU",
-     "price": 6,
-     "rating": 3.99,
-     "form": 5.2,
-     "xgi90": 0.14,
-     "ease": 3.2,
-     "owned": 13.2,
-     "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "TOT",
        "home": false,
-       "difficulty": 3
-      },
-      {
-       "gw": 18,
-       "opponent": "CRY",
-       "home": false,
-       "difficulty": 2
-      },
-      {
-       "gw": 19,
-       "opponent": "AVL",
-       "home": true,
-       "difficulty": 3
-      }
-     ]
-    },
-    {
-     "id": 334,
-     "name": "Muharemović",
-     "club": "LEE",
-     "price": 5.5,
-     "rating": 3.88,
-     "form": 5.4,
-     "xgi90": 0.1,
-     "ease": 2.8,
-     "owned": 15.5,
-     "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "AVL",
-       "home": false,
-       "difficulty": 3
-      },
-      {
-       "gw": 18,
-       "opponent": "HUL",
-       "home": false,
-       "difficulty": 3
-      },
-      {
-       "gw": 19,
-       "opponent": "EVE",
-       "home": true,
        "difficulty": 3
       }
      ]
@@ -1129,9 +1021,9 @@
     "club": "BHA",
     "position": "FWD",
     "price": 5.4,
-    "rating": 2.48,
-    "form": 2.6,
-    "ease": 3.2,
+    "rating": 2.18,
+    "form": 2.2,
+    "ease": 2.8,
     "status": "a",
     "news": null
    },
@@ -1141,18 +1033,12 @@
      "name": "Calvert-Lewin",
      "club": "LEE",
      "price": 6.5,
-     "rating": 4.43,
-     "form": 7,
+     "rating": 3.99,
+     "form": 5.8,
      "xgi90": 0.71,
      "ease": 2.8,
-     "owned": 29.5,
+     "owned": 30.3,
      "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "AVL",
-       "home": false,
-       "difficulty": 3
-      },
       {
        "gw": 18,
        "opponent": "HUL",
@@ -1164,6 +1050,43 @@
        "opponent": "EVE",
        "home": true,
        "difficulty": 3
+      },
+      {
+       "gw": 20,
+       "opponent": "MCI",
+       "home": true,
+       "difficulty": 4
+      }
+     ]
+    },
+    {
+     "id": 79,
+     "name": "Evanilson",
+     "club": "BOU",
+     "price": 6.7,
+     "rating": 2.94,
+     "form": 2.5,
+     "xgi90": 0.52,
+     "ease": 3.2,
+     "owned": 24.9,
+     "fixtures": [
+      {
+       "gw": 18,
+       "opponent": "CRY",
+       "home": false,
+       "difficulty": 2
+      },
+      {
+       "gw": 19,
+       "opponent": "AVL",
+       "home": true,
+       "difficulty": 3
+      },
+      {
+       "gw": 20,
+       "opponent": "BHA",
+       "home": false,
+       "difficulty": 4
       }
      ]
     },
@@ -1172,18 +1095,12 @@
      "name": "Barry",
      "club": "EVE",
      "price": 5.7,
-     "rating": 3.22,
-     "form": 3.8,
+     "rating": 2.9,
+     "form": 3.2,
      "xgi90": 0.66,
-     "ease": 3,
-     "owned": 11.5,
+     "ease": 2.8,
+     "owned": 11.9,
      "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "SUN",
-       "home": true,
-       "difficulty": 2
-      },
       {
        "gw": 18,
        "opponent": "MCI",
@@ -1195,37 +1112,120 @@
        "opponent": "LEE",
        "home": false,
        "difficulty": 4
-      }
-     ]
-    },
-    {
-     "id": 167,
-     "name": "Delap",
-     "club": "NFO",
-     "price": 5.3,
-     "rating": 3.16,
-     "form": 4.8,
-     "xgi90": 0.49,
-     "ease": 2.8,
-     "owned": 2.1,
-     "fixtures": [
-      {
-       "gw": 17,
-       "opponent": "MUN",
-       "home": false,
-       "difficulty": 3
       },
       {
+       "gw": 20,
+       "opponent": "AVL",
+       "home": true,
+       "difficulty": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": {
+    "name": "Calafiori",
+    "club": "ARS",
+    "position": "DEF",
+    "price": 5.5,
+    "rating": 2.3,
+    "form": 1.2,
+    "ease": 3.4,
+    "status": "a",
+    "news": null
+   },
+   "options": [
+    {
+     "id": 504,
+     "name": "Vuskovic",
+     "club": "BHA",
+     "price": 5.6,
+     "rating": 3.67,
+     "form": 4.2,
+     "xgi90": 0.13,
+     "ease": 2.8,
+     "owned": 15,
+     "fixtures": [
+      {
        "gw": 18,
-       "opponent": "NEW",
+       "opponent": "TOT",
        "home": false,
        "difficulty": 3
       },
       {
        "gw": 19,
-       "opponent": "FUL",
+       "opponent": "MUN",
        "home": true,
        "difficulty": 2
+      },
+      {
+       "gw": 20,
+       "opponent": "BOU",
+       "home": true,
+       "difficulty": 3
+      }
+     ]
+    },
+    {
+     "id": 60,
+     "name": "Hill",
+     "club": "BOU",
+     "price": 6,
+     "rating": 3.64,
+     "form": 4.3,
+     "xgi90": 0.14,
+     "ease": 3.2,
+     "owned": 13,
+     "fixtures": [
+      {
+       "gw": 18,
+       "opponent": "CRY",
+       "home": false,
+       "difficulty": 2
+      },
+      {
+       "gw": 19,
+       "opponent": "AVL",
+       "home": true,
+       "difficulty": 3
+      },
+      {
+       "gw": 20,
+       "opponent": "BHA",
+       "home": false,
+       "difficulty": 4
+      }
+     ]
+    },
+    {
+     "id": 334,
+     "name": "Muharemović",
+     "club": "LEE",
+     "price": 5.5,
+     "rating": 3.56,
+     "form": 4.5,
+     "xgi90": 0.1,
+     "ease": 2.8,
+     "owned": 15.7,
+     "fixtures": [
+      {
+       "gw": 18,
+       "opponent": "HUL",
+       "home": false,
+       "difficulty": 3
+      },
+      {
+       "gw": 19,
+       "opponent": "EVE",
+       "home": true,
+       "difficulty": 3
+      },
+      {
+       "gw": 20,
+       "opponent": "MCI",
+       "home": true,
+       "difficulty": 4
       }
      ]
     }
