@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:21:35.211Z",
+ "generatedAt": "2026-12-29T13:34:00.709Z",
  "gameweek": 18,
  "gameweekName": "Gameweek 18",
  "deadline": "2026-12-29T18:00:00Z",
@@ -21,10 +21,10 @@
    "xgc": 20.96,
    "minutes": 1519,
    "starts": 17,
-   "owned": 79.1,
+   "owned": 79.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 32936,
+   "priceMomentum": 49472,
    "fixtures": [
     {
      "gw": 18,
@@ -76,10 +76,10 @@
    "xgc": 19.76,
    "minutes": 1394,
    "starts": 17,
-   "owned": 56.2,
+   "owned": 56.4,
    "status": "a",
    "news": null,
-   "priceMomentum": 63427,
+   "priceMomentum": 96366,
    "fixtures": [
     {
      "gw": 18,
@@ -119,77 +119,22 @@
    "benched": false
   },
   {
-   "id": 53,
-   "name": "Manzambi",
-   "club": "AVL",
-   "position": "MID",
-   "price": 6.3,
-   "form": 7,
-   "ppg": 5.9,
-   "total": 83,
-   "xgi90": 0.51,
-   "xgc": 13.51,
-   "minutes": 961,
-   "starts": 13,
-   "owned": 10.8,
-   "status": "a",
-   "news": null,
-   "priceMomentum": 187186,
-   "fixtures": [
-    {
-     "gw": 18,
-     "opponent": "LIV",
-     "home": true,
-     "difficulty": 4
-    },
-    {
-     "gw": 19,
-     "opponent": "BOU",
-     "home": false,
-     "difficulty": 3
-    },
-    {
-     "gw": 20,
-     "opponent": "EVE",
-     "home": false,
-     "difficulty": 3
-    },
-    {
-     "gw": 21,
-     "opponent": "MUN",
-     "home": true,
-     "difficulty": 2
-    },
-    {
-     "gw": 22,
-     "opponent": "FUL",
-     "home": false,
-     "difficulty": 2
-    }
-   ],
-   "ease": 3.2,
-   "rating": 4.61,
-   "captain": false,
-   "vice": false,
-   "benched": false
-  },
-  {
    "id": 166,
    "name": "N.Jackson",
    "club": "AVL",
    "position": "FWD",
    "price": 7,
-   "form": 6,
+   "form": 6.8,
    "ppg": 5.8,
    "total": 92,
    "xgi90": 0.62,
    "xgc": 16.12,
    "minutes": 1261,
    "starts": 16,
-   "owned": 29.7,
+   "owned": 29.6,
    "status": "a",
    "news": null,
-   "priceMomentum": 101375,
+   "priceMomentum": 124218,
    "fixtures": [
     {
      "gw": 18,
@@ -223,9 +168,64 @@
     }
    ],
    "ease": 3.2,
-   "rating": 4.5,
+   "rating": 4.8,
    "captain": false,
    "vice": true,
+   "benched": false
+  },
+  {
+   "id": 53,
+   "name": "Manzambi",
+   "club": "AVL",
+   "position": "MID",
+   "price": 6.3,
+   "form": 6.6,
+   "ppg": 5.9,
+   "total": 83,
+   "xgi90": 0.51,
+   "xgc": 13.51,
+   "minutes": 961,
+   "starts": 13,
+   "owned": 11.5,
+   "status": "a",
+   "news": null,
+   "priceMomentum": 265636,
+   "fixtures": [
+    {
+     "gw": 18,
+     "opponent": "LIV",
+     "home": true,
+     "difficulty": 4
+    },
+    {
+     "gw": 19,
+     "opponent": "BOU",
+     "home": false,
+     "difficulty": 3
+    },
+    {
+     "gw": 20,
+     "opponent": "EVE",
+     "home": false,
+     "difficulty": 3
+    },
+    {
+     "gw": 21,
+     "opponent": "MUN",
+     "home": true,
+     "difficulty": 2
+    },
+    {
+     "gw": 22,
+     "opponent": "FUL",
+     "home": false,
+     "difficulty": 2
+    }
+   ],
+   "ease": 3.2,
+   "rating": 4.47,
+   "captain": false,
+   "vice": false,
    "benched": false
   },
   {
@@ -241,10 +241,10 @@
    "xgc": 16.17,
    "minutes": 1383,
    "starts": 17,
-   "owned": 21,
+   "owned": 21.6,
    "status": "a",
    "news": null,
-   "priceMomentum": 57538,
+   "priceMomentum": 117702,
    "fixtures": [
     {
      "gw": 18,
@@ -296,10 +296,10 @@
    "xgc": 26.69,
    "minutes": 1510,
    "starts": 17,
-   "owned": 43.2,
+   "owned": 43.9,
    "status": "a",
    "news": null,
-   "priceMomentum": 30099,
+   "priceMomentum": 84855,
    "fixtures": [
     {
      "gw": 18,
@@ -351,10 +351,10 @@
    "xgc": 26.88,
    "minutes": 1529,
    "starts": 17,
-   "owned": 18.4,
+   "owned": 19,
    "status": "a",
    "news": null,
-   "priceMomentum": 36219,
+   "priceMomentum": 76833,
    "fixtures": [
     {
      "gw": 18,
@@ -406,10 +406,10 @@
    "xgc": 25.46,
    "minutes": 1481,
    "starts": 17,
-   "owned": 12.4,
+   "owned": 12.7,
    "status": "a",
    "news": null,
-   "priceMomentum": 23550,
+   "priceMomentum": 44781,
    "fixtures": [
     {
      "gw": 18,
@@ -461,10 +461,10 @@
    "xgc": 25.39,
    "minutes": 1438,
    "starts": 16,
-   "owned": 16.9,
+   "owned": 17.3,
    "status": "a",
    "news": null,
-   "priceMomentum": 7245,
+   "priceMomentum": 24149,
    "fixtures": [
     {
      "gw": 18,
@@ -516,10 +516,10 @@
    "xgc": 20.43,
    "minutes": 1364,
    "starts": 16,
-   "owned": 29.8,
+   "owned": 28.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -167275,
+   "priceMomentum": -286720,
    "fixtures": [
     {
      "gw": 18,
@@ -571,10 +571,10 @@
    "xgc": 17.35,
    "minutes": 1186,
    "starts": 13,
-   "owned": 17.7,
+   "owned": 17.9,
    "status": "a",
    "news": null,
-   "priceMomentum": 29583,
+   "priceMomentum": 50863,
    "fixtures": [
     {
      "gw": 18,
@@ -626,10 +626,10 @@
    "xgc": 15.23,
    "minutes": 1064,
    "starts": 13,
-   "owned": 5.3,
+   "owned": 5.4,
    "status": "a",
    "news": null,
-   "priceMomentum": 16801,
+   "priceMomentum": 25867,
    "fixtures": [
     {
      "gw": 18,
@@ -681,10 +681,10 @@
    "xgc": 18.11,
    "minutes": 1509,
    "starts": 17,
-   "owned": 42.7,
+   "owned": 42.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -10660,
+   "priceMomentum": -17431,
    "fixtures": [
     {
      "gw": 18,
@@ -736,10 +736,10 @@
    "xgc": 11.43,
    "minutes": 1088,
    "starts": 14,
-   "owned": 35.8,
+   "owned": 34.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -116323,
+   "priceMomentum": -226684,
    "fixtures": [
     {
      "gw": 18,
@@ -791,10 +791,10 @@
    "xgc": 0,
    "minutes": 0,
    "starts": 0,
-   "owned": 12.8,
-   "status": "a",
-   "news": null,
-   "priceMomentum": -4037,
+   "owned": 12.6,
+   "status": "i",
+   "news": "Knee injury - Expected back 3 Jan",
+   "priceMomentum": -25034,
    "fixtures": [
     {
      "gw": 18,
@@ -916,8 +916,8 @@
     "rating": 0,
     "form": 0,
     "ease": 2.8,
-    "status": "a",
-    "news": null
+    "status": "i",
+    "news": "Knee injury - Expected back 3 Jan"
    },
    "options": [
     {
@@ -929,7 +929,7 @@
      "form": 6.3,
      "xgi90": 0.01,
      "ease": 2.8,
-     "owned": 29.2,
+     "owned": 28.9,
      "fixtures": [
       {
        "gw": 18,
@@ -960,7 +960,7 @@
      "form": 4.8,
      "xgi90": 0,
      "ease": 3,
-     "owned": 15.2,
+     "owned": 15.5,
      "fixtures": [
       {
        "gw": 18,
@@ -987,8 +987,8 @@
      "name": "Suzuki",
      "club": "AVL",
      "price": 5.1,
-     "rating": 3.17,
-     "form": 4.3,
+     "rating": 3.37,
+     "form": 4.8,
      "xgi90": 0,
      "ease": 3.2,
      "owned": 3.7,
@@ -1037,7 +1037,7 @@
      "form": 5.5,
      "xgi90": 0.13,
      "ease": 2.8,
-     "owned": 15.3,
+     "owned": 15.2,
      "fixtures": [
       {
        "gw": 18,
@@ -1068,7 +1068,7 @@
      "form": 5,
      "xgi90": 0.14,
      "ease": 3.2,
-     "owned": 13.5,
+     "owned": 13.6,
      "fixtures": [
       {
        "gw": 18,
@@ -1099,7 +1099,7 @@
      "form": 5.5,
      "xgi90": 0.15,
      "ease": 2.8,
-     "owned": 3.2,
+     "owned": 3.4,
      "fixtures": [
       {
        "gw": 18,
@@ -1141,11 +1141,11 @@
      "name": "Trafford",
      "club": "LEE",
      "price": 5.2,
-     "rating": 3.56,
-     "form": 4.8,
+     "rating": 3.41,
+     "form": 4.4,
      "xgi90": 0,
      "ease": 2.8,
-     "owned": 11.5,
+     "owned": 11.7,
      "fixtures": [
       {
        "gw": 18,
