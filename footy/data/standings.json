@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T12:52:21.205Z",
+ "fetchedAt": "2026-12-31T13:09:18.422Z",
  "tables": {
   "pl": {
    "name": "Premier League",
@@ -7,14 +7,14 @@
     {
      "rank": 1,
      "team": "Arsenal",
-     "played": 17,
-     "won": 11,
+     "played": 18,
+     "won": 12,
      "drawn": 5,
      "lost": 1,
-     "gf": 29,
-     "ga": 15,
-     "gd": 14,
-     "points": 38,
+     "gf": 31,
+     "ga": 16,
+     "gd": 15,
+     "points": 41,
      "form": [
       {
        "r": "L",
@@ -123,6 +123,40 @@
     },
     {
      "rank": 4,
+     "team": "Liverpool",
+     "played": 18,
+     "won": 9,
+     "drawn": 6,
+     "lost": 3,
+     "gf": 29,
+     "ga": 19,
+     "gd": 10,
+     "points": 33,
+     "form": [
+      {
+       "r": "W",
+       "opponent": "Bournemouth",
+       "score": "1-0"
+      },
+      {
+       "r": "W",
+       "opponent": "Ipswich",
+       "score": "2-0"
+      },
+      {
+       "r": "D",
+       "opponent": "Nott'm Forest",
+       "score": "2-2"
+      },
+      {
+       "r": "D",
+       "opponent": "Newcastle",
+       "score": "2-2"
+      }
+     ]
+    },
+    {
+     "rank": 5,
      "team": "Leeds",
      "played": 18,
      "won": 8,
@@ -156,84 +190,16 @@
      ]
     },
     {
-     "rank": 5,
-     "team": "Liverpool",
-     "played": 17,
-     "won": 8,
-     "drawn": 6,
-     "lost": 3,
-     "gf": 24,
-     "ga": 17,
-     "gd": 7,
-     "points": 30,
-     "form": [
-      {
-       "r": "W",
-       "opponent": "Bournemouth",
-       "score": "1-0"
-      },
-      {
-       "r": "W",
-       "opponent": "Ipswich",
-       "score": "2-0"
-      },
-      {
-       "r": "D",
-       "opponent": "Nott'm Forest",
-       "score": "2-2"
-      },
-      {
-       "r": "D",
-       "opponent": "Newcastle",
-       "score": "2-2"
-      }
-     ]
-    },
-    {
      "rank": 6,
-     "team": "Aston Villa",
-     "played": 17,
-     "won": 7,
-     "drawn": 7,
-     "lost": 3,
-     "gf": 31,
-     "ga": 23,
-     "gd": 8,
-     "points": 28,
-     "form": [
-      {
-       "r": "W",
-       "opponent": "Tottenham",
-       "score": "3-2"
-      },
-      {
-       "r": "L",
-       "opponent": "Nott'm Forest",
-       "score": "1-2"
-      },
-      {
-       "r": "L",
-       "opponent": "Arsenal",
-       "score": "0-1"
-      },
-      {
-       "r": "L",
-       "opponent": "Brighton",
-       "score": "0-4"
-      }
-     ]
-    },
-    {
-     "rank": 7,
      "team": "Brentford",
-     "played": 17,
-     "won": 6,
+     "played": 18,
+     "won": 7,
      "drawn": 8,
      "lost": 3,
-     "gf": 29,
-     "ga": 17,
-     "gd": 12,
-     "points": 26,
+     "gf": 32,
+     "ga": 18,
+     "gd": 14,
+     "points": 29,
      "form": [
       {
        "r": "W",
@@ -263,16 +229,16 @@
      ]
     },
     {
-     "rank": 8,
+     "rank": 7,
      "team": "Chelsea",
-     "played": 17,
-     "won": 8,
+     "played": 18,
+     "won": 9,
      "drawn": 2,
      "lost": 7,
-     "gf": 33,
+     "gf": 37,
      "ga": 30,
-     "gd": 3,
-     "points": 26,
+     "gd": 7,
+     "points": 29,
      "form": [
       {
        "r": "L",
@@ -302,16 +268,50 @@
      ]
     },
     {
+     "rank": 8,
+     "team": "Aston Villa",
+     "played": 18,
+     "won": 7,
+     "drawn": 7,
+     "lost": 4,
+     "gf": 33,
+     "ga": 28,
+     "gd": 5,
+     "points": 28,
+     "form": [
+      {
+       "r": "W",
+       "opponent": "Tottenham",
+       "score": "3-2"
+      },
+      {
+       "r": "L",
+       "opponent": "Nott'm Forest",
+       "score": "1-2"
+      },
+      {
+       "r": "L",
+       "opponent": "Arsenal",
+       "score": "0-1"
+      },
+      {
+       "r": "L",
+       "opponent": "Brighton",
+       "score": "0-4"
+      }
+     ]
+    },
+    {
      "rank": 9,
      "team": "Newcastle",
-     "played": 17,
+     "played": 18,
      "won": 7,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 6,
-     "gf": 26,
-     "ga": 23,
+     "gf": 28,
+     "ga": 25,
      "gd": 3,
-     "points": 25,
+     "points": 26,
      "form": [
       {
        "r": "W",
@@ -342,6 +342,45 @@
     },
     {
      "rank": 10,
+     "team": "Bournemouth",
+     "played": 18,
+     "won": 7,
+     "drawn": 5,
+     "lost": 6,
+     "gf": 24,
+     "ga": 23,
+     "gd": 1,
+     "points": 26,
+     "form": [
+      {
+       "r": "L",
+       "opponent": "Liverpool",
+       "score": "0-1"
+      },
+      {
+       "r": "D",
+       "opponent": "Brentford",
+       "score": "2-2"
+      },
+      {
+       "r": "D",
+       "opponent": "Newcastle",
+       "score": "2-2"
+      },
+      {
+       "r": "D",
+       "opponent": "Everton",
+       "score": "1-1"
+      },
+      {
+       "r": "L",
+       "opponent": "Man City",
+       "score": "1-2"
+      }
+     ]
+    },
+    {
+     "rank": 11,
      "team": "Hull City",
      "played": 18,
      "won": 6,
@@ -375,7 +414,7 @@
      ]
     },
     {
-     "rank": 11,
+     "rank": 12,
      "team": "Tottenham",
      "played": 18,
      "won": 6,
@@ -404,46 +443,41 @@
      ]
     },
     {
-     "rank": 12,
-     "team": "Bournemouth",
-     "played": 17,
-     "won": 6,
-     "drawn": 5,
-     "lost": 6,
-     "gf": 22,
-     "ga": 23,
-     "gd": -1,
-     "points": 23,
+     "rank": 13,
+     "team": "Nott'm Forest",
+     "played": 18,
+     "won": 4,
+     "drawn": 7,
+     "lost": 7,
+     "gf": 19,
+     "ga": 25,
+     "gd": -6,
+     "points": 19,
      "form": [
       {
        "r": "L",
-       "opponent": "Liverpool",
+       "opponent": "Coventry",
        "score": "0-1"
       },
       {
-       "r": "D",
-       "opponent": "Brentford",
-       "score": "2-2"
+       "r": "W",
+       "opponent": "Aston Villa",
+       "score": "2-1"
       },
       {
        "r": "D",
-       "opponent": "Newcastle",
+       "opponent": "Liverpool",
        "score": "2-2"
-      },
-      {
-       "r": "D",
-       "opponent": "Everton",
-       "score": "1-1"
       },
       {
        "r": "L",
-       "opponent": "Man City",
-       "score": "1-2"
+       "opponent": "Leeds",
+       "score": "0-1"
       }
      ]
     },
     {
-     "rank": 13,
+     "rank": 14,
      "team": "Everton",
      "played": 18,
      "won": 4,
@@ -477,49 +511,54 @@
      ]
     },
     {
-     "rank": 14,
-     "team": "Nott'm Forest",
-     "played": 17,
+     "rank": 15,
+     "team": "Man Utd",
+     "played": 18,
      "won": 4,
-     "drawn": 6,
-     "lost": 7,
-     "gf": 17,
-     "ga": 23,
-     "gd": -6,
-     "points": 18,
+     "drawn": 5,
+     "lost": 9,
+     "gf": 25,
+     "ga": 35,
+     "gd": -10,
+     "points": 17,
      "form": [
       {
-       "r": "L",
-       "opponent": "Coventry",
-       "score": "0-1"
+       "r": "D",
+       "opponent": "Fulham",
+       "score": "1-1"
       },
       {
-       "r": "W",
-       "opponent": "Aston Villa",
-       "score": "2-1"
+       "r": "L",
+       "opponent": "Man City",
+       "score": "0-1"
       },
       {
        "r": "D",
-       "opponent": "Liverpool",
+       "opponent": "Everton",
        "score": "2-2"
       },
       {
+       "r": "W",
+       "opponent": "Ipswich",
+       "score": "5-2"
+      },
+      {
        "r": "L",
-       "opponent": "Leeds",
-       "score": "0-1"
+       "opponent": "Hull City",
+       "score": "0-2"
       }
      ]
     },
     {
-     "rank": 15,
+     "rank": 16,
      "team": "Sunderland",
-     "played": 17,
+     "played": 18,
      "won": 4,
      "drawn": 5,
-     "lost": 8,
+     "lost": 9,
      "gf": 16,
-     "ga": 25,
-     "gd": -9,
+     "ga": 27,
+     "gd": -11,
      "points": 17,
      "form": [
       {
@@ -550,15 +589,15 @@
      ]
     },
     {
-     "rank": 16,
+     "rank": 17,
      "team": "Coventry",
-     "played": 17,
+     "played": 18,
      "won": 5,
      "drawn": 1,
-     "lost": 11,
-     "gf": 18,
-     "ga": 37,
-     "gd": -19,
+     "lost": 12,
+     "gf": 19,
+     "ga": 40,
+     "gd": -21,
      "points": 16,
      "form": [
       {
@@ -589,54 +628,15 @@
      ]
     },
     {
-     "rank": 17,
-     "team": "Man Utd",
-     "played": 17,
-     "won": 3,
-     "drawn": 5,
-     "lost": 9,
-     "gf": 23,
-     "ga": 35,
-     "gd": -12,
-     "points": 14,
-     "form": [
-      {
-       "r": "D",
-       "opponent": "Fulham",
-       "score": "1-1"
-      },
-      {
-       "r": "L",
-       "opponent": "Man City",
-       "score": "0-1"
-      },
-      {
-       "r": "D",
-       "opponent": "Everton",
-       "score": "2-2"
-      },
-      {
-       "r": "W",
-       "opponent": "Ipswich",
-       "score": "5-2"
-      },
-      {
-       "r": "L",
-       "opponent": "Hull City",
-       "score": "0-2"
-      }
-     ]
-    },
-    {
      "rank": 18,
      "team": "Fulham",
-     "played": 17,
+     "played": 18,
      "won": 2,
      "drawn": 7,
-     "lost": 8,
-     "gf": 15,
-     "ga": 27,
-     "gd": -12,
+     "lost": 9,
+     "gf": 16,
+     "ga": 29,
+     "gd": -13,
      "points": 13,
      "form": [
       {
@@ -664,13 +664,13 @@
     {
      "rank": 19,
      "team": "Crystal Palace",
-     "played": 17,
+     "played": 18,
      "won": 3,
      "drawn": 4,
-     "lost": 10,
+     "lost": 11,
      "gf": 23,
-     "ga": 39,
-     "gd": -16,
+     "ga": 41,
+     "gd": -18,
      "points": 13,
      "form": [
       {
@@ -698,13 +698,13 @@
     {
      "rank": 20,
      "team": "Ipswich",
-     "played": 17,
+     "played": 18,
      "won": 3,
      "drawn": 4,
-     "lost": 10,
+     "lost": 11,
      "gf": 18,
-     "ga": 35,
-     "gd": -17,
+     "ga": 39,
+     "gd": -21,
      "points": 13,
      "form": [
       {
