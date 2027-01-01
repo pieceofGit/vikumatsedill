@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:09:18.220Z",
+ "generatedAt": "2027-01-01T13:41:33.479Z",
  "gameweek": 19,
  "gameweekName": "Gameweek 19",
  "deadline": "2027-01-01T18:30:00Z",
@@ -21,10 +21,10 @@
    "xgc": 21.81,
    "minutes": 1609,
    "starts": 18,
-   "owned": 79,
+   "owned": 78.7,
    "status": "a",
    "news": null,
-   "priceMomentum": -14228,
+   "priceMomentum": -31501,
    "fixtures": [
     {
      "gw": 19,
@@ -76,10 +76,10 @@
    "xgc": 20.83,
    "minutes": 1461,
    "starts": 18,
-   "owned": 56.9,
+   "owned": 56.8,
    "status": "a",
    "news": null,
-   "priceMomentum": 31256,
+   "priceMomentum": 49575,
    "fixtures": [
     {
      "gw": 19,
@@ -123,7 +123,7 @@
    "name": "Rogers",
    "club": "CHE",
    "position": "MID",
-   "price": 8.1,
+   "price": 8.2,
    "form": 6.3,
    "ppg": 5.4,
    "total": 97,
@@ -131,10 +131,10 @@
    "xgc": 26.84,
    "minutes": 1600,
    "starts": 18,
-   "owned": 44.4,
+   "owned": 45,
    "status": "a",
    "news": null,
-   "priceMomentum": 81106,
+   "priceMomentum": 143628,
    "fixtures": [
     {
      "gw": 19,
@@ -186,10 +186,10 @@
    "xgc": 17.79,
    "minutes": 1341,
    "starts": 17,
-   "owned": 29.4,
+   "owned": 28.5,
    "status": "a",
    "news": null,
-   "priceMomentum": -42341,
+   "priceMomentum": -104386,
    "fixtures": [
     {
      "gw": 19,
@@ -241,10 +241,10 @@
    "xgc": 15.18,
    "minutes": 1041,
    "starts": 14,
-   "owned": 12.7,
+   "owned": 13,
    "status": "a",
    "news": null,
-   "priceMomentum": 100841,
+   "priceMomentum": 146599,
    "fixtures": [
     {
      "gw": 19,
@@ -296,10 +296,10 @@
    "xgc": 17.31,
    "minutes": 1473,
    "starts": 18,
-   "owned": 22.6,
+   "owned": 23.2,
    "status": "a",
    "news": null,
-   "priceMomentum": 46253,
+   "priceMomentum": 85241,
    "fixtures": [
     {
      "gw": 19,
@@ -351,10 +351,10 @@
    "xgc": 16.68,
    "minutes": 1145,
    "starts": 14,
-   "owned": 5.7,
+   "owned": 5.9,
    "status": "a",
    "news": null,
-   "priceMomentum": 26034,
+   "priceMomentum": 42050,
    "fixtures": [
     {
      "gw": 19,
@@ -406,10 +406,10 @@
    "xgc": 25.54,
    "minutes": 1517,
    "starts": 17,
-   "owned": 16.4,
+   "owned": 15.9,
    "status": "a",
    "news": null,
-   "priceMomentum": -55177,
+   "priceMomentum": -102604,
    "fixtures": [
     {
      "gw": 19,
@@ -464,7 +464,7 @@
    "owned": 12.6,
    "status": "a",
    "news": null,
-   "priceMomentum": -4794,
+   "priceMomentum": -5585,
    "fixtures": [
     {
      "gw": 19,
@@ -516,10 +516,10 @@
    "xgc": 29.01,
    "minutes": 1619,
    "starts": 18,
-   "owned": 18.5,
+   "owned": 18,
    "status": "a",
    "news": null,
-   "priceMomentum": -11977,
+   "priceMomentum": -36016,
    "fixtures": [
     {
      "gw": 19,
@@ -571,10 +571,10 @@
    "xgc": 17.35,
    "minutes": 1186,
    "starts": 13,
-   "owned": 17.6,
+   "owned": 17.3,
    "status": "a",
    "news": null,
-   "priceMomentum": -25626,
+   "priceMomentum": -47341,
    "fixtures": [
     {
      "gw": 19,
@@ -626,10 +626,10 @@
    "xgc": 20.81,
    "minutes": 1391,
    "starts": 16,
-   "owned": 24.9,
+   "owned": 22.4,
    "status": "a",
    "news": null,
-   "priceMomentum": -331353,
+   "priceMomentum": -564023,
    "fixtures": [
     {
      "gw": 19,
@@ -681,10 +681,10 @@
    "xgc": 19.25,
    "minutes": 1599,
    "starts": 18,
-   "owned": 42.7,
+   "owned": 42.9,
    "status": "a",
    "news": null,
-   "priceMomentum": -8550,
+   "priceMomentum": -5003,
    "fixtures": [
     {
      "gw": 19,
@@ -736,10 +736,10 @@
    "xgc": 11.43,
    "minutes": 1088,
    "starts": 14,
-   "owned": 32.5,
+   "owned": 31.2,
    "status": "a",
    "news": null,
-   "priceMomentum": -174714,
+   "priceMomentum": -286314,
    "fixtures": [
     {
      "gw": 19,
@@ -791,10 +791,10 @@
    "xgc": 0,
    "minutes": 0,
    "starts": 0,
-   "owned": 12.2,
+   "owned": 12.1,
    "status": "i",
    "news": "Knee injury - Expected back 3 Jan",
-   "priceMomentum": -18736,
+   "priceMomentum": -33217,
    "fixtures": [
     {
      "gw": 19,
@@ -929,7 +929,7 @@
      "form": 6.3,
      "xgi90": 0.01,
      "ease": 2.8,
-     "owned": 29.3,
+     "owned": 28.9,
      "fixtures": [
       {
        "gw": 19,
@@ -991,7 +991,7 @@
      "form": 4.7,
      "xgi90": 0,
      "ease": 3.2,
-     "owned": 15.4,
+     "owned": 15.3,
      "fixtures": [
       {
        "gw": 19,
@@ -1037,7 +1037,7 @@
      "form": 6,
      "xgi90": 0.13,
      "ease": 2.8,
-     "owned": 15.6,
+     "owned": 15.5,
      "fixtures": [
       {
        "gw": 19,
@@ -1063,12 +1063,12 @@
      "id": 598,
      "name": "Elvedi",
      "club": "LEE",
-     "price": 4.5,
+     "price": 4.6,
      "rating": 4.09,
      "form": 6.2,
      "xgi90": 0.13,
      "ease": 3,
-     "owned": 1.7,
+     "owned": 2.4,
      "fixtures": [
       {
        "gw": 19,
@@ -1145,7 +1145,7 @@
      "form": 4.7,
      "xgi90": 0,
      "ease": 3,
-     "owned": 12,
+     "owned": 12.4,
      "fixtures": [
       {
        "gw": 19,
@@ -1207,7 +1207,7 @@
      "form": 3.5,
      "xgi90": 0,
      "ease": 3.2,
-     "owned": 16.1,
+     "owned": 15.8,
      "fixtures": [
       {
        "gw": 19,
