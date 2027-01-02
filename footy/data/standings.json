@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T13:41:33.812Z",
+ "fetchedAt": "2027-01-02T12:16:49.105Z",
  "tables": {
   "pl": {
    "name": "Premier League",
@@ -123,6 +123,40 @@
     },
     {
      "rank": 4,
+     "team": "Leeds",
+     "played": 19,
+     "won": 9,
+     "drawn": 6,
+     "lost": 4,
+     "gf": 30,
+     "ga": 15,
+     "gd": 15,
+     "points": 33,
+     "form": [
+      {
+       "r": "W",
+       "opponent": "Newcastle",
+       "score": "4-1"
+      },
+      {
+       "r": "D",
+       "opponent": "Brighton",
+       "score": "1-1"
+      },
+      {
+       "r": "D",
+       "opponent": "Brentford",
+       "score": "1-1"
+      },
+      {
+       "r": "W",
+       "opponent": "Nott'm Forest",
+       "score": "1-0"
+      }
+     ]
+    },
+    {
+     "rank": 5,
      "team": "Liverpool",
      "played": 18,
      "won": 9,
@@ -152,40 +186,6 @@
        "r": "D",
        "opponent": "Newcastle",
        "score": "2-2"
-      }
-     ]
-    },
-    {
-     "rank": 5,
-     "team": "Leeds",
-     "played": 18,
-     "won": 8,
-     "drawn": 6,
-     "lost": 4,
-     "gf": 27,
-     "ga": 14,
-     "gd": 13,
-     "points": 30,
-     "form": [
-      {
-       "r": "W",
-       "opponent": "Newcastle",
-       "score": "4-1"
-      },
-      {
-       "r": "D",
-       "opponent": "Brighton",
-       "score": "1-1"
-      },
-      {
-       "r": "D",
-       "opponent": "Brentford",
-       "score": "1-1"
-      },
-      {
-       "r": "W",
-       "opponent": "Nott'm Forest",
-       "score": "1-0"
       }
      ]
     },
@@ -479,13 +479,13 @@
     {
      "rank": 14,
      "team": "Everton",
-     "played": 18,
+     "played": 19,
      "won": 4,
      "drawn": 7,
-     "lost": 7,
-     "gf": 18,
-     "ga": 25,
-     "gd": -7,
+     "lost": 8,
+     "gf": 19,
+     "ga": 28,
+     "gd": -9,
      "points": 19,
      "form": [
       {

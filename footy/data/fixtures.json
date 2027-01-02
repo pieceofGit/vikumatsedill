@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T13:41:33.190Z",
+ "generatedAt": "2027-01-02T12:16:48.764Z",
  "fantasy": {
   "name": "How's it Goink?",
-  "gameweek": 18,
+  "gameweek": 19,
   "teamId": 6870928,
   "overallPoints": 1052,
-  "overallRank": 2530081
+  "overallRank": 2741239
  },
  "season": "2026-27",
  "timezone": "Atlantic/Reykjavik",
@@ -140,18 +140,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -203,7 +203,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -403,18 +403,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -540,7 +540,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -644,18 +644,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -787,7 +787,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -843,7 +843,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 2
@@ -1091,18 +1091,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 5
@@ -1185,7 +1185,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -1282,18 +1282,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -1465,7 +1465,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -1575,18 +1575,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -1801,18 +1801,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -2091,18 +2091,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -2681,7 +2681,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -2777,18 +2777,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -2891,18 +2891,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -2950,7 +2950,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -3174,18 +3174,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 5
@@ -3232,7 +3232,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -3241,7 +3241,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 2
@@ -3401,18 +3401,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -3500,18 +3500,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -3802,7 +3802,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -3881,18 +3881,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -3937,7 +3937,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -4068,18 +4068,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -4586,18 +4586,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -4812,7 +4812,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -4852,18 +4852,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -4941,7 +4941,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -5143,18 +5143,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -5440,18 +5440,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -5771,18 +5771,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -6066,18 +6066,18 @@
     ],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 4
@@ -6124,18 +6124,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -6330,7 +6330,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -6423,7 +6423,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -6553,18 +6553,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -6702,7 +6702,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -6885,18 +6885,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -6940,7 +6940,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -7608,18 +7608,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -7673,18 +7673,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -7770,18 +7770,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -7790,7 +7790,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 4
@@ -7831,18 +7831,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -7932,7 +7932,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -8295,18 +8295,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -8440,7 +8440,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -8656,7 +8656,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -8668,18 +8668,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 4
@@ -8833,18 +8833,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -8973,18 +8973,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -9597,34 +9597,34 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
+     {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
      {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 5
@@ -9855,7 +9855,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -9945,7 +9945,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -10067,7 +10067,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -10220,18 +10220,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -10304,18 +10304,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -10364,7 +10364,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -10485,18 +10485,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 4
@@ -10614,7 +10614,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -10712,18 +10712,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -10776,7 +10776,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 2
@@ -11182,18 +11182,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -11449,18 +11449,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -11817,7 +11817,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -11923,7 +11923,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -12022,18 +12022,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -12086,18 +12086,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -12346,7 +12346,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -12386,18 +12386,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -12406,7 +12406,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -12535,18 +12535,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -12930,7 +12930,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -12975,23 +12975,23 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
+     {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
      {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 3
@@ -13128,18 +13128,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -13183,7 +13183,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -13285,18 +13285,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -13344,18 +13344,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -13432,7 +13432,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -13788,18 +13788,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -13845,7 +13845,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -14031,7 +14031,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -14075,18 +14075,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -14142,18 +14142,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -14259,7 +14259,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -14515,18 +14515,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -14575,7 +14575,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -14660,18 +14660,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -14987,7 +14987,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -14999,18 +14999,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 4
@@ -15054,7 +15054,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -15597,18 +15597,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -15744,18 +15744,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -15878,7 +15878,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -16036,18 +16036,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -16056,7 +16056,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 4
@@ -16253,18 +16253,18 @@
     ],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 4
@@ -16362,18 +16362,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -16771,18 +16771,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -17209,7 +17209,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -17269,7 +17269,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -17481,18 +17481,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -17504,18 +17504,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 5
@@ -17618,18 +17618,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -17690,7 +17690,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -17865,7 +17865,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -17906,18 +17906,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -18161,7 +18161,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -18299,7 +18299,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -18401,18 +18401,18 @@
     ],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 3
@@ -18516,18 +18516,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -18567,18 +18567,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -18587,7 +18587,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -18762,7 +18762,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -18809,18 +18809,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -19088,18 +19088,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -19422,7 +19422,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -19467,23 +19467,23 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
+     {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
      {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 3
@@ -19528,7 +19528,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -19621,18 +19621,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -19680,18 +19680,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -19737,7 +19737,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -20167,18 +20167,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -20231,7 +20231,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 2
@@ -20298,18 +20298,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 5
@@ -20369,7 +20369,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -20580,18 +20580,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -20672,18 +20672,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -20761,7 +20761,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -20918,7 +20918,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -21034,7 +21034,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -21135,7 +21135,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -21183,18 +21183,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -21243,18 +21243,18 @@
     ],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 3
@@ -21609,7 +21609,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -21657,18 +21657,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -21761,18 +21761,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -21817,7 +21817,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -21931,18 +21931,18 @@
     ],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 4
@@ -21998,18 +21998,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 4
@@ -22062,7 +22062,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 2
@@ -22228,7 +22228,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -22400,7 +22400,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -22533,7 +22533,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -22582,18 +22582,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -22734,18 +22734,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -22883,18 +22883,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [],
@@ -22943,18 +22943,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -23116,7 +23116,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -23278,7 +23278,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -23371,7 +23371,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -23525,7 +23525,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 3
@@ -23741,18 +23741,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
@@ -23799,18 +23799,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [],
@@ -23856,7 +23856,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 1
@@ -23900,7 +23900,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [],
@@ -24209,18 +24209,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "count": 3
@@ -24260,18 +24260,18 @@
    "fpl": {
     "home": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "away": [
@@ -24367,18 +24367,18 @@
       "benched": false
      },
      {
-      "name": "Ødegaard",
-      "position": "MID",
+      "name": "Calafiori",
+      "position": "DEF",
       "captain": false,
       "vice": false,
       "benched": false
      },
      {
-      "name": "Calafiori",
-      "position": "DEF",
+      "name": "Ødegaard",
+      "position": "MID",
       "captain": false,
       "vice": false,
-      "benched": true
+      "benched": false
      }
     ],
     "away": [
@@ -24576,7 +24576,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "away": [
@@ -24585,7 +24585,7 @@
       "position": "DEF",
       "captain": false,
       "vice": false,
-      "benched": false
+      "benched": true
      }
     ],
     "count": 2
@@ -24663,18 +24663,18 @@
     "home": [],
     "away": [
      {
+      "name": "Gvardiol",
+      "position": "DEF",
+      "captain": false,
+      "vice": false,
+      "benched": false
+     },
+     {
       "name": "Haaland",
       "position": "FWD",
       "captain": true,
       "vice": false,
       "benched": false
-     },
-     {
-      "name": "Gvardiol",
-      "position": "DEF",
-      "captain": false,
-      "vice": false,
-      "benched": true
      }
     ],
     "count": 2
